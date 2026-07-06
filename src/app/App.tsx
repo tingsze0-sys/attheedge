@@ -1,65 +1,82 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { motion, useReducedMotion } from "motion/react";
+import { useTranslation } from "react-i18next";
+import "../i18n";
 import keyVisual from "../imports/PortfolioDesktop1440SnowWhiteHumanisticEditorial/6e04e0d2a171306c210dea10b7b5d67cb54dcd92.png";
 import archiveResearch from "../imports/PortfolioDesktop1440SnowWhiteHumanisticEditorial/2782bb92a2fabb7ea54e17ebbefabbe3801aa0af.png";
 import archiveWorks from "../imports/PortfolioDesktop1440SnowWhiteHumanisticEditorial/a24be9d85c610dee68206a391b48c51a4deeb5b5.png";
 import archiveProgramme from "../imports/PortfolioDesktop1440SnowWhiteHumanisticEditorial/9efed19018c1cc37d70dcd107d10269fb85107d5.png";
 
-const profile = {
-  name: "丁诗桦 / SZE WA TING",
-  shortName: "Sze Wa Ting",
-  role: "Research-based artist and curatorial practitioner",
-  bio: "Working across artistic practice, theoretical research, cultural communication, and expanded curation, Sze Wa Ting's practice connects contemporary art, digital culture, platform capitalism, and decentralized curatorial methods.",
-  education: "Education: BA Fine Art, University of the Arts London, 2022–2025 / MA Creative Media (Expanded Curation), City University of Hong Kong, 2025–2026",
+type ProfileCopy = {
+  shortName: string;
 };
 
-const project = {
-  label: "Lead Curatorial Proposal",
-  titleTop: "AT THE EDGE\nOF VOICE",
-  titleSub: "When Identity Speaks before the Self",
-  intro: "A Snow White group proposal led by Sze Wa Ting, examining silence as a sonic and political condition shaped by identity, in-betweenness, and the architecture of the Church of the Light.",
-  location: "Church of the Light / Ibaraki Kasugaoka Church, Osaka",
-  dates: "28 Mar–30 Apr 2026",
-  caption: "Voice as wave / silence as threshold",
-  image: keyVisual,
+type ProjectCopy = {
+  label: string;
+  soundSilence: string;
+  spatialResearch: string;
+  titleTop: string;
+  titleSub: string;
+  intro: string;
+  location: string;
+  dates: string;
+  caption: string;
+  keyVisualLabel: string;
+  imageAlt: string;
 };
 
-const metadata = [
-  ["Role", "Lead concept framework / project positioning / visual communication direction"],
-  ["Venue", "Church of the Light, Ibaraki, Osaka"],
-  ["Dates", "03.28–04.30 2026"],
-  ["Format", "Curatorial proposal, sound art, moving image"],
-];
+type MetadataItem = {
+  label: string;
+  value: string;
+};
 
-const registers = [
-  ["In-betweenness", "Identity appears before it can be named, fixed, or safely translated."],
-  ["Voice", "Speech is fragmented, repeated, overwritten, and technically mediated."],
-  ["Silence", "Silence is framed as pressure, not emptiness."],
-  ["Architecture", "Light and absence organize the visitor's sense of confession."],
-  ["Threshold", "The audience enters a zone between saying and withholding."],
-];
+type ConceptCopy = {
+  label: string;
+  heading: string;
+  body: string;
+  quote: string;
+  quoteBody: string;
+};
 
-const works = [
-  "Mona Hatoum — Impenetrable / Glenn Ligon — Untitled / Lethokuhle Msimang & Veronika Yadukha — RANTAU",
-  "Lawrence Abu Hamdan — Contra Diction / Ho Tzu Nyen — The Nameless / Felix Gonzalez-Torres — Untitled (Perfect Lovers)",
-  "Pipilotti Rist — Administrating Eternity / Theresa Hak Kyung Cha — Mouth to Mouth / Kana Kim — (I) decided to embrace...",
-];
+type RegisterItem = {
+  id: string;
+  title: string;
+  copy: string;
+};
 
-const archiveLinks = [
+type SelectedWorksCopy = {
+  label: string;
+  heading: string;
+  body: string;
+  items: string[];
+};
+
+type ArchiveCopy = {
+  label: string;
+  heading: string;
+  linkText: string;
+  thumbnailAltSuffix: string;
+  links: Array<{
+    id: string;
+    title: string;
+  }>;
+};
+
+const archiveAssets = [
   {
-    title: "Research & Site Archive",
+    id: "research",
     color: "text-[#8e4b37]",
     image: archiveResearch,
     href: "https://www.figma.com/design/5MAz1zkUlIiVSlA8cYG58E?node-id=15-2",
   },
   {
-    title: "Selected Works Path",
+    id: "works",
     color: "text-[#66724b]",
     image: archiveWorks,
     href: "https://www.figma.com/design/5MAz1zkUlIiVSlA8cYG58E?node-id=15-25",
   },
   {
-    title: "Public Programme & Brochure",
+    id: "programme",
     color: "text-[#6f543f]",
     image: archiveProgramme,
     href: "https://www.figma.com/design/5MAz1zkUlIiVSlA8cYG58E?node-id=15-52",
@@ -67,14 +84,21 @@ const archiveLinks = [
 ];
 
 function LanguageSwitcher({ className = "" }: { className?: string }) {
-  const [language, setLanguage] = useState<"EN" | "中">("EN");
+  const { i18n, t } = useTranslation();
   const reduceMotion = useReducedMotion();
+  const currentLanguage = i18n.resolvedLanguage === "zh" ? "zh" : "en";
+
+  useEffect(() => {
+    document.documentElement.lang = currentLanguage;
+  }, [currentLanguage]);
 
   return (
     <motion.button
       type="button"
-      aria-label="Switch language"
-      onClick={() => setLanguage((current) => (current === "EN" ? "中" : "EN"))}
+      aria-label={t("language.switchLabel")}
+      onClick={() => {
+        i18n.changeLanguage(currentLanguage === "en" ? "zh" : "en");
+      }}
       whileHover={reduceMotion ? {} : { y: -1 }}
       whileTap={reduceMotion ? {} : { scale: 0.965, y: 1 }}
       transition={{ type: "spring", stiffness: 520, damping: 34 }}
@@ -85,7 +109,7 @@ function LanguageSwitcher({ className = "" }: { className?: string }) {
         <span className="absolute left-1/2 top-0 h-3 w-px -translate-x-1/2 bg-[#6f543f]/45 transition-colors group-hover:bg-[#8e4b37]/70" />
         <span className="absolute inset-[2px] rounded-full border border-[#6f543f]/45 transition-colors group-hover:border-[#8e4b37]/70" />
       </span>
-      <span className="tabular-nums">{language === "EN" ? "EN/中" : "中/EN"}</span>
+      <span className="tabular-nums">{currentLanguage === "en" ? "EN/中" : "中/EN"}</span>
     </motion.button>
   );
 }
@@ -120,8 +144,20 @@ function PressCard({ children, className = "" }: { children: React.ReactNode; cl
 }
 
 function AppContent() {
-  const [activeRegister, setActiveRegister] = useState("Silence");
+  const { t } = useTranslation();
+  const [activeRegister, setActiveRegister] = useState("silence");
   const reduceMotion = useReducedMotion();
+  const profile = t("profile", { returnObjects: true }) as ProfileCopy;
+  const project = t("project", { returnObjects: true }) as ProjectCopy;
+  const metadata = t("metadata", { returnObjects: true }) as MetadataItem[];
+  const concept = t("concept", { returnObjects: true }) as ConceptCopy;
+  const registers = t("registers", { returnObjects: true }) as RegisterItem[];
+  const selectedWorks = t("selectedWorks", { returnObjects: true }) as SelectedWorksCopy;
+  const archive = t("archive", { returnObjects: true }) as ArchiveCopy;
+  const archiveLinks = archiveAssets.map((asset) => ({
+    ...asset,
+    title: archive.links.find((link) => link.id === asset.id)?.title ?? asset.id,
+  }));
 
   return (
     <main className="min-h-screen bg-[#e9e0cb] px-5 py-6 text-[#211e19] sm:px-8 lg:px-14 lg:py-12">
@@ -136,8 +172,8 @@ function AppContent() {
           <div className="flex flex-col gap-7 pt-5 lg:gap-8">
             <div className="flex flex-wrap gap-2">
               <Chip tone="rust">{project.label}</Chip>
-              <Chip tone="green">Sound / silence</Chip>
-              <Chip>Spatial research</Chip>
+              <Chip tone="green">{project.soundSilence}</Chip>
+              <Chip>{project.spatialResearch}</Chip>
             </div>
             <div className="space-y-4">
               <h1 className="whitespace-pre-line font-['Cormorant_Garamond'] text-[54px] font-bold leading-[0.9] text-[#211e19] sm:text-[68px] lg:text-[78px]">
@@ -157,17 +193,17 @@ function AppContent() {
 
           <figure className="space-y-3 self-start lg:pt-12">
             <PressCard className="aspect-[16/10] bg-[#d8ccb4] p-0 lg:aspect-[662/371]">
-              <img src={project.image} alt="Key visual for At the Edge of Voice" className="h-full w-full object-cover" />
+              <img src={keyVisual} alt={project.imageAlt} className="h-full w-full object-cover" />
             </PressCard>
             <figcaption className="flex justify-between gap-4 font-['Inter'] text-[10px] font-semibold uppercase leading-[1.2] tracking-[0.08em] text-[#6f543f] lg:text-[12px]">
-              <span>Key visual</span>
+              <span>{project.keyVisualLabel}</span>
               <span className="text-right">{project.caption}</span>
             </figcaption>
           </figure>
         </section>
 
         <section className="mt-10 grid gap-3 font-['Inter'] sm:grid-cols-2 lg:mt-14 lg:grid-cols-4 lg:gap-4">
-          {metadata.map(([label, value]) => (
+          {metadata.map(({ label, value }) => (
             <PressCard key={label} className="p-4 lg:p-5">
               <div className="absolute left-0 top-0 h-full w-[3px] bg-[#8e4b37]/0 transition-colors active:bg-[#8e4b37]/45" />
               <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.12em] text-[#6f543f]">{label}</p>
@@ -178,10 +214,10 @@ function AppContent() {
 
         <section className="mt-12 grid gap-6 border-t border-[#b4a68f]/70 pt-10 lg:grid-cols-[minmax(0,575px)_minmax(420px,1fr)] lg:gap-12">
           <div className="space-y-4">
-            <p className="font-['Inter'] text-[11px] font-semibold uppercase tracking-[0.12em] text-[#8e4b37]">Curatorial position</p>
-            <h2 className="font-['Cormorant_Garamond'] text-[31px] font-bold leading-[1.08] lg:text-[34px]">Silence becomes an unfinished voice.</h2>
+            <p className="font-['Inter'] text-[11px] font-semibold uppercase tracking-[0.12em] text-[#8e4b37]">{concept.label}</p>
+            <h2 className="font-['Cormorant_Garamond'] text-[31px] font-bold leading-[1.08] lg:text-[34px]">{concept.heading}</h2>
             <p className="font-['Inter'] text-[16px] leading-[1.55] text-[#5f564b] lg:text-[18px]">
-              The exhibition centers on the in-between state where identity has not yet found a stable language. Silence is treated as an unfinished voice: not the opposite of speech, but the condition that appears before, around, and after speaking.
+              {concept.body}
             </p>
           </div>
           <motion.blockquote
@@ -189,24 +225,24 @@ function AppContent() {
             transition={{ type: "spring", stiffness: 380, damping: 28 }}
             className="border border-[#b4a68f]/70 bg-[#efe6d2]/90 p-5 font-['Cormorant_Garamond'] text-[27px] font-bold leading-[1.16] active:border-[#8e4b37]/60 lg:p-8 lg:text-[32px]"
           >
-            Silence becomes a surface where voice, identity, and the architecture of absence press against one another.
+            {concept.quote}
             <p className="mt-5 font-['Inter'] text-[15px] font-normal leading-[1.55] text-[#5f564b] lg:text-[17px]">
-              The Church of the Light is used as a spatial echo: light, closure, and the cross become devices for listening to what remains unsaid.
+              {concept.quoteBody}
             </p>
           </motion.blockquote>
         </section>
 
         <section className="mt-10 space-y-3 lg:mt-14">
-          <p className="font-['Inter'] text-[11px] font-semibold uppercase tracking-[0.12em] text-[#8e4b37]">Research registers</p>
+          <p className="font-['Inter'] text-[11px] font-semibold uppercase tracking-[0.12em] text-[#8e4b37]">{t("registersLabel")}</p>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5 lg:gap-4">
-            {registers.map(([title, copy]) => {
-              const isActive = activeRegister === title;
+            {registers.map(({ id, title, copy }) => {
+              const isActive = activeRegister === id;
 
               return (
                 <motion.button
-                  key={title}
+                  key={id}
                   type="button"
-                  onClick={() => setActiveRegister(title)}
+                  onClick={() => setActiveRegister(id)}
                   whileTap={reduceMotion ? {} : { scale: 0.975, x: 2 }}
                   transition={{ type: "spring", stiffness: 500, damping: 34 }}
                   className={`relative w-full border p-4 text-left transition-colors lg:min-h-[150px] ${isActive ? "border-[#8e4b37]/75 bg-[#efe6d2]" : "border-[#b4a68f]/70 bg-[#efe6d2]/80"}`}
@@ -226,14 +262,14 @@ function AppContent() {
 
         <section className="mt-12 grid gap-5 border-t border-[#b4a68f]/70 pt-10 lg:grid-cols-[420px_minmax(0,1fr)] lg:gap-9">
           <div className="space-y-4">
-            <p className="font-['Inter'] text-[11px] font-semibold uppercase tracking-[0.12em] text-[#8e4b37]">Selected works</p>
-            <h2 className="font-['Cormorant_Garamond'] text-[30px] font-bold leading-[1.08] lg:text-[34px]">A route through obstruction, translation, erasure, and return</h2>
+            <p className="font-['Inter'] text-[11px] font-semibold uppercase tracking-[0.12em] text-[#8e4b37]">{selectedWorks.label}</p>
+            <h2 className="font-['Cormorant_Garamond'] text-[30px] font-bold leading-[1.08] lg:text-[34px]">{selectedWorks.heading}</h2>
             <p className="font-['Inter'] text-[16px] leading-[1.55] text-[#5f564b] lg:text-[17px]">
-              The works list maps a movement from bodily blockage to collective memory, then toward intimate and unstable forms of address.
+              {selectedWorks.body}
             </p>
           </div>
           <PressCard className="divide-y divide-[#b4a68f]/70 p-0 font-['Inter'] text-[15px] leading-[1.5] text-[#5f564b] lg:text-[17px]">
-            {works.map((item) => (
+            {selectedWorks.items.map((item) => (
               <p key={item} className="p-4 lg:p-6">{item}</p>
             ))}
           </PressCard>
@@ -241,8 +277,8 @@ function AppContent() {
 
         <section className="mt-12 space-y-5 border-t border-[#b4a68f]/70 pt-10 lg:mt-14">
           <div className="max-w-[880px] space-y-3">
-            <p className="font-['Inter'] text-[11px] font-semibold uppercase tracking-[0.12em] text-[#8e4b37]">Project archive links</p>
-            <h2 className="font-['Cormorant_Garamond'] text-[30px] font-bold leading-[1.08] lg:text-[34px]">Open the project materials as linked archive pages</h2>
+            <p className="font-['Inter'] text-[11px] font-semibold uppercase tracking-[0.12em] text-[#8e4b37]">{archive.label}</p>
+            <h2 className="font-['Cormorant_Garamond'] text-[30px] font-bold leading-[1.08] lg:text-[34px]">{archive.heading}</h2>
           </div>
           <div className="grid gap-4 lg:grid-cols-3 lg:gap-5">
             {archiveLinks.map((link) => (
@@ -253,7 +289,7 @@ function AppContent() {
                 className="group border border-[#b4a68f] bg-[#efe6d2] p-4 transition-colors active:border-[#8e4b37]/70"
               >
                 <div className="overflow-hidden">
-                  <img src={link.image} alt={`${link.title} thumbnail`} className="aspect-[16/9] w-full object-cover transition duration-500 group-active:scale-[1.025]" />
+                  <img src={link.image} alt={`${link.title} ${archive.thumbnailAltSuffix}`} className="aspect-[16/9] w-full object-cover transition duration-500 group-active:scale-[1.025]" />
                 </div>
                 <h3 className="mt-4 font-['Cormorant_Garamond'] text-[24px] font-bold leading-[1.1] lg:text-[26px]">{link.title}</h3>
                 <motion.a
@@ -264,7 +300,7 @@ function AppContent() {
                   target="_blank"
                   rel="noreferrer"
                 >
-                  Open linked frame →
+                  {archive.linkText}
                 </motion.a>
               </motion.article>
             ))}

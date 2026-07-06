@@ -1,0 +1,104 @@
+{
+  "profile": {
+    "shortName": "丁诗桦 / SZE WA TING"
+  },
+  "language": {
+    "switchLabel": "切换语言"
+  },
+  "project": {
+    "label": "主导策展方案",
+    "soundSilence": "声音 / 沉默",
+    "spatialResearch": "空间研究",
+    "titleTop": "边缘之地",
+    "titleSub": "身份先于自我发声之时",
+    "intro": "这一策展方案探索沉默作为声学与政治处境，如何由身份、夹缝状态与光之教堂的空间建筑共同塑造。",
+    "location": "光之教堂 / 茨木春日丘教会，大阪",
+    "dates": "2026年3月28日–4月30日",
+    "caption": "声音如波 / 沉默如阈限",
+    "keyVisualLabel": "主视觉",
+    "imageAlt": "《声之边缘》主视觉"
+  },
+  "metadata": [
+    {
+      "label": "角色",
+      "value": "核心概念框架 / 项目定位 / 视觉传播方向"
+    },
+    {
+      "label": "场地",
+      "value": "光之教堂，茨木，大阪"
+    },
+    {
+      "label": "日期",
+      "value": "2026.03.28–04.30"
+    },
+    {
+      "label": "形式",
+      "value": "策展方案、声音艺术、动态影像"
+    }
+  ],
+  "concept": {
+    "label": "策展立场",
+    "heading": "沉默成为尚未完成的声音。",
+    "body": "展览聚焦身份尚未找到稳定语言之前的夹缝状态。沉默在此并非言说的反面，而是出现在言说之前、周围与之后的一种未完成的声音。",
+    "quote": "沉默成为一个表面，使声音、身份与缺席的建筑相互施压。",
+    "quoteBody": "光之教堂被用作空间性的回声：光、闭合与十字结构成为聆听未被说出之物的装置。"
+  },
+  "registersLabel": "研究线索",
+  "registers": [
+    {
+      "id": "in-betweenness",
+      "title": "夹缝状态",
+      "copy": "身份在被命名、固定或安全翻译之前就已显现。"
+    },
+    {
+      "id": "voice",
+      "title": "声音",
+      "copy": "言说被切分、重复、覆盖，并经由技术媒介重新组织。"
+    },
+    {
+      "id": "silence",
+      "title": "沉默",
+      "copy": "沉默被视为一种压力，而不是空无。"
+    },
+    {
+      "id": "architecture",
+      "title": "建筑",
+      "copy": "光与缺席组织起观众对告解感的感知。"
+    },
+    {
+      "id": "threshold",
+      "title": "阈限",
+      "copy": "观众进入一个位于言说与保留之间的区域。"
+    }
+  ],
+  "selectedWorks": {
+    "label": "参照作品",
+    "heading": "一条穿过阻隔、翻译、抹除与回返的路径",
+    "body": "作品清单勾勒出一条从身体阻滞到集体记忆，再走向亲密而不稳定的发声形式的运动路线。",
+    "items": [
+      "Mona Hatoum — Impenetrable / Glenn Ligon — Untitled / Lethokuhle Msimang & Veronika Yadukha — RANTAU",
+      "Lawrence Abu Hamdan — Contra Diction / Ho Tzu Nyen — The Nameless / Felix Gonzalez-Torres — Untitled (Perfect Lovers)",
+      "Pipilotti Rist — Administrating Eternity / Theresa Hak Kyung Cha — Mouth to Mouth / Kana Kim — (I) decided to embrace..."
+    ]
+  },
+  "archive": {
+    "label": "项目档案链接",
+    "heading": "打开项目材料的链接档案页面",
+    "linkText": "打开链接画面 →",
+    "thumbnailAltSuffix": "缩略图",
+    "links": [
+      {
+        "id": "research",
+        "title": "研究与场地档案"
+      },
+      {
+        "id": "works",
+        "title": "参照作品路径"
+      },
+      {
+        "id": "programme",
+        "title": "公共项目与手册"
+      }
+    ]
+  }
+}

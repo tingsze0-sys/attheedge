@@ -1,0 +1,104 @@
+{
+  "profile": {
+    "shortName": "Sze Wa Ting"
+  },
+  "language": {
+    "switchLabel": "Switch language"
+  },
+  "project": {
+    "label": "Lead Curatorial Proposal",
+    "soundSilence": "Sound / silence",
+    "spatialResearch": "Spatial research",
+    "titleTop": "AT THE EDGE\nOF VOICE",
+    "titleSub": "When Identity Speaks before the Self",
+    "intro": "This curatorial proposal explores silence as both a sonic and political condition, shaped by identity, in-betweenness, and the spatial architecture of the Church of the Light.",
+    "location": "Church of the Light / Ibaraki Kasugaoka Church, Osaka",
+    "dates": "28 Mar–30 Apr 2026",
+    "caption": "Voice as wave / silence as threshold",
+    "keyVisualLabel": "Key visual",
+    "imageAlt": "Key visual for At the Edge of Voice"
+  },
+  "metadata": [
+    {
+      "label": "Role",
+      "value": "Lead concept framework / project positioning / visual communication direction"
+    },
+    {
+      "label": "Venue",
+      "value": "Church of the Light, Ibaraki, Osaka"
+    },
+    {
+      "label": "Dates",
+      "value": "03.28–04.30 2026"
+    },
+    {
+      "label": "Format",
+      "value": "Curatorial proposal, sound art, moving image"
+    }
+  ],
+  "concept": {
+    "label": "Curatorial position",
+    "heading": "Silence becomes an unfinished voice.",
+    "body": "The exhibition centers on the in-between state where identity has not yet found a stable language. Silence is treated as an unfinished voice: not the opposite of speech, but the condition that appears before, around, and after speaking.",
+    "quote": "Silence becomes a surface where voice, identity, and the architecture of absence press against one another.",
+    "quoteBody": "The Church of the Light is used as a spatial echo: light, closure, and the cross become devices for listening to what remains unsaid."
+  },
+  "registersLabel": "Research registers",
+  "registers": [
+    {
+      "id": "in-betweenness",
+      "title": "In-betweenness",
+      "copy": "Identity appears before it can be named, fixed, or safely translated."
+    },
+    {
+      "id": "voice",
+      "title": "Voice",
+      "copy": "Speech is fragmented, repeated, overwritten, and technically mediated."
+    },
+    {
+      "id": "silence",
+      "title": "Silence",
+      "copy": "Silence is framed as pressure, not emptiness."
+    },
+    {
+      "id": "architecture",
+      "title": "Architecture",
+      "copy": "Light and absence organize the visitor's sense of confession."
+    },
+    {
+      "id": "threshold",
+      "title": "Threshold",
+      "copy": "The audience enters a zone between saying and withholding."
+    }
+  ],
+  "selectedWorks": {
+    "label": "Selected works",
+    "heading": "A route through obstruction, translation, erasure, and return",
+    "body": "The works list maps a movement from bodily blockage to collective memory, then toward intimate and unstable forms of address.",
+    "items": [
+      "Mona Hatoum — Impenetrable / Glenn Ligon — Untitled / Lethokuhle Msimang & Veronika Yadukha — RANTAU",
+      "Lawrence Abu Hamdan — Contra Diction / Ho Tzu Nyen — The Nameless / Felix Gonzalez-Torres — Untitled (Perfect Lovers)",
+      "Pipilotti Rist — Administrating Eternity / Theresa Hak Kyung Cha — Mouth to Mouth / Kana Kim — (I) decided to embrace..."
+    ]
+  },
+  "archive": {
+    "label": "Project archive links",
+    "heading": "Open the project materials as linked archive pages",
+    "linkText": "Open linked frame →",
+    "thumbnailAltSuffix": "thumbnail",
+    "links": [
+      {
+        "id": "research",
+        "title": "Research & Site Archive"
+      },
+      {
+        "id": "works",
+        "title": "Selected Works Path"
+      },
+      {
+        "id": "programme",
+        "title": "Public Programme & Brochure"
+      }
+    ]
+  }
+}

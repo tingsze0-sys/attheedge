@@ -84,7 +84,7 @@
   "archive": {
     "label": "项目档案链接",
     "heading": "打开项目材料的链接档案页面",
-    "linkText": "打开链接画面 →",
+    "linkText": "打开公开链接 →",
     "thumbnailAltSuffix": "缩略图",
     "links": [
       {

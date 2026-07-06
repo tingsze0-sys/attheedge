@@ -67,19 +67,19 @@ const archiveAssets = [
     id: "research",
     color: "text-[#8e4b37]",
     image: archiveResearch,
-    href: "https://www.figma.com/design/5MAz1zkUlIiVSlA8cYG58E?node-id=15-2",
+    href: "/#archive-research",
   },
   {
     id: "works",
     color: "text-[#66724b]",
     image: archiveWorks,
-    href: "https://www.figma.com/design/5MAz1zkUlIiVSlA8cYG58E?node-id=15-25",
+    href: "/#archive-works",
   },
   {
     id: "programme",
     color: "text-[#6f543f]",
     image: archiveProgramme,
-    href: "https://www.figma.com/design/5MAz1zkUlIiVSlA8cYG58E?node-id=15-52",
+    href: "/#archive-programme",
   },
 ];
 
@@ -283,7 +283,8 @@ function AppContent() {
           <div className="grid gap-4 lg:grid-cols-3 lg:gap-5">
             {archiveLinks.map((link) => (
               <motion.article
-                key={link.title}
+                id={`archive-${link.id}`}
+                key={link.id}
                 whileTap={reduceMotion ? {} : { scale: 0.985, y: 2 }}
                 transition={{ type: "spring", stiffness: 420, damping: 31 }}
                 className="group border border-[#b4a68f] bg-[#efe6d2] p-4 transition-colors active:border-[#8e4b37]/70"

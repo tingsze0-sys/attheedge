@@ -59,5 +59,7 @@ archiveRoutes.forEach(({ path, title, itemCount, item }) => {
     expect(screen.getByRole("heading", { name: title })).toBeInTheDocument();
     expect(screen.getByText(item)).toBeInTheDocument();
     expect(screen.getAllByRole("article")).toHaveLength(itemCount);
+    expect(screen.getAllByRole("link")).toHaveLength(itemCount);
+    expect(screen.getAllByRole("link").every((link) => link.getAttribute("href")?.endsWith(".jpg"))).toBe(true);
   });
 });

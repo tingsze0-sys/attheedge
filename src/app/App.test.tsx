@@ -1,4 +1,4 @@
-import { render, screen } from "@testing-library/react";
+import { cleanup, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { expect, test } from "vitest";
 import App from "./App";
@@ -41,6 +41,21 @@ test("switches visible portfolio text from English to Chinese", async () => {
   expect(screen.getByText("身份先于自我发声之时")).toBeInTheDocument();
 });
 
+test("keeps the selected language on archive pages", async () => {
+  const user = userEvent.setup();
+
+  render(<App />);
+
+  await user.click(screen.getByRole("button", { name: /switch language/i }));
+  cleanup();
+  window.history.pushState({}, "", "/archive/public-programme-brochure");
+
+  render(<App />);
+
+  expect(screen.getByRole("heading", { name: "公共项目与手册" })).toBeInTheDocument();
+  expect(screen.getByText("02 / 手册 / 导览")).toBeInTheDocument();
+});
+
 test("links archive cards to distinct public pages", () => {
   render(<App />);
 
@@ -59,6 +74,7 @@ archiveRoutes.forEach(({ path, title, itemCount, item, finalItem }) => {
 
     expect(screen.getByRole("heading", { name: title })).toBeInTheDocument();
     expect(screen.getByText(item)).toBeInTheDocument();
+    expect(screen.queryByText(/snow white/i)).not.toBeInTheDocument();
     if (finalItem) {
       expect(screen.getByText(finalItem)).toBeInTheDocument();
     }

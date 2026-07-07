@@ -16,16 +16,13 @@ import programmeTourGuide from "../assets/archive/programme-tour-guide.jpg";
 import programmeBrochureThreshold from "../assets/archive/programme-brochure-threshold.jpg";
 
 export type ArchiveMaterial = {
-  label: string;
-  note: string;
+  id: string;
   image: string;
 };
 
 export type ArchivePage = {
   id: "research" | "works" | "programme";
   path: string;
-  title: string;
-  subtitle: string;
   items: ArchiveMaterial[];
 };
 
@@ -33,27 +30,21 @@ export const archivePages: ArchivePage[] = [
   {
     id: "research",
     path: "/archive/research-site-archive",
-    title: "Research & Site Archive",
-    subtitle: "Concept map, Church of the Light site material, visitor route, and participatory prompt.",
     items: [
       {
-        label: "01 / Mind Map",
-        note: "Research structure and conceptual mapping",
+        id: "mindMap",
         image: researchMindMap,
       },
       {
-        label: "02 / Site View",
-        note: "Church site and spatial atmosphere",
+        id: "siteView",
         image: researchSiteView,
       },
       {
-        label: "03 / Exhibition Plan",
-        note: "Visitor path and work placement",
+        id: "exhibitionPlan",
         image: researchExhibitionPlan,
       },
       {
-        label: "04 / Questionnaire",
-        note: "Participatory research prompt",
+        id: "questionnaire",
         image: researchQuestionnaire,
       },
     ],
@@ -61,57 +52,45 @@ export const archivePages: ArchivePage[] = [
   {
     id: "works",
     path: "/archive/selected-works-path",
-    title: "Selected Works Path",
-    subtitle: "A route through obstruction, sonic evidence, synchronized time, immersion, and material trace.",
     items: [
       {
-        label: "01 / Mona Hatoum",
-        note: "Bodily obstruction as threshold",
+        id: "monaHatoum",
         image: worksMonaHatoum,
       },
       {
-        label: "02 / Glenn Ligon",
-        note: "Text erosion and racial in-betweenness",
+        id: "glennLigon",
         image: worksGlennLigon,
       },
       {
-        label: "03 / Lethokuhle Msimang & Veronika Yadukha",
-        note: "Displacement, memory, tactile language",
+        id: "rantau",
         image: worksRantau,
       },
       {
-        label: "04 / Lawrence Abu Hamdan",
-        note: "Voice, contradiction, sonic evidence",
+        id: "lawrenceAbuHamdan",
         image: worksLawrenceAbuHamdan,
       },
       {
-        label: "05 / Ho Tzu Nyen",
-        note: "Namelessness, identity fragmentation, silence",
+        id: "hoTzuNyen",
         image: worksHoTzuNyen,
       },
       {
-        label: "06 / Felix Gonzalez-Torres",
-        note: "Time, intimacy, synchronized loss",
+        id: "felixGonzalezTorres",
         image: worksFelixGonzalezTorres,
       },
       {
-        label: "07 / Pipilotti Rist",
-        note: "Immersive color and interior voice",
+        id: "pipilottiRist",
         image: worksPipilottiRist,
       },
       {
-        label: "08 / Theresa Hak Kyung Cha",
-        note: "Silent articulation and unfinished voice",
+        id: "theresaHakKyungCha",
         image: worksTheresaHakKyungCha,
       },
       {
-        label: "09 / Kana Kim",
-        note: "Language, material trace, refusal",
+        id: "kanaKim",
         image: worksKanaKim,
       },
       {
-        label: "10 / At the Threshold",
-        note: "Participatory threshold and audience voice",
+        id: "atTheThreshold",
         image: programmeThreshold,
       },
     ],
@@ -119,22 +98,17 @@ export const archivePages: ArchivePage[] = [
   {
     id: "programme",
     path: "/archive/public-programme-brochure",
-    title: "Public Programme & Brochure",
-    subtitle: "Audience-facing material: threshold happening, tour guide, and brochure page for the public programme.",
     items: [
       {
-        label: "01 / At the Threshold",
-        note: "Participatory happening and audience voice",
+        id: "threshold",
         image: programmeThreshold,
       },
       {
-        label: "02 / Brochure / Tour Guide",
-        note: "Visitor guide and exhibition route",
+        id: "tourGuide",
         image: programmeTourGuide,
       },
       {
-        label: "03 / Brochure / At the Threshold",
-        note: "Public programme page and spatial voice",
+        id: "brochureThreshold",
         image: programmeBrochureThreshold,
       },
     ],

@@ -60,7 +60,7 @@ function HeroCopy() {
         <p className="leading-[0.96]">OF VOICE</p>
       </div>
       <p className="[word-break:break-word] font-['Cormorant_Garamond:Bold',sans-serif] font-bold h-[278px] leading-[0.96] relative shrink-0 text-[#211e19] text-[78px] w-[610px]">When Identity Speaks before the Self</p>
-      <p className="[word-break:break-word] font-['Inter:Regular',sans-serif] font-normal h-[135px] leading-[1.45] not-italic relative shrink-0 text-[#5f564b] text-[20px] w-[600px]">A Snow White group proposal led by Sze Wa Ting, examining silence as a sonic and political condition shaped by identity, in-betweenness, and the architecture of the Church of the Light.</p>
+      <p className="[word-break:break-word] font-['Inter:Regular',sans-serif] font-normal h-[135px] leading-[1.45] not-italic relative shrink-0 text-[#5f564b] text-[20px] w-[600px]">This curatorial proposal explores silence as both a sonic and political condition, shaped by identity, in-betweenness, and the spatial architecture of the Church of the Light.</p>
       <p className="[word-break:break-word] font-['Inter:Regular',sans-serif] font-normal h-[30px] leading-[1.38] not-italic relative shrink-0 text-[#211e19] text-[14px] w-[600px]">Church of the Light, Osaka / 28 Mar - 30 Apr 2026</p>
     </div>
   );
@@ -425,7 +425,7 @@ function PersonalPositioning() {
 
 export default function PortfolioDesktop1440SnowWhiteHumanisticEditorial() {
   return (
-    <div className="bg-[#e9e0cb] content-stretch flex flex-col gap-[58px] items-start pb-[56px] pt-[48px] px-[56px] relative size-full" data-name="Portfolio / Desktop 1440 - Snow White / Humanistic Editorial">
+    <div className="bg-[#e9e0cb] content-stretch flex flex-col gap-[58px] items-start pb-[56px] pt-[48px] px-[56px] relative size-full" data-name="Portfolio / Desktop 1440 - Humanistic Editorial">
       <TopNavigation />
       <div className="bg-[rgba(180,166,143,0.72)] h-px relative shrink-0 w-full" data-name="Rule" />
       <HeroProjectIntroduction />

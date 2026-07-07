@@ -100,5 +100,94 @@
         "title": "Public Programme & Brochure"
       }
     ]
+  },
+  "archivePages": {
+    "openImage": "Open {{label}} image",
+    "research": {
+      "title": "Research & Site Archive",
+      "subtitle": "Concept map, Church of the Light site material, visitor route, and participatory prompt.",
+      "items": {
+        "mindMap": {
+          "label": "01 / Mind Map",
+          "note": "Research structure and conceptual mapping"
+        },
+        "siteView": {
+          "label": "02 / Site View",
+          "note": "Church site and spatial atmosphere"
+        },
+        "exhibitionPlan": {
+          "label": "03 / Exhibition Plan",
+          "note": "Visitor path and work placement"
+        },
+        "questionnaire": {
+          "label": "04 / Questionnaire",
+          "note": "Participatory research prompt"
+        }
+      }
+    },
+    "works": {
+      "title": "Selected Works Path",
+      "subtitle": "A route through obstruction, sonic evidence, synchronized time, immersion, and material trace.",
+      "items": {
+        "monaHatoum": {
+          "label": "01 / Mona Hatoum",
+          "note": "Bodily obstruction as threshold"
+        },
+        "glennLigon": {
+          "label": "02 / Glenn Ligon",
+          "note": "Text erosion and racial in-betweenness"
+        },
+        "rantau": {
+          "label": "03 / Lethokuhle Msimang & Veronika Yadukha",
+          "note": "Displacement, memory, tactile language"
+        },
+        "lawrenceAbuHamdan": {
+          "label": "04 / Lawrence Abu Hamdan",
+          "note": "Voice, contradiction, sonic evidence"
+        },
+        "hoTzuNyen": {
+          "label": "05 / Ho Tzu Nyen",
+          "note": "Namelessness, identity fragmentation, silence"
+        },
+        "felixGonzalezTorres": {
+          "label": "06 / Felix Gonzalez-Torres",
+          "note": "Time, intimacy, synchronized loss"
+        },
+        "pipilottiRist": {
+          "label": "07 / Pipilotti Rist",
+          "note": "Immersive color and interior voice"
+        },
+        "theresaHakKyungCha": {
+          "label": "08 / Theresa Hak Kyung Cha",
+          "note": "Silent articulation and unfinished voice"
+        },
+        "kanaKim": {
+          "label": "09 / Kana Kim",
+          "note": "Language, material trace, refusal"
+        },
+        "atTheThreshold": {
+          "label": "10 / At the Threshold",
+          "note": "Participatory threshold and audience voice"
+        }
+      }
+    },
+    "programme": {
+      "title": "Public Programme & Brochure",
+      "subtitle": "Audience-facing material: threshold happening, tour guide, and brochure page for the public programme.",
+      "items": {
+        "threshold": {
+          "label": "01 / At the Threshold",
+          "note": "Participatory happening and audience voice"
+        },
+        "tourGuide": {
+          "label": "02 / Brochure / Tour Guide",
+          "note": "Visitor guide and exhibition route"
+        },
+        "brochureThreshold": {
+          "label": "03 / Brochure / At the Threshold",
+          "note": "Public programme page and spatial voice"
+        }
+      }
+    }
   }
 }

@@ -100,5 +100,94 @@
         "title": "公共项目与手册"
       }
     ]
+  },
+  "archivePages": {
+    "openImage": "打开{{label}}图片",
+    "research": {
+      "title": "研究与场地档案",
+      "subtitle": "概念图、光之教堂场地材料、观众动线与参与式提问。",
+      "items": {
+        "mindMap": {
+          "label": "01 / 思维导图",
+          "note": "研究结构与概念梳理"
+        },
+        "siteView": {
+          "label": "02 / 场地视图",
+          "note": "教堂场地与空间氛围"
+        },
+        "exhibitionPlan": {
+          "label": "03 / 展览平面图",
+          "note": "观众路径与作品布置"
+        },
+        "questionnaire": {
+          "label": "04 / 问卷",
+          "note": "参与式研究提问"
+        }
+      }
+    },
+    "works": {
+      "title": "参照作品路径",
+      "subtitle": "一条穿过阻隔、声音证据、同步时间、沉浸与物质痕迹的路径。",
+      "items": {
+        "monaHatoum": {
+          "label": "01 / Mona Hatoum",
+          "note": "身体阻隔作为阈限"
+        },
+        "glennLigon": {
+          "label": "02 / Glenn Ligon",
+          "note": "文本侵蚀与种族夹缝状态"
+        },
+        "rantau": {
+          "label": "03 / Lethokuhle Msimang & Veronika Yadukha",
+          "note": "流离、记忆与触觉语言"
+        },
+        "lawrenceAbuHamdan": {
+          "label": "04 / Lawrence Abu Hamdan",
+          "note": "声音、矛盾与声学证据"
+        },
+        "hoTzuNyen": {
+          "label": "05 / Ho Tzu Nyen",
+          "note": "无名状态、身份碎片与沉默"
+        },
+        "felixGonzalezTorres": {
+          "label": "06 / Felix Gonzalez-Torres",
+          "note": "时间、亲密与同步的失落"
+        },
+        "pipilottiRist": {
+          "label": "07 / Pipilotti Rist",
+          "note": "沉浸式色彩与内在声音"
+        },
+        "theresaHakKyungCha": {
+          "label": "08 / Theresa Hak Kyung Cha",
+          "note": "无声发声与未完成的声音"
+        },
+        "kanaKim": {
+          "label": "09 / Kana Kim",
+          "note": "语言、物质痕迹与拒绝"
+        },
+        "atTheThreshold": {
+          "label": "10 / At the Threshold",
+          "note": "参与式阈限与观众声音"
+        }
+      }
+    },
+    "programme": {
+      "title": "公共项目与手册",
+      "subtitle": "面向观众的材料：阈限参与活动、导览手册与公共项目手册页面。",
+      "items": {
+        "threshold": {
+          "label": "01 / At the Threshold",
+          "note": "参与式活动与观众声音"
+        },
+        "tourGuide": {
+          "label": "02 / 手册 / 导览",
+          "note": "观众导览与展览路径"
+        },
+        "brochureThreshold": {
+          "label": "03 / 手册 / At the Threshold",
+          "note": "公共项目页面与空间声音"
+        }
+      }
+    }
   }
 }

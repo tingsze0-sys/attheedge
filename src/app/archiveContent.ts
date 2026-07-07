@@ -3,9 +3,13 @@ import researchSiteView from "../assets/archive/research-site-view.jpg";
 import researchExhibitionPlan from "../assets/archive/research-exhibition-plan.jpg";
 import researchQuestionnaire from "../assets/archive/research-questionnaire.jpg";
 import worksMonaHatoum from "../assets/archive/works-mona-hatoum.jpg";
+import worksGlennLigon from "../assets/archive/works-glenn-ligon.jpg";
+import worksRantau from "../assets/archive/works-rantau.jpg";
 import worksLawrenceAbuHamdan from "../assets/archive/works-lawrence-abu-hamdan.jpg";
+import worksHoTzuNyen from "../assets/archive/works-ho-tzu-nyen.jpg";
 import worksFelixGonzalezTorres from "../assets/archive/works-felix-gonzalez-torres.jpg";
 import worksPipilottiRist from "../assets/archive/works-pipilotti-rist.jpg";
+import worksTheresaHakKyungCha from "../assets/archive/works-theresa-hak-kyung-cha.jpg";
 import worksKanaKim from "../assets/archive/works-kana-kim.jpg";
 import programmeThreshold from "../assets/archive/programme-threshold.jpg";
 import programmeTourGuide from "../assets/archive/programme-tour-guide.jpg";
@@ -66,24 +70,49 @@ export const archivePages: ArchivePage[] = [
         image: worksMonaHatoum,
       },
       {
-        label: "02 / Lawrence Abu Hamdan",
+        label: "02 / Glenn Ligon",
+        note: "Text erosion and racial in-betweenness",
+        image: worksGlennLigon,
+      },
+      {
+        label: "03 / Lethokuhle Msimang & Veronika Yadukha",
+        note: "Displacement, memory, tactile language",
+        image: worksRantau,
+      },
+      {
+        label: "04 / Lawrence Abu Hamdan",
         note: "Voice, contradiction, sonic evidence",
         image: worksLawrenceAbuHamdan,
       },
       {
-        label: "03 / Felix Gonzalez-Torres",
+        label: "05 / Ho Tzu Nyen",
+        note: "Namelessness, identity fragmentation, silence",
+        image: worksHoTzuNyen,
+      },
+      {
+        label: "06 / Felix Gonzalez-Torres",
         note: "Time, intimacy, synchronized loss",
         image: worksFelixGonzalezTorres,
       },
       {
-        label: "04 / Pipilotti Rist",
+        label: "07 / Pipilotti Rist",
         note: "Immersive color and interior voice",
         image: worksPipilottiRist,
       },
       {
-        label: "05 / Kana Kim",
+        label: "08 / Theresa Hak Kyung Cha",
+        note: "Silent articulation and unfinished voice",
+        image: worksTheresaHakKyungCha,
+      },
+      {
+        label: "09 / Kana Kim",
         note: "Language, material trace, refusal",
         image: worksKanaKim,
+      },
+      {
+        label: "10 / At the Threshold",
+        note: "Participatory threshold and audience voice",
+        image: programmeThreshold,
       },
     ],
   },

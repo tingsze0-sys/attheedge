@@ -16,8 +16,9 @@ const archiveRoutes = [
   {
     path: "/archive/selected-works-path",
     title: "Selected Works Path",
-    itemCount: 5,
+    itemCount: 10,
     item: "01 / Mona Hatoum",
+    finalItem: "10 / At the Threshold",
   },
   {
     path: "/archive/public-programme-brochure",
@@ -50,7 +51,7 @@ test("links archive cards to distinct public pages", () => {
   expect(hrefs.some((href) => href?.includes("figma.com"))).toBe(false);
 });
 
-archiveRoutes.forEach(({ path, title, itemCount, item }) => {
+archiveRoutes.forEach(({ path, title, itemCount, item, finalItem }) => {
   test(`renders ${title} as a distinct archive page`, () => {
     window.history.pushState({}, "", path);
 
@@ -58,6 +59,9 @@ archiveRoutes.forEach(({ path, title, itemCount, item }) => {
 
     expect(screen.getByRole("heading", { name: title })).toBeInTheDocument();
     expect(screen.getByText(item)).toBeInTheDocument();
+    if (finalItem) {
+      expect(screen.getByText(finalItem)).toBeInTheDocument();
+    }
     expect(screen.getAllByRole("article")).toHaveLength(itemCount);
     expect(screen.getAllByRole("link")).toHaveLength(itemCount);
     expect(screen.getAllByRole("link").every((link) => link.getAttribute("href")?.endsWith(".jpg"))).toBe(true);

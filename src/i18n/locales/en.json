@@ -84,7 +84,7 @@
   "archive": {
     "label": "Project archive links",
     "heading": "Open the project materials as linked archive pages",
-    "linkText": "Open public link →",
+    "linkText": "Open archive page →",
     "thumbnailAltSuffix": "thumbnail",
     "links": [
       {

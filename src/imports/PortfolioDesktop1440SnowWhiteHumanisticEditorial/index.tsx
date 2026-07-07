@@ -313,8 +313,8 @@ function ArchiveLinkResearchSiteArchive() {
       <div className="content-stretch flex flex-col gap-[14px] items-start overflow-clip p-[18px] relative rounded-[inherit] size-full">
         <ArchiveLinkThumbnailResearchSiteArchive />
         <p className="[word-break:break-word] font-['Cormorant_Garamond:Bold',sans-serif] font-bold h-[36px] leading-[1.16] relative shrink-0 text-[#211e19] text-[22px] w-[380px]">{`Research & Site Archive`}</p>
-        <a className="[word-break:break-word] block font-['Inter:Semi_Bold',sans-serif] font-semibold h-[28px] leading-[0] not-italic relative shrink-0 text-[#8e4b37] text-[14px] w-[380px]" href="/#archive-research" target="_blank" rel="noreferrer">
-          <p className="cursor-pointer leading-[1.26]">Open public link</p>
+        <a className="[word-break:break-word] block font-['Inter:Semi_Bold',sans-serif] font-semibold h-[28px] leading-[0] not-italic relative shrink-0 text-[#8e4b37] text-[14px] w-[380px]" href="/archive/research-site-archive">
+          <p className="cursor-pointer leading-[1.26]">Open archive page</p>
         </a>
       </div>
       <div aria-hidden className="absolute border border-[#b4a68f] border-solid inset-0 pointer-events-none rounded-[2px]" />
@@ -337,8 +337,8 @@ function ArchiveLinkSelectedWorksPath() {
       <div className="content-stretch flex flex-col gap-[14px] items-start overflow-clip p-[18px] relative rounded-[inherit] size-full">
         <ArchiveLinkThumbnailSelectedWorksPath />
         <p className="[word-break:break-word] font-['Cormorant_Garamond:Bold',sans-serif] font-bold h-[36px] leading-[1.16] relative shrink-0 text-[#211e19] text-[22px] w-[380px]">Selected Works Path</p>
-        <a className="[word-break:break-word] block font-['Inter:Semi_Bold',sans-serif] font-semibold h-[28px] leading-[0] not-italic relative shrink-0 text-[#66724b] text-[14px] w-[380px]" href="/#archive-works" target="_blank" rel="noreferrer">
-          <p className="cursor-pointer leading-[1.26]">Open public link</p>
+        <a className="[word-break:break-word] block font-['Inter:Semi_Bold',sans-serif] font-semibold h-[28px] leading-[0] not-italic relative shrink-0 text-[#66724b] text-[14px] w-[380px]" href="/archive/selected-works-path">
+          <p className="cursor-pointer leading-[1.26]">Open archive page</p>
         </a>
       </div>
       <div aria-hidden className="absolute border border-[#b4a68f] border-solid inset-0 pointer-events-none rounded-[2px]" />
@@ -361,8 +361,8 @@ function ArchiveLinkPublicProgrammeBrochure() {
       <div className="content-stretch flex flex-col gap-[14px] items-start overflow-clip p-[18px] relative rounded-[inherit] size-full">
         <ArchiveLinkThumbnailPublicProgrammeBrochure />
         <p className="[word-break:break-word] font-['Cormorant_Garamond:Bold',sans-serif] font-bold h-[36px] leading-[1.16] relative shrink-0 text-[#211e19] text-[22px] w-[380px]">{`Public Programme & Brochure`}</p>
-        <a className="[word-break:break-word] block font-['Inter:Semi_Bold',sans-serif] font-semibold h-[28px] leading-[0] not-italic relative shrink-0 text-[#6f543f] text-[14px] w-[380px]" href="/#archive-programme" target="_blank" rel="noreferrer">
-          <p className="cursor-pointer leading-[1.26]">Open public link</p>
+        <a className="[word-break:break-word] block font-['Inter:Semi_Bold',sans-serif] font-semibold h-[28px] leading-[0] not-italic relative shrink-0 text-[#6f543f] text-[14px] w-[380px]" href="/archive/public-programme-brochure">
+          <p className="cursor-pointer leading-[1.26]">Open archive page</p>
         </a>
       </div>
       <div aria-hidden className="absolute border border-[#b4a68f] border-solid inset-0 pointer-events-none rounded-[2px]" />

@@ -2,6 +2,8 @@ import { useEffect, useState } from "react";
 import { motion, useReducedMotion } from "motion/react";
 import { useTranslation } from "react-i18next";
 import "../i18n";
+import { ArchiveMaterialPage } from "./ArchiveMaterialPage";
+import { getArchivePageByPath } from "./archiveContent";
 import keyVisual from "../imports/PortfolioDesktop1440SnowWhiteHumanisticEditorial/6e04e0d2a171306c210dea10b7b5d67cb54dcd92.png";
 import archiveResearch from "../imports/PortfolioDesktop1440SnowWhiteHumanisticEditorial/2782bb92a2fabb7ea54e17ebbefabbe3801aa0af.png";
 import archiveWorks from "../imports/PortfolioDesktop1440SnowWhiteHumanisticEditorial/a24be9d85c610dee68206a391b48c51a4deeb5b5.png";
@@ -67,19 +69,19 @@ const archiveAssets = [
     id: "research",
     color: "text-[#8e4b37]",
     image: archiveResearch,
-    href: "/#archive-research",
+    href: "/archive/research-site-archive",
   },
   {
     id: "works",
     color: "text-[#66724b]",
     image: archiveWorks,
-    href: "/#archive-works",
+    href: "/archive/selected-works-path",
   },
   {
     id: "programme",
     color: "text-[#6f543f]",
     image: archiveProgramme,
-    href: "/#archive-programme",
+    href: "/archive/public-programme-brochure",
   },
 ];
 
@@ -298,8 +300,6 @@ function AppContent() {
                   transition={{ type: "spring", stiffness: 520, damping: 30 }}
                   className={`mt-3 block font-['Inter'] text-[14px] font-semibold ${link.color}`}
                   href={link.href}
-                  target="_blank"
-                  rel="noreferrer"
                 >
                   {archive.linkText}
                 </motion.a>
@@ -314,5 +314,11 @@ function AppContent() {
 }
 
 export default function App() {
+  const archivePage = getArchivePageByPath(window.location.pathname);
+
+  if (archivePage) {
+    return <ArchiveMaterialPage page={archivePage} />;
+  }
+
   return <AppContent />;
 }

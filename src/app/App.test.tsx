@@ -6,6 +6,27 @@ import App from "./App";
 const hasName = (expected: string) => (name: string) =>
   name.replace(/\s+/g, " ").trim() === expected;
 
+const archiveRoutes = [
+  {
+    path: "/archive/research-site-archive",
+    title: "Research & Site Archive",
+    itemCount: 4,
+    item: "01 / Mind Map",
+  },
+  {
+    path: "/archive/selected-works-path",
+    title: "Selected Works Path",
+    itemCount: 5,
+    item: "01 / Mona Hatoum",
+  },
+  {
+    path: "/archive/public-programme-brochure",
+    title: "Public Programme & Brochure",
+    itemCount: 3,
+    item: "01 / At the Threshold",
+  },
+];
+
 test("switches visible portfolio text from English to Chinese", async () => {
   const user = userEvent.setup();
 
@@ -19,15 +40,24 @@ test("switches visible portfolio text from English to Chinese", async () => {
   expect(screen.getByText("身份先于自我发声之时")).toBeInTheDocument();
 });
 
-test("uses public in-page links for archive cards", () => {
+test("links archive cards to distinct public pages", () => {
   render(<App />);
 
   const archiveLinks = screen.getAllByRole("link");
   const hrefs = archiveLinks.map((link) => link.getAttribute("href"));
 
-  expect(hrefs).toEqual(["/#archive-research", "/#archive-works", "/#archive-programme"]);
+  expect(hrefs).toEqual(archiveRoutes.map((route) => route.path));
   expect(hrefs.some((href) => href?.includes("figma.com"))).toBe(false);
-  expect(document.getElementById("archive-research")).toBeInTheDocument();
-  expect(document.getElementById("archive-works")).toBeInTheDocument();
-  expect(document.getElementById("archive-programme")).toBeInTheDocument();
+});
+
+archiveRoutes.forEach(({ path, title, itemCount, item }) => {
+  test(`renders ${title} as a distinct archive page`, () => {
+    window.history.pushState({}, "", path);
+
+    render(<App />);
+
+    expect(screen.getByRole("heading", { name: title })).toBeInTheDocument();
+    expect(screen.getByText(item)).toBeInTheDocument();
+    expect(screen.getAllByRole("article")).toHaveLength(itemCount);
+  });
 });

@@ -280,20 +280,22 @@ function AppContent() {
           <motion.div
             whileTap={reduceMotion ? {} : { scale: 0.992, y: 2 }}
             transition={{ type: "spring", stiffness: 360, damping: 30 }}
-            className="border border-[#211e19] bg-[#050505] p-5 text-white shadow-[0_24px_70px_rgba(33,30,25,0.24)] lg:p-7"
+            className="border-y border-[#b4a68f] bg-[#efe6d2]/70 py-3 text-[#211e19] lg:border lg:p-4"
           >
-            <div className="mb-4 flex items-center justify-between gap-4 border-b border-white/18 pb-4 font-['Inter'] text-[11px] font-semibold uppercase tracking-[0.16em] text-white/72">
+            <div className="mb-2 flex items-center justify-between gap-4 px-1 font-['Inter'] text-[10px] font-semibold uppercase tracking-[0.16em] text-[#8e4b37] lg:mb-3">
               <span>Artwork Logic</span>
               <span>01-07</span>
             </div>
-            <div className="divide-y divide-white/14">
+            <div className="grid gap-2 sm:grid-cols-2 lg:gap-3">
               {selectedWorks.logic.map((item) => (
-                <article key={item.number} className="grid gap-2 py-4 sm:grid-cols-[76px_minmax(0,1fr)] lg:py-5">
-                  <p className="font-['Inter'] text-[28px] font-black leading-none tracking-[-0.02em] text-white lg:text-[34px]">{item.number}</p>
+                <article key={item.number} className="grid grid-cols-[34px_minmax(0,1fr)] gap-2 border-t border-[#b4a68f]/75 px-1 py-2.5 sm:block sm:border sm:border-[#b4a68f]/75 sm:bg-[#e9e0cb]/55 sm:p-3">
+                  <p className="font-['Inter'] text-[12px] font-black leading-none tracking-[0.08em] text-[#8e4b37] sm:mb-2">{item.number}</p>
                   <div>
-                    <h3 className="font-['Inter'] text-[22px] font-black leading-[1.05] tracking-[-0.01em] text-white lg:text-[28px]">{item.title}</h3>
-                    <p className="mt-2 font-['Inter'] text-[14px] font-bold leading-[1.32] text-white/92 lg:text-[16px]">{item.artist}</p>
-                    <p className="mt-2 font-['Inter'] text-[14px] leading-[1.5] text-white/76 lg:text-[16px]">{item.description}</p>
+                    <h3 className="font-['Inter'] text-[14px] font-black leading-[1.1] tracking-[-0.01em] text-[#211e19] lg:text-[15px]">{item.title}</h3>
+                    <p className="mt-1 font-['Inter'] text-[11px] font-bold leading-[1.3] text-[#5f564b] lg:text-[12px]">{item.artist}</p>
+                    <p className="mt-1 font-['Inter'] text-[11px] leading-[1.35] text-[#5f564b] [display:-webkit-box] [-webkit-box-orient:vertical] [-webkit-line-clamp:2] overflow-hidden lg:[display:block] lg:text-[12px]">
+                      {item.description}
+                    </p>
                   </div>
                 </article>
               ))}

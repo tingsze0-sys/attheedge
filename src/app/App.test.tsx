@@ -22,9 +22,10 @@ const archiveRoutes = [
   },
   {
     path: "/archive/public-programme-brochure",
-    title: "Public Programme & Brochure",
-    itemCount: 3,
-    item: "01 / At the Threshold",
+    title: "Print",
+    itemCount: 14,
+    item: "01 / Cover",
+    finalItem: "14 / Acknowledgements",
   },
 ];
 
@@ -52,8 +53,8 @@ test("keeps the selected language on archive pages", async () => {
 
   render(<App />);
 
-  expect(screen.getByRole("heading", { name: "公共项目与手册" })).toBeInTheDocument();
-  expect(screen.getByText("02 / 手册 / 导览")).toBeInTheDocument();
+  expect(screen.getByRole("heading", { name: "Print" })).toBeInTheDocument();
+  expect(screen.getByText("02 / 策展陈述")).toBeInTheDocument();
 });
 
 test("links archive cards to distinct public pages", () => {

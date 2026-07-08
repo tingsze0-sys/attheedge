@@ -9,12 +9,56 @@ type ArchiveItemCopy = {
 type ArchivePageCopy = {
   title: string;
   subtitle: string;
+  printHeading?: string;
   items: Record<string, ArchiveItemCopy>;
+};
+
+const brochureGridPlacement = (index: number) => {
+  if (index === 0) return "lg:col-span-2 lg:col-start-2";
+  if (index === 1) return "lg:col-span-2 lg:col-start-4";
+  return "lg:col-span-2";
 };
 
 export function ArchiveMaterialPage({ page }: { page: ArchivePage }) {
   const { t } = useTranslation();
   const pageCopy = t(`archivePages.${page.id}`, { returnObjects: true }) as ArchivePageCopy;
+
+  if (page.id === "programme") {
+    return (
+      <main className="min-h-screen bg-[#050505] px-3 py-8 text-white sm:px-8 lg:px-14 lg:py-16">
+        <div className="mx-auto max-w-[1120px]">
+          <section className="mx-auto max-w-[760px] text-center">
+            <h1 className="font-['Inter'] text-[42px] font-black leading-none tracking-[-0.03em] text-white sm:text-[68px] lg:text-[76px]">
+              {pageCopy.printHeading ?? "Print"}
+            </h1>
+          </section>
+
+          <section className="mt-8 grid grid-cols-2 gap-x-3 gap-y-4 sm:mt-12 sm:gap-x-7 sm:gap-y-9 lg:mt-16 lg:grid-cols-6 lg:gap-x-9 lg:gap-y-10">
+            {page.items.map((item, index) => {
+              const itemCopy = pageCopy.items[item.id];
+
+              return (
+                <a
+                  key={item.id}
+                  className={`block focus:outline-none focus-visible:ring-2 focus-visible:ring-white/55 ${brochureGridPlacement(index)}`}
+                  href={item.image}
+                  aria-label={t("archivePages.openImage", { label: itemCopy.label })}
+                >
+                  <article className="h-full">
+                    <div className="overflow-hidden bg-[#111] shadow-[0_20px_46px_rgba(0,0,0,0.48)] transition duration-300 hover:scale-[1.012]">
+                      <img className="w-full object-contain" src={item.image} alt={`${pageCopy.title} - ${itemCopy.label}`} />
+                    </div>
+                    <p className="sr-only">{itemCopy.label}</p>
+                    <p className="sr-only">{itemCopy.note}</p>
+                  </article>
+                </a>
+              );
+            })}
+          </section>
+        </div>
+      </main>
+    );
+  }
 
   return (
     <main className="min-h-screen bg-[#e9e0cb] px-5 py-8 text-[#211e19] sm:px-8 lg:px-14 lg:py-14">

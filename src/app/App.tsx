@@ -4,7 +4,7 @@ import { useTranslation } from "react-i18next";
 import "../i18n";
 import { ArchiveMaterialPage } from "./ArchiveMaterialPage";
 import { getArchivePageByPath } from "./archiveContent";
-import keyVisual from "../imports/PortfolioDesktop1440SnowWhiteHumanisticEditorial/6e04e0d2a171306c210dea10b7b5d67cb54dcd92.png";
+import heroMotion from "../assets/archive/distributed-final.mp4";
 import archiveResearch from "../imports/PortfolioDesktop1440SnowWhiteHumanisticEditorial/2782bb92a2fabb7ea54e17ebbefabbe3801aa0af.png";
 import archiveWorks from "../imports/PortfolioDesktop1440SnowWhiteHumanisticEditorial/a24be9d85c610dee68206a391b48c51a4deeb5b5.png";
 import archiveProgramme from "../imports/PortfolioDesktop1440SnowWhiteHumanisticEditorial/9efed19018c1cc37d70dcd107d10269fb85107d5.png";
@@ -46,11 +46,18 @@ type RegisterItem = {
   copy: string;
 };
 
+type ArtworkLogicItem = {
+  number: string;
+  title: string;
+  artist: string;
+  description: string;
+};
+
 type SelectedWorksCopy = {
   label: string;
   heading: string;
   body: string;
-  items: string[];
+  logic: ArtworkLogicItem[];
 };
 
 type ArchiveCopy = {
@@ -194,8 +201,8 @@ function AppContent() {
           </div>
 
           <figure className="space-y-3 self-start lg:pt-12">
-            <PressCard className="aspect-[16/10] bg-[#d8ccb4] p-0 lg:aspect-[662/371]">
-              <img src={keyVisual} alt={project.imageAlt} className="h-full w-full object-cover" />
+            <PressCard className="aspect-video bg-[#050505] p-0">
+              <video src={heroMotion} aria-label={project.imageAlt} className="h-full w-full object-cover" autoPlay loop muted playsInline preload="auto" />
             </PressCard>
             <figcaption className="flex justify-between gap-4 font-['Inter'] text-[10px] font-semibold uppercase leading-[1.2] tracking-[0.08em] text-[#6f543f] lg:text-[12px]">
               <span>{project.keyVisualLabel}</span>
@@ -270,11 +277,28 @@ function AppContent() {
               {selectedWorks.body}
             </p>
           </div>
-          <PressCard className="divide-y divide-[#b4a68f]/70 p-0 font-['Inter'] text-[15px] leading-[1.5] text-[#5f564b] lg:text-[17px]">
-            {selectedWorks.items.map((item) => (
-              <p key={item} className="p-4 lg:p-6">{item}</p>
-            ))}
-          </PressCard>
+          <motion.div
+            whileTap={reduceMotion ? {} : { scale: 0.992, y: 2 }}
+            transition={{ type: "spring", stiffness: 360, damping: 30 }}
+            className="border border-[#211e19] bg-[#050505] p-5 text-white shadow-[0_24px_70px_rgba(33,30,25,0.24)] lg:p-7"
+          >
+            <div className="mb-4 flex items-center justify-between gap-4 border-b border-white/18 pb-4 font-['Inter'] text-[11px] font-semibold uppercase tracking-[0.16em] text-white/72">
+              <span>Artwork Logic</span>
+              <span>01-07</span>
+            </div>
+            <div className="divide-y divide-white/14">
+              {selectedWorks.logic.map((item) => (
+                <article key={item.number} className="grid gap-2 py-4 sm:grid-cols-[76px_minmax(0,1fr)] lg:py-5">
+                  <p className="font-['Inter'] text-[28px] font-black leading-none tracking-[-0.02em] text-white lg:text-[34px]">{item.number}</p>
+                  <div>
+                    <h3 className="font-['Inter'] text-[22px] font-black leading-[1.05] tracking-[-0.01em] text-white lg:text-[28px]">{item.title}</h3>
+                    <p className="mt-2 font-['Inter'] text-[14px] font-bold leading-[1.32] text-white/92 lg:text-[16px]">{item.artist}</p>
+                    <p className="mt-2 font-['Inter'] text-[14px] leading-[1.5] text-white/76 lg:text-[16px]">{item.description}</p>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </motion.div>
         </section>
 
         <section className="mt-12 space-y-5 border-t border-[#b4a68f]/70 pt-10 lg:mt-14">
@@ -294,11 +318,13 @@ function AppContent() {
                 <div className="overflow-hidden">
                   <img src={link.image} alt={`${link.title} ${archive.thumbnailAltSuffix}`} className="aspect-[16/9] w-full object-cover transition duration-500 group-active:scale-[1.025]" />
                 </div>
-                <h3 className="mt-4 font-['Cormorant_Garamond'] text-[24px] font-bold leading-[1.1] lg:text-[26px]">{link.title}</h3>
+                {link.id !== "programme" ? (
+                  <h3 className="mt-4 font-['Cormorant_Garamond'] text-[24px] font-bold leading-[1.1] lg:text-[26px]">{link.title}</h3>
+                ) : null}
                 <motion.a
                   whileTap={reduceMotion ? {} : { x: 7 }}
                   transition={{ type: "spring", stiffness: 520, damping: 30 }}
-                  className={`mt-3 block font-['Inter'] text-[14px] font-semibold ${link.color}`}
+                  className={`${link.id === "programme" ? "mt-5" : "mt-3"} block font-['Inter'] text-[14px] font-semibold ${link.color}`}
                   href={link.href}
                 >
                   {archive.linkText}

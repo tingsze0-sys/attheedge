@@ -348,7 +348,7 @@ function ArchiveLinkSelectedWorksPath() {
 
 function ArchiveLinkThumbnailPublicProgrammeBrochure() {
   return (
-    <div className="h-[180px] pointer-events-none relative shrink-0 w-[380px]" data-name="Archive Link Thumbnail / Public Programme & Brochure">
+    <div className="h-[180px] pointer-events-none relative shrink-0 w-[380px]" data-name="Archive Link Thumbnail / Print">
       <img alt="" className="absolute inset-0 max-w-none object-cover size-full" src={imgArchiveLinkThumbnailPublicProgrammeBrochure} />
       <div aria-hidden className="absolute border border-[rgba(111,84,63,0.45)] border-solid inset-0" />
     </div>
@@ -357,10 +357,9 @@ function ArchiveLinkThumbnailPublicProgrammeBrochure() {
 
 function ArchiveLinkPublicProgrammeBrochure() {
   return (
-    <div className="bg-[#efe6d2] relative rounded-[2px] shrink-0 w-[416px]" data-name="Archive Link / Public Programme & Brochure">
+    <div className="bg-[#efe6d2] relative rounded-[2px] shrink-0 w-[416px]" data-name="Archive Link / Print">
       <div className="content-stretch flex flex-col gap-[14px] items-start overflow-clip p-[18px] relative rounded-[inherit] size-full">
         <ArchiveLinkThumbnailPublicProgrammeBrochure />
-        <p className="[word-break:break-word] font-['Cormorant_Garamond:Bold',sans-serif] font-bold h-[36px] leading-[1.16] relative shrink-0 text-[#211e19] text-[22px] w-[380px]">{`Public Programme & Brochure`}</p>
         <a className="[word-break:break-word] block font-['Inter:Semi_Bold',sans-serif] font-semibold h-[28px] leading-[0] not-italic relative shrink-0 text-[#6f543f] text-[14px] w-[380px]" href="/archive/public-programme-brochure">
           <p className="cursor-pointer leading-[1.26]">Open archive page</p>
         </a>

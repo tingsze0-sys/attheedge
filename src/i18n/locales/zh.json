@@ -14,9 +14,9 @@
     "intro": "这一策展方案探索沉默作为声学与政治处境，如何由身份、夹缝状态与光之教堂的空间建筑共同塑造。",
     "location": "光之教堂 / 茨木春日丘教会，大阪",
     "dates": "2026年3月28日–4月30日",
-    "caption": "声音如波 / 沉默如阈限",
-    "keyVisualLabel": "主视觉",
-    "imageAlt": "《声之边缘》主视觉"
+    "caption": "动态声音场 / 沉默如阈限",
+    "keyVisualLabel": "动态视觉",
+    "imageAlt": "《声之边缘》的黑白动态声波视觉"
   },
   "metadata": [
     {
@@ -73,12 +73,51 @@
   ],
   "selectedWorks": {
     "label": "参照作品",
-    "heading": "一条穿过阻隔、翻译、抹除与回返的路径",
-    "body": "作品清单勾勒出一条从身体阻滞到集体记忆，再走向亲密而不稳定的发声形式的运动路线。",
-    "items": [
-      "Mona Hatoum — Impenetrable / Glenn Ligon — Untitled / Lethokuhle Msimang & Veronika Yadukha — RANTAU",
-      "Lawrence Abu Hamdan — Contra Diction / Ho Tzu Nyen — The Nameless / Felix Gonzalez-Torres — Untitled (Perfect Lovers)",
-      "Pipilotti Rist — Administrating Eternity / Theresa Hak Kyung Cha — Mouth to Mouth / Kana Kim — (I) decided to embrace..."
+    "heading": "从阻隔、抹除、生存到回返的作品逻辑",
+    "body": "参照作品被组织为一组关于声音的压力序列：先被阻隔，再被覆盖、抹除、隐藏、动摇、延迟，最后散入未完成的言说。",
+    "logic": [
+      {
+        "number": "01",
+        "title": "身体阻隔",
+        "artist": "Mona Hatoum, Impenetrable",
+        "description": "以吸引与距离引入展览：某物可以被靠近，却无法真正进入。"
+      },
+      {
+        "number": "02",
+        "title": "被覆盖的声音",
+        "artist": "Glenn Ligon, Untitled (I Feel Most Colored When I Am Thrown Against a Sharp White Background)",
+        "description": "呈现语言与身份如何在主导空间中变得模糊、重复，并难以被阅读。"
+      },
+      {
+        "number": "03",
+        "title": "集体抹除",
+        "artist": "Lethokuhle Msimang & Veronika Yadukha, RANTAU",
+        "description": "将沉默连接至流离、语言、记忆与文化失落。"
+      },
+      {
+        "number": "04",
+        "title": "言说作为生存",
+        "artist": "Lawrence Abu Hamdan, Contra Diction",
+        "description": "探讨当开放并不安全时，发声如何成为一种隐藏自身的方式。"
+      },
+      {
+        "number": "05",
+        "title": "不稳定的主体性",
+        "artist": "Ho Tzu Nyen, The Nameless",
+        "description": "追问当主体无法被完整命名、识别或定位时，会发生什么。"
+      },
+      {
+        "number": "06",
+        "title": "时间性的沉默",
+        "artist": "Felix Gonzalez-Torres, 'Untitled' (Perfect Lovers)",
+        "description": "将沉默从结构转向时间、失去、不同步与亲密性。"
+      },
+      {
+        "number": "07",
+        "title": "破碎 / 未完成的言说",
+        "artist": "Pipilotti Rist, Administrating Eternity; Theresa Hak Kyung Cha, Mouth to Mouth; Kana Kim, (I) decided to embrace the in-betweenness - A sphere of Awai",
+        "description": "将展览推进至感官暧昧、破碎语言、翻译，以及永远未完整抵达的声音。"
+      }
     ]
   },
   "archive": {
@@ -97,7 +136,7 @@
       },
       {
         "id": "programme",
-        "title": "公共项目与手册"
+        "title": "Print"
       }
     ]
   },
@@ -172,22 +211,67 @@
       }
     },
     "programme": {
-      "title": "公共项目与手册",
-      "subtitle": "面向观众的材料：阈限参与活动、导览手册与公共项目手册页面。",
+      "title": "Print",
+      "subtitle": "",
       "items": {
-        "threshold": {
-          "label": "01 / At the Threshold",
-          "note": "参与式活动与观众声音"
+        "brochureSpread01": {
+          "label": "01 / 封面",
+          "note": "开篇封面跨页"
         },
-        "tourGuide": {
-          "label": "02 / 手册 / 导览",
-          "note": "观众导览与展览路径"
+        "brochureSpread02": {
+          "label": "02 / 策展陈述",
+          "note": "策展框架跨页"
         },
-        "brochureThreshold": {
-          "label": "03 / 手册 / At the Threshold",
-          "note": "公共项目页面与空间声音"
+        "brochureSpread03": {
+          "label": "03 / 场地理由与导览",
+          "note": "空间路径与观众导览"
+        },
+        "brochureSpread04": {
+          "label": "04 / Mona Hatoum",
+          "note": "Impenetrable 作品跨页"
+        },
+        "brochureSpread05": {
+          "label": "05 / Glenn Ligon",
+          "note": "Untitled 作品跨页"
+        },
+        "brochureSpread06": {
+          "label": "06 / RANTAU",
+          "note": "集体抹除与翻译跨页"
+        },
+        "brochureSpread07": {
+          "label": "07 / Lawrence Abu Hamdan",
+          "note": "Contra Diction 作品跨页"
+        },
+        "brochureSpread08": {
+          "label": "08 / Ho Tzu Nyen",
+          "note": "The Nameless 作品跨页"
+        },
+        "brochureSpread09": {
+          "label": "09 / Felix Gonzalez-Torres",
+          "note": "Perfect Lovers 作品跨页"
+        },
+        "brochureSpread10": {
+          "label": "10 / Pipilotti Rist",
+          "note": "Administrating Eternity 作品跨页"
+        },
+        "brochureSpread11": {
+          "label": "11 / Theresa Hak Kyung Cha",
+          "note": "Mouth to Mouth 作品跨页"
+        },
+        "brochureSpread12": {
+          "label": "12 / Kana Kim",
+          "note": "A sphere of Awai 作品跨页"
+        },
+        "brochureSpread13": {
+          "label": "13 / At the Threshold",
+          "note": "参与式活动跨页"
+        },
+        "brochureSpread14": {
+          "label": "14 / 致谢",
+          "note": "鸣谢与制作信息跨页"
         }
-      }
+      },
+      "printHeading": "Print"
     }
   }
 }

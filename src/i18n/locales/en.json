@@ -14,9 +14,9 @@
     "intro": "This curatorial proposal explores silence as both a sonic and political condition, shaped by identity, in-betweenness, and the spatial architecture of the Church of the Light.",
     "location": "Church of the Light / Ibaraki Kasugaoka Church, Osaka",
     "dates": "28 Mar–30 Apr 2026",
-    "caption": "Voice as wave / silence as threshold",
-    "keyVisualLabel": "Key visual",
-    "imageAlt": "Key visual for At the Edge of Voice"
+    "caption": "Animated voice field / silence as threshold",
+    "keyVisualLabel": "Animated visual",
+    "imageAlt": "Animated black-and-white voice wave for At the Edge of Voice"
   },
   "metadata": [
     {
@@ -73,12 +73,51 @@
   ],
   "selectedWorks": {
     "label": "Selected works",
-    "heading": "A route through obstruction, translation, erasure, and return",
-    "body": "The works list maps a movement from bodily blockage to collective memory, then toward intimate and unstable forms of address.",
-    "items": [
-      "Mona Hatoum — Impenetrable / Glenn Ligon — Untitled / Lethokuhle Msimang & Veronika Yadukha — RANTAU",
-      "Lawrence Abu Hamdan — Contra Diction / Ho Tzu Nyen — The Nameless / Felix Gonzalez-Torres — Untitled (Perfect Lovers)",
-      "Pipilotti Rist — Administrating Eternity / Theresa Hak Kyung Cha — Mouth to Mouth / Kana Kim — (I) decided to embrace..."
+    "heading": "Artwork logic through obstruction, erasure, survival, and return",
+    "body": "The selected works now read as a sequence of pressures on voice: first blocked, then overwritten, erased, concealed, destabilized, delayed, and finally dispersed into incomplete speech.",
+    "logic": [
+      {
+        "number": "01",
+        "title": "Bodily Obstruction",
+        "artist": "Mona Hatoum, Impenetrable",
+        "description": "Introduces the exhibition through attraction and distance: something can be approached, but not entered."
+      },
+      {
+        "number": "02",
+        "title": "Overwritten Voice",
+        "artist": "Glenn Ligon, Untitled (I Feel Most Colored When I Am Thrown Against a Sharp White Background)",
+        "description": "Shows how language and identity become blurred, repeated, and difficult to read within dominant spaces."
+      },
+      {
+        "number": "03",
+        "title": "Collective Erasure",
+        "artist": "Lethokuhle Msimang & Veronika Yadukha, RANTAU",
+        "description": "Connects silence to displacement, language, memory, and cultural loss."
+      },
+      {
+        "number": "04",
+        "title": "Speech as Survival",
+        "artist": "Lawrence Abu Hamdan, Contra Diction",
+        "description": "Explores how speaking can become a form of concealment when openness is not safe."
+      },
+      {
+        "number": "05",
+        "title": "Unstable Subjecthood",
+        "artist": "Ho Tzu Nyen, The Nameless",
+        "description": "Asks what happens when a subject cannot be fully named, recognised, or located."
+      },
+      {
+        "number": "06",
+        "title": "Temporal Silence",
+        "artist": "Felix Gonzalez-Torres, 'Untitled' (Perfect Lovers)",
+        "description": "Shifts silence from structure to time, loss, desynchronisation, and intimacy."
+      },
+      {
+        "number": "07",
+        "title": "Fragmented / Incomplete Speech",
+        "artist": "Pipilotti Rist, Administrating Eternity; Theresa Hak Kyung Cha, Mouth to Mouth; Kana Kim, (I) decided to embrace the in-betweenness - A sphere of Awai",
+        "description": "Moves the exhibition toward sensory ambiguity, broken language, translation, and voice that never fully arrives."
+      }
     ]
   },
   "archive": {
@@ -97,7 +136,7 @@
       },
       {
         "id": "programme",
-        "title": "Public Programme & Brochure"
+        "title": "Print"
       }
     ]
   },
@@ -172,22 +211,67 @@
       }
     },
     "programme": {
-      "title": "Public Programme & Brochure",
-      "subtitle": "Audience-facing material: threshold happening, tour guide, and brochure page for the public programme.",
+      "title": "Print",
+      "subtitle": "",
       "items": {
-        "threshold": {
-          "label": "01 / At the Threshold",
-          "note": "Participatory happening and audience voice"
+        "brochureSpread01": {
+          "label": "01 / Cover",
+          "note": "Opening cover spread"
         },
-        "tourGuide": {
-          "label": "02 / Brochure / Tour Guide",
-          "note": "Visitor guide and exhibition route"
+        "brochureSpread02": {
+          "label": "02 / Curatorial Statement",
+          "note": "Curatorial framing spread"
         },
-        "brochureThreshold": {
-          "label": "03 / Brochure / At the Threshold",
-          "note": "Public programme page and spatial voice"
+        "brochureSpread03": {
+          "label": "03 / Site Rationale & Tour Guide",
+          "note": "Spatial route and visitor guide"
+        },
+        "brochureSpread04": {
+          "label": "04 / Mona Hatoum",
+          "note": "Impenetrable artwork spread"
+        },
+        "brochureSpread05": {
+          "label": "05 / Glenn Ligon",
+          "note": "Untitled artwork spread"
+        },
+        "brochureSpread06": {
+          "label": "06 / RANTAU",
+          "note": "Collective erasure and translation spread"
+        },
+        "brochureSpread07": {
+          "label": "07 / Lawrence Abu Hamdan",
+          "note": "Contra Diction artwork spread"
+        },
+        "brochureSpread08": {
+          "label": "08 / Ho Tzu Nyen",
+          "note": "The Nameless artwork spread"
+        },
+        "brochureSpread09": {
+          "label": "09 / Felix Gonzalez-Torres",
+          "note": "Perfect Lovers artwork spread"
+        },
+        "brochureSpread10": {
+          "label": "10 / Pipilotti Rist",
+          "note": "Administrating Eternity artwork spread"
+        },
+        "brochureSpread11": {
+          "label": "11 / Theresa Hak Kyung Cha",
+          "note": "Mouth to Mouth artwork spread"
+        },
+        "brochureSpread12": {
+          "label": "12 / Kana Kim",
+          "note": "A sphere of Awai artwork spread"
+        },
+        "brochureSpread13": {
+          "label": "13 / At the Threshold",
+          "note": "Participatory happening spread"
+        },
+        "brochureSpread14": {
+          "label": "14 / Acknowledgements",
+          "note": "Credits and acknowledgements spread"
         }
-      }
+      },
+      "printHeading": "Print"
     }
   }
 }

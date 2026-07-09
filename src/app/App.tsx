@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { motion, useReducedMotion } from "motion/react";
+import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
 import { useTranslation } from "react-i18next";
 import "../i18n";
 import { ArchiveMaterialPage } from "./ArchiveMaterialPage";
@@ -92,6 +92,42 @@ const archiveAssets = [
   },
 ];
 
+const staggerList = {
+  hidden: {},
+  show: {
+    transition: {
+      staggerChildren: 0.06,
+      delayChildren: 0.08,
+    },
+  },
+};
+
+const staggerItem = {
+  hidden: { opacity: 0, y: 18, scale: 0.98 },
+  show: {
+    opacity: 1,
+    y: 0,
+    scale: 1,
+    transition: { duration: 0.5, ease: "easeOut" },
+  },
+};
+
+function FadeUp({ children, className = "", delay = 0 }: { children: React.ReactNode; className?: string; delay?: number }) {
+  const reduceMotion = useReducedMotion();
+
+  return (
+    <motion.div
+      initial={reduceMotion ? false : { opacity: 0, y: 22 }}
+      whileInView={reduceMotion ? undefined : { opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.28 }}
+      transition={{ duration: 0.56, delay, ease: "easeOut" }}
+      className={className}
+    >
+      {children}
+    </motion.div>
+  );
+}
+
 function LanguageSwitcher({ className = "" }: { className?: string }) {
   const { i18n, t } = useTranslation();
   const reduceMotion = useReducedMotion();
@@ -156,6 +192,10 @@ function AppContent() {
   const { t } = useTranslation();
   const [activeRegister, setActiveRegister] = useState("silence");
   const reduceMotion = useReducedMotion();
+  const { scrollYProgress } = useScroll();
+  const colorDriftSlow = useTransform(scrollYProgress, [0, 1], [0, reduceMotion ? 0 : 110]);
+  const colorDriftSoft = useTransform(scrollYProgress, [0, 1], [0, reduceMotion ? 0 : -70]);
+  const heroCardDrift = useTransform(scrollYProgress, [0, 0.35], [0, reduceMotion ? 0 : -26]);
   const profile = t("profile", { returnObjects: true }) as ProfileCopy;
   const project = t("project", { returnObjects: true }) as ProjectCopy;
   const metadata = t("metadata", { returnObjects: true }) as MetadataItem[];
@@ -171,36 +211,47 @@ function AppContent() {
   return (
     <main className="min-h-screen bg-[#e9e0cb] px-5 py-6 text-[#211e19] sm:px-8 lg:px-14 lg:py-12">
       <div className="mx-auto max-w-[1328px]">
-        <header className="flex items-center justify-between border-b border-[#b4a68f]/70 pb-4 font-['Inter'] text-[11px] font-semibold uppercase tracking-[0.12em] text-[#6f543f]">
+        <header className="sticky top-3 z-50 flex items-center justify-between border border-[#b4a68f]/65 bg-[#efe6d2]/72 px-4 py-3 font-['Inter'] text-[11px] font-semibold uppercase tracking-[0.12em] text-[#6f543f] shadow-[0_12px_36px_rgba(33,30,25,0.08)] backdrop-blur-md">
           <span>{profile.shortName}</span>
           <LanguageSwitcher />
         </header>
 
-        <section className="relative grid gap-7 pt-10 lg:grid-cols-[minmax(0,610px)_minmax(420px,1fr)] lg:gap-14 lg:pt-16">
+        <section className="relative grid gap-7 overflow-hidden pt-10 lg:grid-cols-[minmax(0,610px)_minmax(420px,1fr)] lg:gap-14 lg:pt-16">
+          <div className="pointer-events-none absolute inset-0" aria-hidden="true">
+            <motion.div style={{ y: colorDriftSlow }} className="absolute -left-20 top-8 h-44 w-72 rounded-full bg-[#8e4b37]/18 blur-3xl sm:h-56 sm:w-96" />
+            <motion.div style={{ y: colorDriftSoft }} className="absolute right-[-72px] top-24 h-48 w-64 rounded-full bg-[#66724b]/20 blur-3xl sm:h-64 sm:w-80" />
+            <motion.div style={{ y: colorDriftSlow }} className="absolute bottom-2 left-[36%] h-32 w-48 rounded-full bg-[#d5a54a]/18 blur-3xl" />
+          </div>
           <div className="absolute left-0 top-9 h-2 w-14 bg-[#8e4b37]/30 lg:top-[88px]" />
-          <div className="flex flex-col gap-7 pt-5 lg:gap-8">
-            <div className="flex flex-wrap gap-2">
+          <div className="relative z-10 flex flex-col gap-7 pt-5 lg:gap-8">
+            <FadeUp className="flex flex-wrap gap-2">
               <Chip tone="rust">{project.label}</Chip>
               <Chip tone="green">{project.soundSilence}</Chip>
               <Chip>{project.spatialResearch}</Chip>
-            </div>
-            <div className="space-y-4">
+            </FadeUp>
+            <FadeUp delay={0.08} className="space-y-4">
               <h1 className="whitespace-pre-line font-['Cormorant_Garamond'] text-[54px] font-bold leading-[0.9] text-[#211e19] sm:text-[68px] lg:text-[78px]">
                 {project.titleTop}
               </h1>
               <p className="font-['Cormorant_Garamond'] text-[38px] font-bold leading-[0.98] text-[#211e19] sm:text-[54px] lg:text-[78px]">
                 {project.titleSub}
               </p>
-            </div>
-            <div className="max-w-[610px] space-y-4 font-['Inter'] text-[16px] leading-[1.55] text-[#5f564b] lg:text-[20px]">
+            </FadeUp>
+            <FadeUp delay={0.16} className="max-w-[610px] space-y-4 font-['Inter'] text-[16px] leading-[1.55] text-[#5f564b] lg:text-[20px]">
               <p>{project.intro}</p>
               <p className="text-[13px] font-semibold uppercase tracking-[0.08em] text-[#211e19] lg:text-[14px]">
                 {project.location} · {project.dates}
               </p>
-            </div>
+            </FadeUp>
           </div>
 
-          <figure className="space-y-3 self-start lg:pt-12">
+          <motion.figure
+            style={{ y: heroCardDrift }}
+            initial={reduceMotion ? false : { opacity: 0, y: 18, scale: 0.98 }}
+            animate={reduceMotion ? undefined : { opacity: 1, y: 0, scale: 1 }}
+            transition={{ duration: 0.6, ease: "easeOut", delay: 0.18 }}
+            className="relative z-10 space-y-3 self-start lg:pt-12"
+          >
             <PressCard className="aspect-video bg-[#050505] p-0">
               <video src={heroMotion} aria-label={project.imageAlt} className="h-full w-full object-cover" autoPlay loop muted playsInline preload="auto" />
             </PressCard>
@@ -208,30 +259,41 @@ function AppContent() {
               <span>{project.keyVisualLabel}</span>
               <span className="text-right">{project.caption}</span>
             </figcaption>
-          </figure>
+          </motion.figure>
         </section>
 
-        <section className="mt-10 grid gap-3 font-['Inter'] sm:grid-cols-2 lg:mt-14 lg:grid-cols-4 lg:gap-4">
+        <motion.section
+          initial={reduceMotion ? false : "hidden"}
+          whileInView={reduceMotion ? undefined : "show"}
+          viewport={{ once: true, amount: 0.22 }}
+          variants={staggerList}
+          className="mt-10 grid gap-3 font-['Inter'] sm:grid-cols-2 lg:mt-14 lg:grid-cols-4 lg:gap-4"
+        >
           {metadata.map(({ label, value }) => (
-            <PressCard key={label} className="p-4 lg:p-5">
-              <div className="absolute left-0 top-0 h-full w-[3px] bg-[#8e4b37]/0 transition-colors active:bg-[#8e4b37]/45" />
-              <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.12em] text-[#6f543f]">{label}</p>
-              <p className="text-[16px] leading-[1.38] text-[#211e19] lg:text-[18px]">{value}</p>
-            </PressCard>
+            <motion.div key={label} variants={staggerItem}>
+              <PressCard className="p-4 lg:p-5">
+                <div className="absolute left-0 top-0 h-full w-[3px] bg-[#8e4b37]/0 transition-colors active:bg-[#8e4b37]/45" />
+                <p className="mb-3 text-[11px] font-semibold uppercase tracking-[0.12em] text-[#6f543f]">{label}</p>
+                <p className="text-[16px] leading-[1.38] text-[#211e19] lg:text-[18px]">{value}</p>
+              </PressCard>
+            </motion.div>
           ))}
-        </section>
+        </motion.section>
 
         <section className="mt-12 grid gap-6 border-t border-[#b4a68f]/70 pt-10 lg:grid-cols-[minmax(0,575px)_minmax(420px,1fr)] lg:gap-12">
-          <div className="space-y-4">
+          <FadeUp className="space-y-4">
             <p className="font-['Inter'] text-[11px] font-semibold uppercase tracking-[0.12em] text-[#8e4b37]">{concept.label}</p>
             <h2 className="font-['Cormorant_Garamond'] text-[31px] font-bold leading-[1.08] lg:text-[34px]">{concept.heading}</h2>
             <p className="font-['Inter'] text-[16px] leading-[1.55] text-[#5f564b] lg:text-[18px]">
               {concept.body}
             </p>
-          </div>
+          </FadeUp>
           <motion.blockquote
+            initial={reduceMotion ? false : { opacity: 0, y: 18, scale: 0.98 }}
+            whileInView={reduceMotion ? undefined : { opacity: 1, y: 0, scale: 1 }}
+            viewport={{ once: true, amount: 0.3 }}
             whileTap={reduceMotion ? {} : { scale: 0.99, rotate: -0.12 }}
-            transition={{ type: "spring", stiffness: 380, damping: 28 }}
+            transition={{ duration: 0.55, ease: "easeOut" }}
             className="border border-[#b4a68f]/70 bg-[#efe6d2]/90 p-5 font-['Cormorant_Garamond'] text-[27px] font-bold leading-[1.16] active:border-[#8e4b37]/60 lg:p-8 lg:text-[32px]"
           >
             {concept.quote}
@@ -242,8 +304,16 @@ function AppContent() {
         </section>
 
         <section className="mt-10 space-y-3 lg:mt-14">
-          <p className="font-['Inter'] text-[11px] font-semibold uppercase tracking-[0.12em] text-[#8e4b37]">{t("registersLabel")}</p>
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5 lg:gap-4">
+          <FadeUp>
+            <p className="font-['Inter'] text-[11px] font-semibold uppercase tracking-[0.12em] text-[#8e4b37]">{t("registersLabel")}</p>
+          </FadeUp>
+          <motion.div
+            initial={reduceMotion ? false : "hidden"}
+            whileInView={reduceMotion ? undefined : "show"}
+            viewport={{ once: true, amount: 0.22 }}
+            variants={staggerList}
+            className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5 lg:gap-4"
+          >
             {registers.map(({ id, title, copy }) => {
               const isActive = activeRegister === id;
 
@@ -254,6 +324,7 @@ function AppContent() {
                   onClick={() => setActiveRegister(id)}
                   whileTap={reduceMotion ? {} : { scale: 0.975, x: 2 }}
                   transition={{ type: "spring", stiffness: 500, damping: 34 }}
+                  variants={staggerItem}
                   className={`relative w-full border p-4 text-left transition-colors lg:min-h-[150px] ${isActive ? "border-[#8e4b37]/75 bg-[#efe6d2]" : "border-[#b4a68f]/70 bg-[#efe6d2]/80"}`}
                 >
                   <motion.div
@@ -266,18 +337,22 @@ function AppContent() {
                 </motion.button>
               );
             })}
-          </div>
+          </motion.div>
         </section>
 
         <section className="mt-12 grid gap-5 border-t border-[#b4a68f]/70 pt-10 lg:grid-cols-[420px_minmax(0,1fr)] lg:gap-9">
-          <div className="space-y-4">
+          <FadeUp className="space-y-4">
             <p className="font-['Inter'] text-[11px] font-semibold uppercase tracking-[0.12em] text-[#8e4b37]">{selectedWorks.label}</p>
             <h2 className="font-['Cormorant_Garamond'] text-[30px] font-bold leading-[1.08] lg:text-[34px]">{selectedWorks.heading}</h2>
             <p className="font-['Inter'] text-[16px] leading-[1.55] text-[#5f564b] lg:text-[17px]">
               {selectedWorks.body}
             </p>
-          </div>
+          </FadeUp>
           <motion.div
+            initial={reduceMotion ? false : "hidden"}
+            whileInView={reduceMotion ? undefined : "show"}
+            viewport={{ once: true, amount: 0.22 }}
+            variants={staggerList}
             whileTap={reduceMotion ? {} : { scale: 0.992, y: 2 }}
             transition={{ type: "spring", stiffness: 360, damping: 30 }}
             className="border-y border-[#b4a68f] bg-[#efe6d2]/70 py-3 text-[#211e19] lg:border lg:p-4"
@@ -288,7 +363,7 @@ function AppContent() {
             </div>
             <div className="grid gap-2 sm:grid-cols-2 lg:gap-3">
               {selectedWorks.logic.map((item) => (
-                <article key={item.number} className="grid grid-cols-[34px_minmax(0,1fr)] gap-2 border-t border-[#b4a68f]/75 px-1 py-2.5 sm:block sm:border sm:border-[#b4a68f]/75 sm:bg-[#e9e0cb]/55 sm:p-3">
+                <motion.article key={item.number} variants={staggerItem} className="grid grid-cols-[34px_minmax(0,1fr)] gap-2 border-t border-[#b4a68f]/75 px-1 py-2.5 sm:block sm:border sm:border-[#b4a68f]/75 sm:bg-[#e9e0cb]/55 sm:p-3">
                   <p className="font-['Inter'] text-[12px] font-black leading-none tracking-[0.08em] text-[#8e4b37] sm:mb-2">{item.number}</p>
                   <div>
                     <h3 className="font-['Inter'] text-[14px] font-black leading-[1.1] tracking-[-0.01em] text-[#211e19] lg:text-[15px]">{item.title}</h3>
@@ -297,22 +372,29 @@ function AppContent() {
                       {item.description}
                     </p>
                   </div>
-                </article>
+                </motion.article>
               ))}
             </div>
           </motion.div>
         </section>
 
         <section className="mt-12 space-y-5 border-t border-[#b4a68f]/70 pt-10 lg:mt-14">
-          <div className="max-w-[880px] space-y-3">
+          <FadeUp className="max-w-[880px] space-y-3">
             <p className="font-['Inter'] text-[11px] font-semibold uppercase tracking-[0.12em] text-[#8e4b37]">{archive.label}</p>
             <h2 className="font-['Cormorant_Garamond'] text-[30px] font-bold leading-[1.08] lg:text-[34px]">{archive.heading}</h2>
-          </div>
-          <div className="grid gap-4 lg:grid-cols-3 lg:gap-5">
+          </FadeUp>
+          <motion.div
+            initial={reduceMotion ? false : "hidden"}
+            whileInView={reduceMotion ? undefined : "show"}
+            viewport={{ once: true, amount: 0.22 }}
+            variants={staggerList}
+            className="grid gap-4 lg:grid-cols-3 lg:gap-5"
+          >
             {archiveLinks.map((link) => (
               <motion.article
                 id={`archive-${link.id}`}
                 key={link.id}
+                variants={staggerItem}
                 whileTap={reduceMotion ? {} : { scale: 0.985, y: 2 }}
                 transition={{ type: "spring", stiffness: 420, damping: 31 }}
                 className="group border border-[#b4a68f] bg-[#efe6d2] p-4 transition-colors active:border-[#8e4b37]/70"
@@ -333,7 +415,7 @@ function AppContent() {
                 </motion.a>
               </motion.article>
             ))}
-          </div>
+          </motion.div>
         </section>
 
       </div>

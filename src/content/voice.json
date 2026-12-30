@@ -1,0 +1,427 @@
+{
+  "autoplay": true,
+  "bg": "rgb(0, 0, 0)",
+  "fit": "contain",
+  "ink": "rgb(239, 238, 232)",
+  "layoutContent": [
+    {
+      "key": "n1",
+      "kind": "Video",
+      "mediaSize": "Full",
+      "text": "",
+      "title": "Overview · Video 01",
+      "videoUrl": "/media/ZNJU4RG5atE7o0rip5EecEo.mp4"
+    },
+    {
+      "key": "n2",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Question\n\nWhat remains when speech is shaped before it can fully arrive?\n\n\nChallenge\n\nMany exhibitions assume expression is equally accessible.\n\nThis project explores what happens when identity begins to speak before a stable sense of self can emerge.\n\n\nOutcome\n\nA curatorial project translating distributed curation, sound studies, and spatial design into an exhibition experience centred on silence as condition.",
+      "title": "Overview · Question"
+    },
+    {
+      "key": "n3",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Date: Mar–Apr 2026\n\nDuration: 5 weeks\n\n\nFormat: Curatorial research and exhibition design\n\n\nVenue: Church of the Light\n\n\nTeam/Role: Group (9 members) · Lead curator · Visual/Spatial design lead",
+      "title": "Overview · Date: Mar–Apr 2026"
+    },
+    {
+      "key": "n4",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Curatorial Iteration\n\nHow the exhibition moved from abstract critique towards situated experience.",
+      "title": "Curatorial Iteration · Curatorial Iteration"
+    },
+    {
+      "key": "n5",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "01 / System Critique → Possibility\n\n\nProblem\nThe project first considered ‘challenging the exhibition system’, but this lacked a clear motivation. Without a specific dissatisfaction with the system itself, critique risked becoming a posture.\n\n\nReframing  \nCase studies from Documenta fifteen, including lumbung, Cheesecoin, and Dayra, suggested another direction. They showed distributed curation not only as opposition, but as a way to make room for values that dominant systems often fail to count, such as care, trust, local knowledge, and community-defined exchange.\n\n\nResult\nThe focus shifted from opposing the exhibition system to asking what other forms of value, relation, and experience an exhibition could hold.",
+      "title": "Curatorial Iteration · 01 / System Critique → Possibility"
+    },
+    {
+      "key": "n6",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "02 / Possibility → Partial Belonging\n\n\nProblem\n‘Opening other possibilities’ was still too abstract. It did not yet explain who needed those possibilities, or whose experience was not fully held by existing frameworks.\n\n\nReframing\nThe question of ‘What, How, and for Whom’ forced the project to move from systems to position. Instead of addressing a general public, the project began to ask who might feel close to a community, language, or identity, while still being unsure whether they could fully belong or speak from within it.\n\n\nResult\nThis shifted the focus from abstract possibility to partial belonging: a condition of being near, implicated, and affected, but not fully secure.",
+      "title": "Curatorial Iteration · 02 / Possibility → Partial Belonging"
+    },
+    {
+      "key": "n7",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "03 / Partial Belonging → Silence\n\n\nProblem\nPartial belonging could be described as in-betweenness, but that concept alone was too broad. It named the position, but not yet the pressure produced by that position.\n\n\nReframing\nThe more specific issue was what happens before speech. When someone is close to a community but not fully secure within it, speaking becomes uncertain: one may have something to say, while still doubting whether one has the right, position, or language to say it.\n\n\nResult\nThe exhibition shifted from in-betweenness as a position to silence as a produced condition.",
+      "title": "Curatorial Iteration · 03 / Partial Belonging → Silence"
+    },
+    {
+      "key": "n8",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "04 / Silence → Sound Condition\n\n\nProblem\nSilence could easily be mistaken for quietness, absence, or a lack of sound. In that case, it would remain outside the frame of sound art.\n\n\nReframing\nThe project treated silence as part of sound’s unfinished condition. It focused on what is delayed, withheld, suppressed, misheard, or unable to fully arrive.\n\n\nResult\nSound art was reconsidered beyond audible sound, allowing silence to be understood as a still-present sonic state.",
+      "title": "Curatorial Iteration · 04 / Silence → Sound Condition"
+    },
+    {
+      "key": "n9",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "05 / Silence → Threshold\n\n\nProblem\nIf the exhibition simply asked visitors to ‘speak out’, it would repeat the pressure to make oneself clear, visible, and legible.\n\n\nReframing\nThe questionnaire and At the Threshold  as happening slow visitors down before speech. They allow writing, speaking, withholding, and remaining silent to coexist without forcing a single outcome.\n\n\nResult\nParticipation became a threshold before voice, rather than a demand for voice.",
+      "title": "Curatorial Iteration · 05 / Silence → Threshold"
+    },
+    {
+      "key": "n10",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Critique alone\nwas insufficient",
+      "title": "Curatorial Iteration · Critique alone"
+    },
+    {
+      "key": "n11",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Possibility became\nsituated",
+      "title": "Curatorial Iteration · Possibility became"
+    },
+    {
+      "key": "n12",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Silence became\nproduced",
+      "title": "Curatorial Iteration · Silence became"
+    },
+    {
+      "key": "n13",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Sound became\nconditional",
+      "title": "Curatorial Iteration · Sound became"
+    },
+    {
+      "key": "n14",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Participation became\na threshold",
+      "title": "Curatorial Iteration · Participation became"
+    },
+    {
+      "key": "n15",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Spatial Plan",
+      "title": "Spatial Plan · Spatial Plan"
+    },
+    {
+      "imageUrl": "/media/DacdvpjN788S4juSgttdFhHuc.png?width=5000&height=3520",
+      "key": "n16",
+      "kind": "Image",
+      "mediaSize": "Full",
+      "text": "",
+      "title": "Spatial Plan · Image 01"
+    },
+    {
+      "key": "n17",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Artwork Logic",
+      "title": "Artwork Logic · Artwork Logic"
+    },
+    {
+      "key": "n18",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "01 / Bodily Obstruction\n\nMona Hatoum, Impénétrable\nIntroduces the exhibition through attraction and distance: something can be approached, but not entered.",
+      "title": "Artwork Logic · 01 / Bodily Obstruction"
+    },
+    {
+      "key": "n19",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "02 / Overwritten Voice\n\nGlenn Ligon, Untitled  (I Feel Most Colored When I Am Thrown Against a Sharp White Background)\nShows how language and identity become blurred, repeated, and difficult to read within dominant spaces.",
+      "title": "Artwork Logic · 02 / Overwritten Voice"
+    },
+    {
+      "key": "n20",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "03 / Collective Erasure\n\nLethokuhle Msimang & Veronika Yadukha, RANTAU\nConnects silence to displacement, language, memory, and cultural loss.",
+      "title": "Artwork Logic · 03 / Collective Erasure"
+    },
+    {
+      "key": "n21",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "04 / Speech as Survival\n\nLawrence Abu Hamdan, Contra Diction\nExplores how speaking can become a form of concealment when openness is not safe.",
+      "title": "Artwork Logic · 04 / Speech as Survival"
+    },
+    {
+      "key": "n22",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "05 / Unstable Subjecthood\n\nHo Tzu Nyen, The Nameless\nAsks what happens when a subject cannot be fully named, recognised, or located.",
+      "title": "Artwork Logic · 05 / Unstable Subjecthood"
+    },
+    {
+      "key": "n23",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "06 / Temporal Silence\n\nFelix Gonzalez-Torres, 'Untitled' (Perfect Lovers)\nShifts silence from structure to time, loss, desynchronisation, and intimacy.",
+      "title": "Artwork Logic · 06 / Temporal Silence"
+    },
+    {
+      "key": "n24",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "07 / Fragmented / Incomplete Speech\n\nPipilotti Rist, Administrating Eternity;\n\nTheresa Hak Kyung Cha, Mouth to Mouth;\n\nKana Kim, (I) decided to embrace the in-betweenness – A sphere of Awai\nMoves the exhibition toward sensory ambiguity, broken language, translation, and voice that never fully arrives.",
+      "title": "Artwork Logic · 07 / Fragmented / Incomplete Speech"
+    },
+    {
+      "key": "n25",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Site Rationale",
+      "title": "Site Rationale · Site Rationale"
+    },
+    {
+      "key": "n27",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Raw concrete\n\n\nRestraint and inwardness\n\n\nThe exposed concrete surfaces create a quiet, inward atmosphere without decorative excess, supporting the exhibition’s restrained approach to silence.",
+      "title": "Site Rationale · Raw concrete"
+    },
+    {
+      "key": "n29",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Diagonal wall insertion + corridor\n\n\nAn architectural condition of in-betweenness\n\n\nThe diagonal wall and connecting corridor divide, redirect, and delay movement. Visitors are placed between spaces rather than immediately settled in one stable position.",
+      "title": "Site Rationale · Diagonal wall insertion + corridor"
+    },
+    {
+      "key": "n31",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Stepped descent\n\n\nA gesture toward equality in position\n\n\nThe chapel’s descending steps bring pastor and congregation into a more level relation. This echoes the exhibition’s view of silence as a condition that is not owned by one fixed group, but can be faced across positions.",
+      "title": "Site Rationale · Stepped descent"
+    },
+    {
+      "key": "n33",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Indefinite closure\n\n\nStill present, but not fully activated\n\n\nSince 2023, the church has been closed. The building remains, but its life as an active site is interrupted, resonating with the exhibition’s concern with what is present but unable to fully arrive.",
+      "title": "Site Rationale · Indefinite closure"
+    },
+    {
+      "key": "n34",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Happening:\nQuestionnaire + At the Threshold",
+      "title": "Participatory Happening · Happening:"
+    },
+    {
+      "key": "n35",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "The happening is structured in two stages. The questionnaire prepares visitors through a sequence of questions, while At the Threshold turns the final question into a spatial decision. Together, they move participation from answering to approaching: visitors are not asked to produce a response, but to decide how close they want to come to one.",
+      "title": "Participatory Happening · The happening is structured in two stages. The questionnaire prep"
+    },
+    {
+      "key": "n36",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Stage 01\nQuestionnaire\nQuestions as layers of silence\n\n\nA sequence of questions leads visitors from self-positioning to hesitation, dismissal, labelling, incomplete speech, and delayed permission. The questionnaire is not used to collect data, but to prepare the visitor for the final spatial choice.",
+      "title": "Participatory Happening · Stage 01"
+    },
+    {
+      "imageUrl": "/media/JCcbAXbAOmRElqeg0k8u8cgdTNs.jpg?width=1748&height=2480",
+      "key": "n37",
+      "kind": "Image",
+      "mediaSize": "Full",
+      "text": "",
+      "title": "Participatory Happening · Image 01"
+    },
+    {
+      "key": "n38",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Stage 02\nAt the Threshold\nA room for the final choice\n\n\nThe final question becomes a fully enclosed single-person space. Visitors may enter, sit, write, speak, or leave without leaving a trace. The room does not resolve the question; it gives the question a place to remain open.",
+      "title": "Participatory Happening · Stage 02"
+    },
+    {
+      "imageUrl": "/media/1R6ZapjZU5rqy4fc8p2qv7ktTpE.png?width=1024&height=518",
+      "key": "n39",
+      "kind": "Image",
+      "mediaSize": "Full",
+      "text": "",
+      "title": "Participatory Happening · Image 02"
+    },
+    {
+      "imageUrl": "/media/tQT0DM6TNMfK8ng4FLwxKQ0TU.png?width=496&height=598",
+      "key": "n40",
+      "kind": "Image",
+      "mediaSize": "Full",
+      "text": "",
+      "title": "Participatory Happening · Image 03"
+    },
+    {
+      "imageUrl": "/media/JTaXYyqVaUShXnfK52S2IWNHN1w.png?width=499&height=589",
+      "key": "n41",
+      "kind": "Image",
+      "mediaSize": "Full",
+      "text": "",
+      "title": "Participatory Happening · Image 04"
+    },
+    {
+      "key": "n42",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Print",
+      "title": "Print · Print"
+    },
+    {
+      "imageUrl": "/media/VkLjosDNdRPBvdMj9Zm4ZEJ3k5E.png?width=8104&height=10030",
+      "key": "n43",
+      "kind": "Image",
+      "mediaSize": "Full",
+      "text": "",
+      "title": "Print · Image 01"
+    },
+    {
+      "imageUrl": "/media/Vk6MAWUd5o0jmaOEGv5GLq7wwZs.png?width=1000&height=667",
+      "key": "n26",
+      "kind": "Image",
+      "mediaSize": "Full",
+      "text": "",
+      "title": "Site Rationale · Image 1"
+    },
+    {
+      "imageUrl": "/media/yCmBfVtxcMEgTXlIt03kdI8zN1s.jpg?width=800&height=600",
+      "key": "n28",
+      "kind": "Image",
+      "mediaSize": "Full",
+      "text": "",
+      "title": "Site Rationale · Image 2"
+    },
+    {
+      "imageUrl": "/media/3T7PPL3uW5IFNfGPtavYI5n8csc.jpg?width=1312&height=862",
+      "key": "n30",
+      "kind": "Image",
+      "mediaSize": "Full",
+      "text": "",
+      "title": "Site Rationale · Image 3"
+    },
+    {
+      "imageUrl": "/media/YFjXloti9zStWWT2csIoKDTwY.jpg?width=700&height=467",
+      "key": "n32",
+      "kind": "Image",
+      "mediaSize": "Full",
+      "text": "",
+      "title": "Site Rationale · Image 4"
+    },
+    {
+      "key": "voice-zone-1",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Sunday School\n\nStructural pressure and overwritten voice\n\n\n\nThe first zone introduces silence through obstruction, misreading, and erasure. It begins with bodily distance and gradually moves toward questions of identity, language, and subjecthood.",
+      "title": "Spatial Plan · Sunday School"
+    },
+    {
+      "key": "voice-zone-2",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Church of the Light\n\nSilence as atmosphere and threshold\n\n\n\nThe final zone shifts from structural pressure to a more atmospheric and unresolved condition. Here, silence becomes spatial, sensory, and participatory, leading toward At the Threshold.",
+      "title": "Spatial Plan · Church"
+    },
+    {
+      "key": "voice-zone-3",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Corridor\n\nA transitional in-between passage\n\n\n\nThe corridor functions as a pause between two spatial states. It is not empty circulation, but a transitional zone where visitors briefly leave the works and enter a suspended, in-between condition.",
+      "title": "Spatial Plan · Corridor"
+    },
+    {
+      "imageUrl": "/media/Cv4mrhWnRIg9fYenIWvINoMApo.jpg?width=1280&height=939",
+      "key": "voice-art-1",
+      "kind": "Image",
+      "mediaSize": "Full",
+      "text": "",
+      "title": "Artwork Logic · Image 1"
+    },
+    {
+      "imageUrl": "/media/6FzKc9DFpu5lPuR95wls1LWZTU.jpg?width=1468&height=3529",
+      "key": "voice-art-2",
+      "kind": "Image",
+      "mediaSize": "Full",
+      "text": "",
+      "title": "Artwork Logic · Image 2"
+    },
+    {
+      "imageUrl": "/media/QsQO4CbLg27HEXzYyfWG5EomH4.png?width=2500&height=1667",
+      "key": "voice-art-3",
+      "kind": "Image",
+      "mediaSize": "Full",
+      "text": "",
+      "title": "Artwork Logic · Image 3"
+    },
+    {
+      "imageUrl": "/media/OzN2S6OhuyKrzxIMdYvZxjSItc.png?width=2500&height=1666",
+      "key": "voice-art-4",
+      "kind": "Image",
+      "mediaSize": "Full",
+      "text": "",
+      "title": "Artwork Logic · Image 4"
+    },
+    {
+      "imageUrl": "/media/wGz8WlBveNm0IvZpa05zs88c1s.jpg?width=1536&height=864",
+      "key": "voice-art-5",
+      "kind": "Image",
+      "mediaSize": "Full",
+      "text": "",
+      "title": "Artwork Logic · Image 5"
+    },
+    {
+      "imageUrl": "/media/uVZIK5JNT3UIp0A5DFvg0SN1Ts.jpg?width=2000&height=1241",
+      "key": "voice-art-6",
+      "kind": "Image",
+      "mediaSize": "Full",
+      "text": "",
+      "title": "Artwork Logic · Image 6"
+    },
+    {
+      "imageUrl": "/media/BTAxPHvadEufbF4uPZTzki73YQ.jpeg?width=1600&height=900",
+      "key": "voice-art-7",
+      "kind": "Image",
+      "mediaSize": "Full",
+      "text": "",
+      "title": "Artwork Logic · Image 7"
+    },
+    {
+      "imageUrl": "/media/iIcCJHJhPbrASKKxhm1af00GsR0.jpg?width=650&height=420",
+      "key": "voice-art-8",
+      "kind": "Image",
+      "mediaSize": "Full",
+      "text": "",
+      "title": "Artwork Logic · Image 8"
+    },
+    {
+      "imageUrl": "/media/4sQk7goXKSKz6Reu8czTFNu3DRU.jpg?width=1206&height=1599",
+      "key": "voice-art-9",
+      "kind": "Image",
+      "mediaSize": "Full",
+      "text": "",
+      "title": "Artwork Logic · Image 9"
+    }
+  ],
+  "mediaMode": "Video",
+  "openingMedia": {
+    "mode": "Current"
+  },
+  "pageStyle": {
+    "background": "rgb(0, 0, 0)",
+    "ink": "rgb(242, 242, 242)"
+  },
+  "previewDescription": "A curatorial project exploring speech, silence and partial belonging. Distributed curation, sound studies and spatial design examine what happens when identity shapes expression before it can fully emerge.",
+  "subtitle": "When Identity Speaks before the Self",
+  "title": "At the Edge of Voice",
+  "type": "Curatorial / Spatial narrative",
+  "video": "/media/9DjAUWlupBhU8AHuCHmHx5bbFx4.mp4",
+  "year": "2026"
+}

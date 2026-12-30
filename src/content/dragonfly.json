@@ -1,0 +1,560 @@
+{
+  "autoplay": true,
+  "bg": "rgb(242, 242, 242)",
+  "fit": "contain",
+  "ink": "rgb(38, 38, 38)",
+  "layoutContent": [
+    {
+      "key": "n1",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "The Dragonfly's Eyes:",
+      "title": "Overview · The Dragonfly's Eyes:"
+    },
+    {
+      "key": "n2",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Multiple Gaze in The Logic of Power and the Concealment of Subjectivity",
+      "title": "Overview · Multiple Gaze in The Logic of Power and the Concealment of Subjec"
+    },
+    {
+      "key": "n3",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Lundy CHAN (Lunyu CHEN)",
+      "title": "Overview · Lundy CHAN (Lunyu CHEN)"
+    },
+    {
+      "key": "n4",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Date: 18th May, 2023\nWord Count:\nThesis: 28,201\nReferences: 2,293\nAppendix: 7,779",
+      "title": "Overview · Date:"
+    },
+    {
+      "key": "n5",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Word Count:",
+      "title": "Overview · Word Count:"
+    },
+    {
+      "key": "n6",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Thesis: 28,201",
+      "title": "Overview · Thesis: 28,201"
+    },
+    {
+      "key": "n7",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "References: 2,293",
+      "title": "Overview · References: 2,293"
+    },
+    {
+      "key": "n8",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Appendix: 7,779",
+      "title": "Overview · Appendix: 7,779"
+    },
+    {
+      "key": "n9",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Contents",
+      "title": "Overview · Contents"
+    },
+    {
+      "key": "n10",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Abstract",
+      "title": "Overview · Abstract"
+    },
+    {
+      "key": "n11",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "I",
+      "title": "Overview · I"
+    },
+    {
+      "key": "n12",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Acknowledgements",
+      "title": "Overview · Acknowledgements"
+    },
+    {
+      "key": "n13",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "III",
+      "title": "Overview · III"
+    },
+    {
+      "key": "n14",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Introduction",
+      "title": "Overview · Introduction"
+    },
+    {
+      "key": "n15",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "1",
+      "title": "Overview · 1"
+    },
+    {
+      "key": "n16",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Starting with the Word ‘Modernity’",
+      "title": "Overview · Starting with the Word ‘Modernity’"
+    },
+    {
+      "key": "n17",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "1",
+      "title": "Overview · 1"
+    },
+    {
+      "key": "n18",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Newness and Modernity",
+      "title": "Overview · Newness and Modernity"
+    },
+    {
+      "key": "n19",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "1",
+      "title": "Overview · 1"
+    },
+    {
+      "key": "n20",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "The Limits of a Temporal Perspective",
+      "title": "Overview · The Limits of a Temporal Perspective"
+    },
+    {
+      "key": "n21",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "3",
+      "title": "Overview · 3"
+    },
+    {
+      "key": "n22",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "The Different Meanings of Modernity",
+      "title": "Overview · The Different Meanings of Modernity"
+    },
+    {
+      "key": "n23",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "4",
+      "title": "Overview · 4"
+    },
+    {
+      "key": "n24",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Disenchantment and Subjectivity",
+      "title": "Overview · Disenchantment and Subjectivity"
+    },
+    {
+      "key": "n25",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "6",
+      "title": "Overview · 6"
+    },
+    {
+      "key": "n26",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Xu Bing’s Understanding of Modernity",
+      "title": "Overview · Xu Bing’s Understanding of Modernity"
+    },
+    {
+      "key": "n27",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "10",
+      "title": "Overview · 10"
+    },
+    {
+      "key": "n28",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "A Closer Look at Dragonfly Eyes",
+      "title": "Overview · A Closer Look at Dragonfly Eyes"
+    },
+    {
+      "key": "n29",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "10",
+      "title": "Overview · 10"
+    },
+    {
+      "key": "n30",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Modernity and Subjectivity across Xu Bing’s Works",
+      "title": "Overview · Modernity and Subjectivity across Xu Bing’s Works"
+    },
+    {
+      "key": "n31",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "11",
+      "title": "Overview · 11"
+    },
+    {
+      "key": "n32",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Chapter 1. The Dragonfly’s ‘Eyes’: How Subjectivity Strips Others of Meaning through the Gaze",
+      "title": "Overview · Chapter 1. The Dragonfly’s ‘Eyes’: How Subjectivity Strips Other"
+    },
+    {
+      "key": "n33",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "17",
+      "title": "Overview · 17"
+    },
+    {
+      "key": "n34",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "1 Concrete Surveillance and the Abstracted Individual",
+      "title": "Overview · 1 Concrete Surveillance and the Abstracted Individual"
+    },
+    {
+      "key": "n35",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "17",
+      "title": "Overview · 17"
+    },
+    {
+      "key": "n36",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "2 Cosmetic Surgery: A Dead End for Self-Determination?",
+      "title": "Overview · 2 Cosmetic Surgery: A Dead End for Self-Determination?"
+    },
+    {
+      "key": "n37",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "25",
+      "title": "Overview · 25"
+    },
+    {
+      "key": "n38",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "3 When Self-Assurance Runs Aground",
+      "title": "Overview · 3 When Self-Assurance Runs Aground"
+    },
+    {
+      "key": "n39",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "31",
+      "title": "Overview · 31"
+    },
+    {
+      "key": "n40",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Chapter 2. How Is the Individual Possible?",
+      "title": "Overview · Chapter 2. How Is the Individual Possible?"
+    },
+    {
+      "key": "n41",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "36",
+      "title": "Overview · 36"
+    },
+    {
+      "key": "n42",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "4 Instinct: The Ebbing of the Individual",
+      "title": "Overview · 4 Instinct: The Ebbing of the Individual"
+    },
+    {
+      "key": "n43",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "36",
+      "title": "Overview · 36"
+    },
+    {
+      "key": "n44",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "5 A Response to Possible Objections",
+      "title": "Overview · 5 A Response to Possible Objections"
+    },
+    {
+      "key": "n45",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "41",
+      "title": "Overview · 41"
+    },
+    {
+      "key": "n46",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "6 Culture: Science and Construction",
+      "title": "Overview · 6 Culture: Science and Construction"
+    },
+    {
+      "key": "n47",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "44",
+      "title": "Overview · 44"
+    },
+    {
+      "key": "n48",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Chapter 3. The Face of Subjectivity: Reflections on Patriarchy",
+      "title": "Overview · Chapter 3. The Face of Subjectivity: Reflections on Patriarchy"
+    },
+    {
+      "key": "n49",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "48",
+      "title": "Overview · 48"
+    },
+    {
+      "key": "n50",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "7 The Relation between Subjectivity and Patriarchy",
+      "title": "Overview · 7 The Relation between Subjectivity and Patriarchy"
+    },
+    {
+      "key": "n51",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "48",
+      "title": "Overview · 48"
+    },
+    {
+      "key": "n52",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "8 Dragonfly Eyes: The Patriarchal Form of Subjectivity",
+      "title": "Overview · 8 Dragonfly Eyes: The Patriarchal Form of Subjectivity"
+    },
+    {
+      "key": "n53",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "55",
+      "title": "Overview · 55"
+    },
+    {
+      "key": "n54",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "9 After Patriarchy: What Path Is Open to the Individual?",
+      "title": "Overview · 9 After Patriarchy: What Path Is Open to the Individual?"
+    },
+    {
+      "key": "n55",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "60",
+      "title": "Overview · 60"
+    },
+    {
+      "key": "n56",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Conclusion",
+      "title": "Overview · Conclusion"
+    },
+    {
+      "key": "n57",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "67",
+      "title": "Overview · 67"
+    },
+    {
+      "key": "n58",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Bibliography",
+      "title": "Overview · Bibliography"
+    },
+    {
+      "key": "n59",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "72",
+      "title": "Overview · 72"
+    },
+    {
+      "key": "n60",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "List of Figures",
+      "title": "Overview · List of Figures"
+    },
+    {
+      "key": "n61",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "79",
+      "title": "Overview · 79"
+    },
+    {
+      "key": "n62",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Appendix A. Xu Bing: A Chronology",
+      "title": "Overview · Appendix A. Xu Bing: A Chronology"
+    },
+    {
+      "key": "n63",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "81",
+      "title": "Overview · 81"
+    },
+    {
+      "key": "n64",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Appendix B. Index of Works by Xu Bing",
+      "title": "Overview · Appendix B. Index of Works by Xu Bing"
+    },
+    {
+      "key": "n65",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "97",
+      "title": "Overview · 97"
+    },
+    {
+      "key": "n66",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Abstract",
+      "title": "Overview · Abstract"
+    },
+    {
+      "key": "n67",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Under modernity, human reason came into its own, bringing about the ‘disenchantment of the world’. As people dispelled the mystery surrounding the external world, the constraints they had imposed on themselves began to fall away and it became possible to recognise ‘the human being’ as an individual in their own right, marking the beginning of an age that placed particular emphasis on subjectivity. Yet as subjectivity developed, concern for the self and for self-respect took an increasingly exclusionary form. Even as people sought to establish their own position as subjects, they demanded conformity from others and condemned those they deemed unlike themselves.",
+      "title": "Overview · Under modernity, human reason came into its own, bringing about "
+    },
+    {
+      "key": "n68",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "In other words, subjectivity consists in continually stripping others of meaning on the basis of one’s own experience and perspective as a subject. People often exercise subjectivity through the gaze, continually scrutinising one another, rejecting or seeking to subdue those whose persons or ideas differ from their own, and keeping watch to ensure that things remain as they wish, although anyone who asserts their subjectivity over another inevitably becomes an object for that person in turn, a paradox that only intensifies competition for the position of ultimate subject until the relation between individuals becomes a contest in which one wins and the other loses.",
+      "title": "Overview · In other words, subjectivity consists in continually stripping o"
+    },
+    {
+      "key": "n69",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "The metaphor of the individual being stripped of meaning runs throughout Dragonfly Eyes, a film assembled from surveillance footage in which the people on screen appear as fragments for others to interpret and the protagonist, Qing Ting, submits so completely to others’ judgements of her appearance that she undergoes cosmetic surgery to sever her ties with her former identity, becoming a shell whose meaning comes from those judgements.\n\nThis prepares the ground for her ‘death’, as the police believe that Xiao Xiao (Qing Ting after surgery) took her own life by jumping into the river after a succession of online attacks. These repeated attacks are another exercise of ‘subjectivity’ in which others strip Qing Ting once more of a meaning that no longer comes from her and reduce her to nothing.",
+      "title": "Overview · The metaphor of the individual being stripped of meaning runs th"
+    },
+    {
+      "key": "n70",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Subjectivity stems from the human instinct both to seek power and to submit to it, and even in a highly developed civilisation, culture has failed to free people from their desire for power, making the exercise of subjectivity, itself a guise of power, seem all the more natural. Subjectivity also bears the marks of patriarchy, as both the different forms of the male gaze in the film and the way surveillance effaces what distinguishes one person from another show how those who hold power exclude and devalue others to secure and perpetuate their own position. The emphasis on gender can easily lead us to confine our discussion of patriarchy to particular practices, although patriarchy and subjectivity are two sides of the same logic of power.",
+      "title": "Overview · Subjectivity stems from the human instinct both to seek power an"
+    },
+    {
+      "key": "n71",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "With disenchantment, the search for self-assurance continues, even as the answer to the question ‘What is the self?’ becomes more elusive. In exercising subjectivity to find a name for themselves, individuals paradoxically lose themselves through its continual erosion of the self.",
+      "title": "Overview · With disenchantment, the search for self-assurance continues, ev"
+    },
+    {
+      "key": "n72",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Keywords: Xu Bing, Dragonfly Eyes, critique of subjectivity, patriarchy, logic of power",
+      "title": "Overview · Keywords: Xu Bing, Dragonfly Eyes, critique of subjectivity, pat"
+    },
+    {
+      "key": "n73",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "⇤ Previous",
+      "title": "Overview · ⇤ Previous"
+    },
+    {
+      "key": "n74",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Scattered Authorship, Centred Responsibility: Rethinking Generative AI in\n      Creative Industries",
+      "title": "Overview · Scattered Authorship, Centred Responsibility: Rethinking Generati"
+    },
+    {
+      "key": "n75",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Selected Excerpts",
+      "title": "Overview · Selected Excerpts"
+    },
+    {
+      "key": "n76",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Full Thesis (English, self-translated)",
+      "title": "Overview · Full Thesis (English, self-translated)"
+    },
+    {
+      "key": "n77",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Full Thesis (Chinese, original)",
+      "title": "Overview · Full Thesis (Chinese, original)"
+    }
+  ],
+  "mediaMode": "Current",
+  "openingMedia": {
+    "mode": "Current"
+  },
+  "pageStyle": {
+    "background": "rgb(242, 242, 242)",
+    "ink": "rgb(36, 36, 36)"
+  },
+  "previewDescription": "",
+  "subtitle": "Multiple Gaze in the Logic of Power and the Concealment of Subjectivity",
+  "title": "The Dragonfly’s Eyes",
+  "type": "Master’s thesis / MFA",
+  "year": "2023"
+}

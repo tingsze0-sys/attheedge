@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2416" height="1320" viewBox="0 0 604 330">
+  <title>blank space</title>
+  <defs>
+    <g id="a">
+      <path d="M0 0h65 M57 16c0 40 0 54 16 52"/>
+      <path d="M10 67C3 59-1 53 3 46c8-12 36-12 44 0 5 7-1 14-8 22"/>
+    </g>
+  </defs>
+  <g stroke="#131313" stroke-width="15" fill="none">
+    <g id="blank">
+      <path d="M10 1v134 M10 96a32 32 0 1 1 17 32"/>
+      <path d="M153 1v109"/>
+      <circle cx="153" cy="132" r="12.2" fill="#131313" stroke="none"/>
+      <use href="#a" x="226" y="62"/>
+      <path d="M370 123V86l21-21c16-2 32 0 40 16v55"/>
+      <path d="M521 1v82m0 17v35 M585 57l-48 45 M558 85l32 49"/>
+    </g>
+    <g id="space">
+      <path d="M76 233c-11-12-43-14-52 0-10 16 6 23 23 26 M59 261c15 3 23 11 17 23-9 17-43 15-57 0"/>
+      <path d="M151 222v107 M151 258a32 32 0 1 0 17-32"/>
+      <use href="#a" x="266" y="224"/>
+      <path d="M460 236a34 34 0 0 0-60 20 M401 266a34 34 0 0 0 59 15"/>
+      <path d="M527 253c0-16 14-28 31-28s31 12 31 28 M527 263c0 17 14 29 31 29 12 0 21-4 27-11 M550 258h46"/>
+    </g>
+  </g>
+</svg>

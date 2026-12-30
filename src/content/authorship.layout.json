@@ -1,0 +1,933 @@
+{
+  "sections": [
+    {
+      "title": "Overview",
+      "children": [
+        {
+          "kind": "column",
+          "name": "",
+          "columns": 1,
+          "gap": 16,
+          "children": [
+            {
+              "kind": "column",
+              "name": "",
+              "columns": 1,
+              "gap": 16,
+              "children": [
+                {
+                  "kind": "item",
+                  "id": "n1",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "item",
+                  "id": "n2",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "item",
+                  "id": "n3",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "column",
+                  "name": "",
+                  "columns": 1,
+                  "gap": 16,
+                  "children": [
+                    {
+                      "kind": "item",
+                      "id": "n4",
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    }
+                  ],
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                }
+              ],
+              "gridColumn": "auto",
+              "gridRow": "auto"
+            },
+            {
+              "kind": "column",
+              "name": "",
+              "columns": 1,
+              "gap": 16,
+              "children": [
+                {
+                  "kind": "item",
+                  "id": "n8",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "item",
+                  "id": "n9",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "item",
+                  "id": "n10",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "item",
+                  "id": "n11",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "item",
+                  "id": "n12",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "item",
+                  "id": "n13",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "item",
+                  "id": "n14",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "item",
+                  "id": "n15",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "item",
+                  "id": "n16",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "item",
+                  "id": "n17",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "item",
+                  "id": "n18",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                }
+              ],
+              "gridColumn": "auto",
+              "gridRow": "auto"
+            },
+            {
+              "kind": "details",
+              "name": "references",
+              "columns": 1,
+              "gap": 16,
+              "children": [
+                {
+                  "kind": "item",
+                  "id": "n20",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "item",
+                  "id": "n21",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "item",
+                  "id": "n22",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "item",
+                  "id": "n23",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "item",
+                  "id": "n24",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "item",
+                  "id": "n25",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "item",
+                  "id": "n26",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "item",
+                  "id": "n27",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "item",
+                  "id": "n28",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "item",
+                  "id": "n29",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "item",
+                  "id": "n30",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "item",
+                  "id": "n31",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                }
+              ],
+              "gridColumn": "auto",
+              "gridRow": "auto",
+              "summaryId": "n19"
+            },
+            {
+              "kind": "details",
+              "name": "appendix",
+              "columns": 1,
+              "gap": 16,
+              "children": [
+                {
+                  "kind": "item",
+                  "id": "n33",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "column",
+                  "name": "",
+                  "columns": 1,
+                  "gap": 16,
+                  "children": [
+                    {
+                      "kind": "item",
+                      "id": "n34",
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n35",
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n36",
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n37",
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    }
+                  ],
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "item",
+                  "id": "n38",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "column",
+                  "name": "",
+                  "columns": 1,
+                  "gap": 16,
+                  "children": [
+                    {
+                      "kind": "item",
+                      "id": "n39",
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n40",
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n41",
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n42",
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n43",
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n44",
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n45",
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n46",
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n47",
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n48",
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n49",
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n50",
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n51",
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n52",
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n53",
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n54",
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n55",
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n56",
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n57",
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    }
+                  ],
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                }
+              ],
+              "gridColumn": "auto",
+              "gridRow": "auto",
+              "summaryId": "n32"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "key": "n1",
+      "title": "Overview · Scattered Authorship, Centred Responsibility:",
+      "text": "Scattered Authorship, Centred Responsibility:",
+      "html": "<h1>Scattered Authorship, Centred Responsibility:</h1>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full",
+      "role": "article-title"
+    },
+    {
+      "key": "n2",
+      "title": "Overview · Rethinking Generative AI in Creative Industries",
+      "text": "Rethinking Generative AI in Creative Industries",
+      "html": "<h1>Rethinking Generative AI in Creative Industries</h1>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full",
+      "role": "article-subtitle"
+    },
+    {
+      "key": "n3",
+      "title": "Overview · Lundy CHAN (Lunyu CHEN)",
+      "text": "Lundy CHAN (Lunyu CHEN)",
+      "html": "<span>Lundy CHAN (Lunyu CHEN)</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full",
+      "role": "metadata"
+    },
+    {
+      "key": "n4",
+      "title": "Overview · Date:",
+      "text": "Date: 15th Nov, 2025\n\n\nWord Count:\nEssay: 741\nReferences: 276\n\nAppendix: 171\nVideo Version",
+      "html": "\n      <strong>Date:</strong> 15th Nov, 2025<br><strong>Word Count:</strong><br>\n      Essay: 741<br>\n      References: 276<br>\n      <div class=\"appendix-wrapper\">\n        <span>Appendix: 171</span>\n        <a href=\"https://drive.google.com/file/d/1BWnb0psjIs6HQoP30heAdoXzKzHkvXRP/view?usp=sharing\" class=\"video-btn\" target=\"_blank\" rel=\"noopener noreferrer\">Video Version</a>\n      </div>\n    ",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full",
+      "role": "metadata"
+    },
+    {
+      "key": "n5",
+      "title": "Overview · Word Count:",
+      "text": "Word Count:",
+      "html": "<strong>Word Count:</strong>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n6",
+      "title": "Overview · Appendix: 171",
+      "text": "Appendix: 171",
+      "html": "<span>Appendix: 171</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n7",
+      "title": "Overview · Video Version",
+      "text": "Video Version",
+      "html": "<a href=\"https://drive.google.com/file/d/1BWnb0psjIs6HQoP30heAdoXzKzHkvXRP/view?usp=sharing\" target=\"_blank\" rel=\"noopener noreferrer\">Video Version</a>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n8",
+      "title": "Overview · This video essay examines how generative AI reshapes authorship i",
+      "text": "This video essay examines how generative AI reshapes authorship in contemporary media and asks what happens to the idea of the ‘death of the author’ when AI is used to create and distribute images and XR projects (Powers, 2016). After outlining current transformations and likely developments over the next five years, it advances a three-part argument about creation, interpretation and responsibility: AI either operates as a bounded tool or as a new author, but in neither case does authorship disappear, and human responsibility does not evaporate (Watson, 2025).",
+      "html": "<p>\n      This video essay examines how generative AI reshapes authorship in\n      contemporary media and asks what happens to the idea of the ‘death of the\n      author’ when AI is used to create and distribute images and XR projects\n      (Powers, 2016). After outlining current transformations and likely\n      developments over the next five years, it advances a three-part argument\n      about creation, interpretation and responsibility: AI either operates as a\n      bounded tool or as a new author, but in neither case does authorship\n      disappear, and human responsibility does not evaporate (Watson, 2025).\n    </p>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n9",
+      "title": "Overview · In Group D’s sharing on XR and AI co-creation, generative models ",
+      "text": "In Group D’s sharing on XR and AI co-creation, generative models are integrated with motion tracking and real-time engines so that environments can be generated and modified live. This accelerates pre-production and lowers entry barriers, yet tends to distribute creative control across model providers, production companies and performers, making it harder to determine whose contribution counts as authorship (Lee, 2024).",
+      "html": "<p>\n      In Group D’s sharing on XR and AI co-creation, generative models are\n      integrated with motion tracking and real-time engines so that environments\n      can be generated and modified live. This accelerates pre-production and\n      lowers entry barriers, yet tends to distribute creative control across\n      model providers, production companies and performers, making it harder to\n      determine whose contribution counts as authorship (Lee, 2024).\n    </p>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n10",
+      "title": "Overview · When face and voice replacement tools are folded into the same wo",
+      "text": "When face and voice replacement tools are folded into the same workflow, what appears to some as enhancement may be experienced by the performers being replaced as manipulation or loss of control (Ramos-Zaga, 2025). Within the next five years these systems are likely to be tightly coupled with user-behaviour analytics and biosensing, generating XR narratives that adapt to audience responses, while legal and regulatory pressure pushes towards standards for watermarking synthetic material, logging prompts and disclosing AI assistance (Ramos-Zaga, 2025).",
+      "html": "<p>\n      When face and voice replacement tools are folded into the same workflow,\n      what appears to some as enhancement may be experienced by the performers\n      being replaced as manipulation or loss of control (Ramos-Zaga, 2025).\n      Within the next five years these systems are likely to be tightly coupled\n      with user-behaviour analytics and biosensing, generating XR narratives\n      that adapt to audience responses, while legal and regulatory pressure\n      pushes towards standards for watermarking synthetic material, logging\n      prompts and disclosing AI assistance (Ramos-Zaga, 2025).\n    </p>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n11",
+      "title": "Overview · In academic publishing, current policies generally permit languag",
+      "text": "In academic publishing, current policies generally permit language models to assist with drafting or polishing but forbid listing them as authors, and require human writers to disclose AI use and bear ultimate responsibility for arguments and citations (Lund & Naheem, 2023). Professional guidelines consolidate this tool-based positioning, calling for transparent procedures, audit trails and structured authorship statements rather than recognition of AI as an autonomous creative subject (Teixeira da Silva & Tsigaris, 2023).",
+      "html": "<p>\n      In academic publishing, current policies generally permit language models\n      to assist with drafting or polishing but forbid listing them as authors,\n      and require human writers to disclose AI use and bear ultimate\n      responsibility for arguments and citations (Lund &amp; Naheem, 2023).\n      Professional guidelines consolidate this tool-based positioning, calling\n      for transparent procedures, audit trails and structured authorship\n      statements rather than recognition of AI as an autonomous creative subject\n      (Teixeira da Silva &amp; Tsigaris, 2023).\n    </p>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n12",
+      "title": "Overview · This case shows how one influential domain is reasserting human a",
+      "text": "This case shows how one influential domain is reasserting human authorship and responsibility at the end of AI-assisted workflows; over the coming five years, AI-assisted drafting is likely to become routine, accompanied by stricter checks on citations and screening for fabricated material (Watson, 2025).",
+      "html": "<p>\n      This case shows how one influential domain is reasserting human authorship\n      and responsibility at the end of AI-assisted workflows; over the coming\n      five years, AI-assisted drafting is likely to become routine, accompanied\n      by stricter checks on citations and screening for fabricated material\n      (Watson, 2025).\n    </p>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n13",
+      "title": "Overview · At the level of creation, these practices show why AI has never b",
+      "text": "At the level of creation, these practices show why AI has never brought about the ‘death of the author’ (Murray, 2024). When creators have clear goals, AI functions as a bounded tool: prompts guide generation, and humans select and arrange outputs, so authorship is reinforced. In the auntiverse case, the artist Niceaunties sets a loose framework, lets the model run, and then curates from the outputs elements that fit the project; authorship is redistributed across prompting, selection and curation but still present.",
+      "html": "<p>\n      At the level of creation, these practices show why AI has never brought\n      about the ‘death of the author’ (Murray, 2024). When creators have clear\n      goals, AI functions as a bounded tool: prompts guide generation, and\n      humans select and arrange outputs, so authorship is reinforced. In the\n      auntiverse case, the artist Niceaunties sets a loose framework, lets the\n      model run, and then curates from the outputs elements that fit the\n      project; authorship is redistributed across prompting, selection and\n      curation but still present.\n    </p>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n14",
+      "title": "Overview · At the other end of the spectrum, some workers almost completely ",
+      "text": "At the other end of the spectrum, some workers almost completely accept whatever the model outputs, with little prior conceptualisation and minimal revision; here there is no meaningful author who can die, because no one truly takes responsibility for the work (Teixeira da Silva & Tsigaris, 2023).",
+      "html": "<p>\n      At the other end of the spectrum, some workers almost completely accept\n      whatever the model outputs, with little prior conceptualisation and\n      minimal revision; here there is no meaningful author who can die, because\n      no one truly takes responsibility for the work (Teixeira da Silva &amp;\n      Tsigaris, 2023).\n    </p>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n15",
+      "title": "Overview · At the level of interpretation, the logic of AI creation also sit",
+      "text": "At the level of interpretation, the logic of AI creation also sits uneasily with the claim that the author should disappear and the reader occupy centre stage (Powers, 2016). The slogan of the ‘death of the author’ was meant to challenge authorial authority and defend reader freedom (Dickie & Wilson, 1995), yet when creators treat AI as a bounded tool, outputs remain constrained by human prompts, training choices and selection; when AI is allowed to generate freely, it becomes a new author with opaque authorship (Gunkel, 2012).",
+      "html": "<p>\n      At the level of interpretation, the logic of AI creation also sits\n      uneasily with the claim that the author should disappear and the reader\n      occupy centre stage (Powers, 2016). The slogan of the ‘death of the\n      author’ was meant to challenge authorial authority and defend reader\n      freedom (Dickie &amp; Wilson, 1995), yet when creators treat AI as a bounded\n      tool, outputs remain constrained by human prompts, training choices and\n      selection; when AI is allowed to generate freely, it becomes a new author\n      with opaque authorship (Gunkel, 2012).\n    </p>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n16",
+      "title": "Overview · In both situations, interpretation is never entirely independent ",
+      "text": "In both situations, interpretation is never entirely independent of the author (Carroll, 1997). Everyday internet use makes this clearer: users appear to wander among limitless resources, but what they see is shaped by algorithmic ranking, content moderation and interface design, so every feed and search results page carries an author-function (Donig, 2021).",
+      "html": "<p>\n      In both situations, interpretation is never entirely independent of the\n      author (Carroll, 1997). Everyday internet use makes this clearer: users\n      appear to wander among limitless resources, but what they see is shaped by\n      algorithmic ranking, content moderation and interface design, so every\n      feed and search results page carries an author-function (Donig, 2021).\n    </p>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n17",
+      "title": "Overview · Some posthuman accounts of AI claim that humans and non-humans sh",
+      "text": "Some posthuman accounts of AI claim that humans and non-humans share agency and that responsibility is distributed across the network (Watson, 2025). Such system-level descriptions have analytical value, but once concrete harms occur this way of speaking becomes ethically hazardous (Teixeira da Silva, 2023). Research in information systems and law still reserves the status of ‘person’ and responsible agent for humans, insisting that only human individuals and institutions can hold rights, bear obligations and be sanctioned (Moulaison-Sandy, 2023).",
+      "html": "<p>\n      Some posthuman accounts of AI claim that humans and non-humans share\n      agency and that responsibility is distributed across the network (Watson,\n      2025). Such system-level descriptions have analytical value, but once\n      concrete harms occur this way of speaking becomes ethically hazardous\n      (Teixeira da Silva, 2023). Research in information systems and law still\n      reserves the status of ‘person’ and responsible agent for humans,\n      insisting that only human individuals and institutions can hold rights,\n      bear obligations and be sanctioned (Moulaison-Sandy, 2023).\n    </p>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n18",
+      "title": "Overview · A responsibility-centred anthropocentric position therefore remai",
+      "text": "A responsibility-centred anthropocentric position therefore remains necessary. Creative work today is produced by assemblages of humans and machines, but design decisions, training choices and deployment strategies must still be traced back to identifiable artists, studios, publishers and platforms, so that responsibility does not quietly vanish into the machinery (Lee, 2024).",
+      "html": "<p>\n      A responsibility-centred anthropocentric position therefore remains\n      necessary. Creative work today is produced by assemblages of humans and\n      machines, but design decisions, training choices and deployment strategies\n      must still be traced back to identifiable artists, studios, publishers and\n      platforms, so that responsibility does not quietly vanish into the\n      machinery (Lee, 2024).\n    </p>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n19",
+      "title": "Overview · References",
+      "text": "References",
+      "html": "<h2>References</h2>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n20",
+      "title": "Overview · Learned Publishing",
+      "text": "Brady D. Lund & K.T. Naheem. (2023). Can CHATGPT be an author? A study of ARTIFICIAL INTELLIGENCE authorship policies in top academic journals. Learned Publishing, 37(1), 13–21. https://doi.org/10.1002/leap.1582",
+      "html": "<p>\n      Brady D. Lund &amp; K.T. Naheem. (2023). Can CHATGPT be an author? A study of\n      ARTIFICIAL INTELLIGENCE authorship policies in top academic journals.\n      <em>Learned Publishing</em>, 37(1), 13–21.\n      https://doi.org/10.1002/leap.1582\n    </p>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full",
+      "role": "reference"
+    },
+    {
+      "key": "n21",
+      "title": "Overview · Popular Music and Society",
+      "text": "David J. Gunkel. (2012). What Does it Matter Who is Speaking? Authorship, Authority, and the Mashup. Popular Music and Society, 35(1), 71–91. https://doi.org/10.1080/03007766.2010.538228",
+      "html": "<p>\n      David J. Gunkel. (2012). What Does it Matter Who is Speaking? Authorship,\n      Authority, and the Mashup.\n      <em>Popular Music and Society</em>, 35(1), 71–91.\n      https://doi.org/10.1080/03007766.2010.538228\n    </p>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full",
+      "role": "reference"
+    },
+    {
+      "key": "n22",
+      "title": "Overview · Textual Practice",
+      "text": "Deb Donig. (2021). The technology of interpretation: New approaches to the new criticism. Textual Practice, 35(12), 2021–2037. https://doi.org/10.1080/0950236X.2020.1786719",
+      "html": "<p>\n      Deb Donig. (2021). The technology of interpretation: New approaches to the\n      new criticism. <em>Textual Practice</em>, 35(12), 2021–2037.\n      https://doi.org/10.1080/0950236X.2020.1786719\n    </p>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full",
+      "role": "reference"
+    },
+    {
+      "key": "n23",
+      "title": "Overview · Life Writing",
+      "text": "Donald Powers. (2016). Beyond the Death of the Author: Summertime and J. M. Coetzee’s Afterlives. Life Writing, 13(3), 323–334. https://doi.org/10.1080/14484528.2016.1089095",
+      "html": "<p>\n      Donald Powers. (2016). Beyond the Death of the Author: Summertime and J.\n      M. Coetzee’s Afterlives. <em>Life Writing</em>, 13(3), 323–334.\n      https://doi.org/10.1080/14484528.2016.1089095\n    </p>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full",
+      "role": "reference"
+    },
+    {
+      "key": "n24",
+      "title": "Overview · Florida Law Review",
+      "text": "Edward Lee. (2024). Prompting Progress: Authorship in the Age of AI. Florida Law Review, 76(5), 1445–1581.",
+      "html": "<p>\n      Edward Lee. (2024). Prompting Progress: Authorship in the Age of AI.\n      <em>Florida Law Review</em>, 76(5), 1445–1581.\n    </p>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full",
+      "role": "reference"
+    },
+    {
+      "key": "n25",
+      "title": "Overview · Laws",
+      "text": "Fernando A. Ramos-Zaga. (2025). Reconceptualizing Human Authorship in the Age of Generative AI: A Normative Framework for Copyright Thresholds. Laws, 14(6), 84. https://doi.org/10.3390/laws14060084",
+      "html": "<p>\n      Fernando A. Ramos-Zaga. (2025). Reconceptualizing Human Authorship in the\n      Age of Generative AI: A Normative Framework for Copyright Thresholds.\n      <em>Laws</em>, 14(6), 84. https://doi.org/10.3390/laws14060084\n    </p>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full",
+      "role": "reference"
+    },
+    {
+      "key": "n26",
+      "title": "Overview · The Journal of Aesthetics and Art Criticism",
+      "text": "George Dickie & W Kent Wilson. (1995). The Intentional Fallacy: Defending Beardsley. The Journal of Aesthetics and Art Criticism, 53(3), 233–250.",
+      "html": "<p>\n      George Dickie &amp; W Kent Wilson. (1995). The Intentional Fallacy: Defending\n      Beardsley.\n      <em>The Journal of Aesthetics and Art Criticism</em>, 53(3), 233–250.\n    </p>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full",
+      "role": "reference"
+    },
+    {
+      "key": "n27",
+      "title": "Overview · Proceedings of the Association for Information Science and",
+      "text": "Heather Moulaison‐Sandy. (2023). What Is a Person? Emerging Interpretations of AI Authorship and Attribution. Proceedings of the Association for Information Science and Technology, 60(1), 279–290. https://doi.org/10.1002/pra2.788",
+      "html": "<p>\n      Heather Moulaison‐Sandy. (2023). What Is a Person? Emerging\n      Interpretations of AI Authorship and Attribution.\n      <em>Proceedings of the Association for Information Science and\n        Technology</em>, 60(1), 279–290. https://doi.org/10.1002/pra2.788\n    </p>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full",
+      "role": "reference"
+    },
+    {
+      "key": "n28",
+      "title": "Overview · Learned Publishing",
+      "text": "Jaime A. Teixeira Da Silva & Panagiotis Tsigaris. (2023). Human‐ and AI ‐based authorship: Principles and ethics. Learned Publishing, 36(3), 453–462. https://doi.org/10.1002/leap.1547",
+      "html": "<p>\n      Jaime A. Teixeira Da Silva &amp; Panagiotis Tsigaris. (2023). Human‐ and AI\n      ‐based authorship: Principles and ethics.\n      <em>Learned Publishing</em>, 36(3), 453–462.\n      https://doi.org/10.1002/leap.1547\n    </p>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full",
+      "role": "reference"
+    },
+    {
+      "key": "n29",
+      "title": "Overview · Technology, & The Internet",
+      "text": "Michael D. Murray. (2024). Tools Do Not Create: Human Authorship in the Use of Generative Artificial Intelligence. Journal of Law, Technology, & The Internet. https://doi.org/10.2139/ssrn.4501543",
+      "html": "<p>\n      Michael D. Murray. (2024). Tools Do Not Create: Human Authorship in the\n      Use of Generative Artificial Intelligence. Journal of Law,\n      <em>Technology, &amp; The Internet</em>. https://doi.org/10.2139/ssrn.4501543\n    </p>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full",
+      "role": "reference"
+    },
+    {
+      "key": "n30",
+      "title": "Overview · The Journal of Aesthetics and Art Criticism",
+      "text": "Noël Carroll. (1997). The Intentional Fallacy: Defending Myself. The Journal of Aesthetics and Art Criticism, 55(3), 305–309.",
+      "html": "<p>\n      Noël Carroll. (1997). The Intentional Fallacy: Defending Myself.\n      <em>The Journal of Aesthetics and Art Criticism</em>, 55(3), 305–309.\n    </p>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full",
+      "role": "reference"
+    },
+    {
+      "key": "n31",
+      "title": "Overview · AI & SOCIETY",
+      "text": "Steven Watson, Erik Brezovec, & Romic, J. (2025). The role of generative AI in academic and scientific authorship: An autopoietic perspective. AI & SOCIETY, 40(5), 3225–3235. https://doi.org/10.1007/s00146-024-02174-w",
+      "html": "<p>\n      Steven Watson, Erik Brezovec, &amp; Romic, J. (2025). The role of generative\n      AI in academic and scientific authorship: An autopoietic perspective.\n      <em>AI &amp; SOCIETY</em>, 40(5), 3225–3235.\n      https://doi.org/10.1007/s00146-024-02174-w\n    </p>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full",
+      "role": "reference"
+    },
+    {
+      "key": "n32",
+      "title": "Overview · Appendix",
+      "text": "Appendix",
+      "html": "<h2>Appendix</h2>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n33",
+      "title": "Overview · Technical Credits and AI Documentation",
+      "text": "Technical Credits and AI Documentation",
+      "html": "<h3>Technical Credits and AI Documentation</h3>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n34",
+      "title": "Overview · ChatGPT, for converting the final text into .srt subtitle format.",
+      "text": "ChatGPT, for converting the final text into .srt subtitle format.",
+      "html": "<li>ChatGPT, for converting the final text into .srt subtitle format.</li>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n35",
+      "title": "Overview · Genny AI by LOVO, for voice cloning.",
+      "text": "Genny AI by LOVO, for voice cloning.",
+      "html": "<li>Genny AI by LOVO, for voice cloning.</li>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n36",
+      "title": "Overview · Sora 2, for generating a video clip that fits specific subtitles.",
+      "text": "Sora 2, for generating a video clip that fits specific subtitles.",
+      "html": "<li>Sora 2, for generating a video clip that fits specific subtitles.</li>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n37",
+      "title": "Overview · DaVinci Resolve, non-AI video editing software for timeline editi",
+      "text": "DaVinci Resolve, non-AI video editing software for timeline editing, compositing and final export.",
+      "html": "<li>\n        DaVinci Resolve, non-AI video editing software for timeline editing,\n        compositing and final export.\n      </li>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n38",
+      "title": "Overview · List of Video Clips (in order of first appearance)",
+      "text": "List of Video Clips (in order of first appearance)",
+      "html": "<h3>List of Video Clips (in order of first appearance)</h3>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n39",
+      "title": "Overview · Lucy (movie, 2014)",
+      "text": "Lucy (movie, 2014)",
+      "html": "<li><em>Lucy</em> (movie, 2014)</li>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n40",
+      "title": "Overview · Matrix (movie, 1999)",
+      "text": "Matrix (movie, 1999)",
+      "html": "<li><em>Matrix</em> (movie, 1999)</li>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n41",
+      "title": "Overview · Everything Everywhere All at Once (movie, 2022)",
+      "text": "Everything Everywhere All at Once (movie, 2022)",
+      "html": "<li><em>Everything Everywhere All at Once</em> (movie, 2022)</li>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n42",
+      "title": "Overview · Death Note (movie, 2006)",
+      "text": "Death Note (movie, 2006)",
+      "html": "<li><em>Death Note</em> (movie, 2006)</li>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n43",
+      "title": "Overview · Her (movie, 2013)",
+      "text": "Her (movie, 2013)",
+      "html": "<li><em>Her</em> (movie, 2013)</li>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n44",
+      "title": "Overview · Built for Multimodal AI experiences | Galaxy XR | Samsung (commer",
+      "text": "Built for Multimodal AI experiences | Galaxy XR | Samsung (commercial, 2025)",
+      "html": "<li>\n        <em>Built for Multimodal AI experiences | Galaxy XR | Samsung</em>\n        (commercial, 2025)\n      </li>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n45",
+      "title": "Overview · Watcher (movie, 2022)",
+      "text": "Watcher (movie, 2022)",
+      "html": "<li><em>Watcher</em> (movie, 2022)</li>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n46",
+      "title": "Overview · Amélie (movie, 2001)",
+      "text": "Amélie (movie, 2001)",
+      "html": "<li><em>Amélie</em> (movie, 2001)</li>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n47",
+      "title": "Overview · Doctor Strange (movie, 2016)",
+      "text": "Doctor Strange (movie, 2016)",
+      "html": "<li><em>Doctor Strange</em> (movie, 2016)</li>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n48",
+      "title": "Overview · They Live (movie, 1988)",
+      "text": "They Live (movie, 1988)",
+      "html": "<li><em>They Live</em> (movie, 1988)</li>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n49",
+      "title": "Overview · Auntlantis (generative video artwork by Niceaunties, 2024)",
+      "text": "Auntlantis (generative video artwork by Niceaunties, 2024)",
+      "html": "<li>\n        <em>Auntlantis</em> (generative video artwork by Niceaunties, 2024)\n      </li>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n50",
+      "title": "Overview · The Social Dilemma (documentary, 2020)",
+      "text": "The Social Dilemma (documentary, 2020)",
+      "html": "<li><em>The Social Dilemma</em> (documentary, 2020)</li>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n51",
+      "title": "Overview · Custom video clip generated with Sora 2 (2025)",
+      "text": "Custom video clip generated with Sora 2 (2025)",
+      "html": "<li><em>Custom video clip generated with Sora 2</em> (2025)</li>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n52",
+      "title": "Overview · Code Lyoko (TV series, 2003)",
+      "text": "Code Lyoko (TV series, 2003)",
+      "html": "<li><em>Code Lyoko</em> (TV series, 2003)</li>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n53",
+      "title": "Overview · Pantheon (TV series, 2022)",
+      "text": "Pantheon (TV series, 2022)",
+      "html": "<li><em>Pantheon</em> (TV series, 2022)</li>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n54",
+      "title": "Overview · Years and Years (TV series, 2019)",
+      "text": "Years and Years (TV series, 2019)",
+      "html": "<li><em>Years and Years</em> (TV series, 2019)</li>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n55",
+      "title": "Overview · The Truman Show (movie, 1998)",
+      "text": "The Truman Show (movie, 1998)",
+      "html": "<li><em>The Truman Show</em> (movie, 1998)</li>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n56",
+      "title": "Overview · Birdman (movie, 2014)",
+      "text": "Birdman (movie, 2014)",
+      "html": "<li><em>Birdman</em> (movie, 2014)</li>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n57",
+      "title": "Overview · Ex Machina (movie, 2014)",
+      "text": "Ex Machina (movie, 2014)",
+      "html": "<li><em>Ex Machina</em> (movie, 2014)</li>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    }
+  ],
+  "reading": "essay"
+}

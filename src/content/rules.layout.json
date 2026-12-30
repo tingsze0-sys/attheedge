@@ -1,0 +1,449 @@
+{
+  "sections": [
+    {
+      "title": "Overview",
+      "children": [
+        {
+          "kind": "item",
+          "id": "n1"
+        },
+        {
+          "kind": "row",
+          "name": "Filler",
+          "columns": 1,
+          "gap": 16,
+          "children": [
+            {
+              "kind": "item",
+              "id": "n2",
+              "gridColumn": "auto",
+              "gridRow": "auto"
+            },
+            {
+              "kind": "item",
+              "id": "n3",
+              "gridColumn": "auto",
+              "gridRow": "auto"
+            }
+          ],
+          "weights": [
+            1,
+            1.6
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Problem Framing",
+      "children": [
+        {
+          "kind": "column",
+          "name": "Problem Framing",
+          "columns": 1,
+          "gap": 16,
+          "children": [
+            {
+              "kind": "item",
+              "id": "n4",
+              "gridColumn": "auto",
+              "gridRow": "auto"
+            },
+            {
+              "kind": "row",
+              "name": "Filler",
+              "columns": 1,
+              "gap": 16,
+              "children": [
+                {
+                  "kind": "item",
+                  "id": "n5",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "item",
+                  "id": "n6",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                }
+              ],
+              "weights": [
+                0.2707317073170732,
+                0.2707317073170732
+              ],
+              "gridColumn": "auto",
+              "gridRow": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Research & Method",
+      "children": [
+        {
+          "kind": "column",
+          "name": " Method",
+          "columns": 1,
+          "gap": 16,
+          "children": [
+            {
+              "kind": "item",
+              "id": "n7",
+              "gridColumn": "auto",
+              "gridRow": "auto"
+            },
+            {
+              "kind": "row",
+              "name": "Filler",
+              "columns": 1,
+              "gap": 16,
+              "children": [
+                {
+                  "kind": "item",
+                  "id": "n8",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "item",
+                  "id": "n9",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                }
+              ],
+              "weights": [
+                0.2707317073170732,
+                0.2707317073170732
+              ],
+              "gridColumn": "auto",
+              "gridRow": "auto"
+            }
+          ]
+        },
+        {
+          "kind": "item",
+          "id": "n10",
+          "maxWidth": "96%"
+        }
+      ]
+    },
+    {
+      "title": "Curatorial Framework",
+      "children": [
+        {
+          "kind": "column",
+          "name": "Curatorial Framework",
+          "columns": 1,
+          "gap": 16,
+          "children": [
+            {
+              "kind": "item",
+              "id": "n11",
+              "gridColumn": "auto",
+              "gridRow": "auto"
+            },
+            {
+              "kind": "item",
+              "id": "n12",
+              "gridColumn": "auto",
+              "gridRow": "auto",
+              "maxWidth": "96%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Participatory Mechanism",
+      "children": [
+        {
+          "kind": "column",
+          "name": "Participatory Mechanism",
+          "columns": 1,
+          "gap": 16,
+          "children": [
+            {
+              "kind": "item",
+              "id": "n13",
+              "gridColumn": "auto",
+              "gridRow": "auto",
+              "maxWidth": "96%"
+            },
+            {
+              "kind": "item",
+              "id": "n14",
+              "gridColumn": "auto",
+              "gridRow": "auto",
+              "maxWidth": "96%"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Spatial Sequence",
+      "children": [
+        {
+          "kind": "column",
+          "name": "Spatial Sequence",
+          "columns": 1,
+          "gap": 16,
+          "children": [
+            {
+              "kind": "item",
+              "id": "n15",
+              "gridColumn": "auto",
+              "gridRow": "auto"
+            },
+            {
+              "kind": "column",
+              "name": "Filler",
+              "columns": 1,
+              "gap": 16,
+              "children": [
+                {
+                  "kind": "item",
+                  "id": "n16",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "item",
+                  "id": "n17",
+                  "gridColumn": "auto",
+                  "gridRow": "auto",
+                  "maxWidth": "96%",
+                  "frameRatio": 2.33273381294964,
+                  "frameFit": "contain"
+                },
+                {
+                  "kind": "item",
+                  "id": "n18",
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                }
+              ],
+              "gridColumn": "auto",
+              "gridRow": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Outcome",
+      "children": [
+        {
+          "kind": "column",
+          "name": "Outcome",
+          "columns": 1,
+          "gap": 16,
+          "children": [
+            {
+              "kind": "item",
+              "id": "n19",
+              "gridColumn": "auto",
+              "gridRow": "auto"
+            },
+            {
+              "kind": "item",
+              "id": "n20",
+              "gridColumn": "auto",
+              "gridRow": "auto"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "key": "n1",
+      "title": "Overview · Image 01",
+      "kind": "Image",
+      "imageUrl": "/media/x9EcviEfykaMsl6M92GvQQFi18.png?width=1920&height=1080",
+      "alt": "",
+      "ratio": 1.7800289435600578,
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n2",
+      "title": "Overview · Date: Mar - Apr 2026",
+      "text": "Date: Mar - Apr 2026\n\nDuration: 2 weeks\n\n\nVenue: L0 Gallery, Jockey Club Creative Arts Centre\n\n\nTeam/Role: Group (6 Members) · Lead Curator, Research Lead, and Exhibition Narrative Designer\n\n\nKey Contributions:\n\n· Curatorial concept\n\n· Research framework\n\n· Narrative structure\n\n· Method development\n\n· Floor plan logic\n\n· Presentation writing\n\n· Final Deck Review (Style + Consistency)",
+      "html": "<p><strong>Date</strong>: Mar - Apr 2026</p><p><strong>Duration</strong>: 2 weeks</p><p><br></p><p><strong>Venue</strong>: L0 Gallery, Jockey Club Creative Arts Centre</p><p><br></p><p><strong>Team/Role</strong>: Group (6 Members) · Lead Curator, Research Lead, and Exhibition Narrative Designer</p><p><br></p><p><strong>Key Contributions</strong>:</p><p>· Curatorial concept</p><p>· Research framework</p><p>· Narrative structure</p><p>· Method development</p><p>· Floor plan logic</p><p>· Presentation writing</p><p>· Final Deck Review (Style + Consistency)</p>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full",
+      "role": "metadata"
+    },
+    {
+      "key": "n3",
+      "title": "Overview · Rules for Sorting, Rules for Living examines how waste sorting tu",
+      "text": "Rules for Sorting, Rules for Living examines how waste sorting turns from a practical act into a system of judgment. \n\n\nThrough participatory classification, documentary material, and selected artworks, the exhibition traces how local rules shape behaviour, moral pressure, and responsibility. It begins with a simple uncertainty: where should this object go? Yet this uncertainty soon reveals a larger structure that presumes an ‘ideal citizen’ who knows, complies, and takes responsibility.\n\n\nThe exhibition asks what happens when rules for sorting waste become rules for sorting people, and when environmental responsibility is made to stop at the individual.",
+      "html": "<p><em>Rules for Sorting, Rules for Living</em><strong> </strong>examines how waste sorting turns from a practical act into a system of judgment. </p><p><br></p><p>Through participatory classification, documentary material, and selected artworks, the exhibition traces how local rules shape behaviour, moral pressure, and responsibility. It begins with a simple uncertainty: where should this object go? Yet this uncertainty soon reveals a larger structure that presumes an ‘ideal citizen’ who knows, complies, and takes responsibility.</p><p><br></p><p>The exhibition asks what happens when rules for sorting waste become rules for sorting people, and when environmental responsibility is made to stop at the individual.</p>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n4",
+      "title": "Problem Framing · 01/ Problem Framing",
+      "text": "01/ Problem Framing\nWhen Sorting Waste Becomes Sorting People",
+      "html": "<h2><strong>01/ Problem Framing</strong></h2><h3>When Sorting Waste Becomes Sorting People</h3>",
+      "kind": "Text",
+      "chapter": "Problem Framing",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n5",
+      "title": "Problem Framing · Why does a practical task",
+      "text": "Why does a practical task\nfeel like a moral test?",
+      "html": "<h3><strong><br><br><br></strong>Why does a practical task<br>feel like a moral test?</h3>",
+      "kind": "Text",
+      "chapter": "Problem Framing",
+      "mediaSize": "Full",
+      "role": "pullquote"
+    },
+    {
+      "key": "n6",
+      "title": "Problem Framing · Correct sorting is treated as civic responsibility",
+      "text": "Correct sorting is treated as civic responsibility\n\n\nMistakes become socially and emotionally charged\n\n\nThe system presumes an ‘ideal citizen’\n\n\nWaste sorting is often framed as a matter of information: if people know the rule, they can act properly. This project starts elsewhere. It asks why sorting can produce hesitation, self-consciousness, and the feeling of being judged. Not a sorting aid, but a critique of the system that shapes the sorter.",
+      "html": "<p><br></p><ul><li><p>Correct sorting is treated as civic responsibility</p></li></ul><p><br></p><ul><li><p>Mistakes become socially and emotionally charged</p></li></ul><p><br></p><ul><li><p>The system presumes an ‘ideal citizen’</p></li></ul><p><br></p><p>Waste sorting is often framed as a matter of information: if people know the rule, they can act properly. This project starts elsewhere. It asks why sorting can produce hesitation, self-consciousness, and the feeling of being judged. Not a sorting aid, but a critique of the system that shapes the sorter.</p>",
+      "kind": "Text",
+      "chapter": "Problem Framing",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n7",
+      "title": "Research & Method ·  Method",
+      "text": "02/ Research & Method",
+      "html": "<h2><strong><span class=\"vs-rules-chapter-number\">02/ </span>Research &amp; Method</strong></h2>",
+      "kind": "Text",
+      "chapter": "Research & Method",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n8",
+      "title": "Research & Method · Research Lens",
+      "text": "Research Lens\nWhat the literature helped us see\n\n\nClassification creates order and error\n\nGovernance works through self-regulation\n\nWaste responsibility is unevenly distributed",
+      "html": "<h3><strong>Research Lens</strong></h3><h3>What the literature helped us see</h3><p><br></p><ul><li><p>Classification creates order and error</p></li><li><p>Governance works through self-regulation</p></li><li><p>Waste responsibility is unevenly distributed</p></li></ul>",
+      "kind": "Text",
+      "chapter": "Research & Method",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n9",
+      "title": "Research & Method · Curatorial Method",
+      "text": "Curatorial Method\nHow we made it visible\n\n\nBorrow the new resident’s perspective\n\nTreat unfamiliarity as a reset position\n\nReopen local rules through comparison",
+      "html": "<h3><strong>Curatorial Method</strong></h3><h3>How we made it visible</h3><p><br></p><ul><li><p>Borrow the new resident’s perspective</p></li><li><p>Treat unfamiliarity as a reset position</p></li><li><p>Reopen local rules through comparison</p></li></ul>",
+      "kind": "Text",
+      "chapter": "Research & Method",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n10",
+      "title": "Research & Method ·  Method",
+      "text": "From these lenses, unfamiliarity became our curatorial tool.",
+      "html": "<p><strong>From these lenses, unfamiliarity became our curatorial tool.</strong></p>",
+      "kind": "Text",
+      "chapter": "Research & Method",
+      "mediaSize": "Full",
+      "role": "annotation"
+    },
+    {
+      "key": "n11",
+      "title": "Curatorial Framework ·  Method",
+      "text": "03/ Curatorial Framework",
+      "html": "<h2><strong><span class=\"vs-rules-chapter-number\">03/ </span>Curatorial Framework</strong></h2>",
+      "kind": "Text",
+      "chapter": "Curatorial Framework",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n12",
+      "title": "Curatorial Framework · Image 01",
+      "kind": "Image",
+      "imageUrl": "/media/yJbyKfPt63cSpjmf3zMxkeyHE5U.png?width=2642&height=697",
+      "alt": "",
+      "ratio": 3.7896551724137932,
+      "chapter": "Curatorial Framework",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n13",
+      "title": "Participatory Mechanism ·  Method",
+      "text": "04/ Participatory Mechanism",
+      "html": "<h2><strong><span class=\"vs-rules-chapter-number\">04/ </span>Participatory Mechanism</strong></h2>",
+      "kind": "Text",
+      "chapter": "Participatory Mechanism",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n14",
+      "title": "Participatory Mechanism · Image 01",
+      "kind": "Image",
+      "imageUrl": "/media/gJ8bAIophyONJxE8UHj74grHmE.png?width=3200&height=1800",
+      "alt": "",
+      "ratio": 1.77831715210356,
+      "chapter": "Participatory Mechanism",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n15",
+      "title": "Spatial Sequence · Spatial Sequence",
+      "text": "05/ Spatial Sequence",
+      "html": "<h2><strong><span class=\"vs-rules-chapter-number\">05/ </span>Spatial Sequence</strong></h2>",
+      "kind": "Text",
+      "chapter": "Spatial Sequence",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n16",
+      "title": "Spatial Sequence · The floor plan translates the exhibition argument into a visitor ",
+      "text": "The floor plan translates the exhibition argument into a visitor route:\n\nfrom exposure, to mechanism, to consequence.",
+      "html": "<p><strong>The floor plan translates the exhibition argument into a visitor route: <br class=\"vs-rules-tablet-break\">from exposure, to mechanism, to consequence.</strong></p>",
+      "kind": "Text",
+      "chapter": "Spatial Sequence",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n17",
+      "title": "Spatial Sequence · Image 01",
+      "kind": "Image",
+      "imageUrl": "/media/KvncnnQ3Wh5j2Ug4grysBfVOMWY.png?width=8343&height=3434",
+      "alt": "",
+      "ratio": 3.338834536474164,
+      "chapter": "Spatial Sequence",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n18",
+      "title": "Spatial Sequence · Section 1 / Exposure",
+      "text": "Section 1 / Exposure\n\n01 + Archive Wall + 02\nVisitors first classify, record their uncertainty, and then encounter the new resident’s perspective.\n\n\nSection 2 / Mechanism\n\n03–05\nThe route moves into works that examine scrutiny, judgment, and the moral pressure of compliance.\n\n\nSection 3 / Consequence\n\n06–09\nThe final section expands the frame beyond the bin, towards waste’s afterlife, labour, production, and packaging.",
+      "html": "<h3><strong>Section 1 / Exposure</strong></h3><p><span><strong>01 + Archive Wall + 02</strong></span><br><span>Visitors first classify, record their uncertainty, and then encounter the new resident’s perspective.</span></p><p><br></p><h3><strong>Section 2 / Mechanism</strong></h3><p><span><strong>03–05</strong></span><br><span>The route moves into works that examine scrutiny, judgment, and the moral pressure of compliance.</span></p><p><br></p><h3><strong>Section 3 / Consequence</strong></h3><p><span><strong>06–09</strong></span><br><span>The final section expands the frame beyond the bin, towards waste’s afterlife, labour, production, and packaging.</span></p>",
+      "kind": "Text",
+      "chapter": "Spatial Sequence",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n19",
+      "title": "Outcome · Spatial Sequence",
+      "text": "06 / Outcome",
+      "html": "<h2><strong><span class=\"vs-rules-chapter-number\">06 / </span>Outcome</strong></h2>",
+      "kind": "Text",
+      "chapter": "Outcome",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n20",
+      "title": "Outcome · Research Translation",
+      "text": "Research Translation\n\nSynthesised policy comparison and literature review\n\nTurned theory into a three-part curatorial framework\n\nConnected waste sorting to governance and responsibility\n\n\nCuratorial Structuring\n\nBuilt a sequence from exposure to consequence\n\nDesigned section logic and visitor movement\n\nUsed the floor plan as a form of argument\n\n\nParticipatory Thinking\n\nDesigned uncertainty before instruction\n\nTurned private hesitation into public reflection\n\nFramed participation as critique rather than education",
+      "html": "<h3><strong>Research Translation</strong></h3><ul><li><p>Synthesised policy comparison and literature review</p></li><li><p>Turned theory into a three-part curatorial framework</p></li><li><p>Connected waste sorting to governance and responsibility</p></li></ul><p><br></p><h3><strong>Curatorial Structuring</strong></h3><ul><li><p>Built a sequence from exposure to consequence</p></li><li><p>Designed section logic and visitor movement</p></li><li><p>Used the floor plan as a form of argument</p></li></ul><p><br></p><h3><strong>Participatory Thinking</strong></h3><ul><li><p>Designed uncertainty before instruction</p></li><li><p>Turned private hesitation into public reflection</p></li><li><p>Framed participation as critique rather than education</p></li></ul>",
+      "kind": "Text",
+      "chapter": "Outcome",
+      "mediaSize": "Full"
+    }
+  ]
+}

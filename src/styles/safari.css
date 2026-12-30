@@ -1,0 +1,398 @@
+/* Use the component's measured width in both Canvas and the live page. */
+.vs-root .vs-mobile-floating-nav {
+  display: none;
+}
+
+.vs-root[data-layout='phone'] .vs-header {
+  position: relative !important;
+  inset: auto !important;
+  display: flex !important;
+  flex-direction: column !important;
+  height: auto !important;
+  min-height: 0 !important;
+  padding-top: calc(14px + env(safe-area-inset-top, 0px)) !important;
+  gap: 6px !important;
+}
+
+.vs-root[data-layout='phone'] .vs-header > nav {
+  position: relative !important;
+  inset: auto !important;
+  flex: 0 0 48px !important;
+  width: 100% !important;
+  height: 48px !important;
+  min-height: 48px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  align-self: stretch !important;
+}
+
+.vs-root[data-layout='phone'] .vs-header > nav > .vs-nav-indicator {
+  position: absolute !important;
+  top: auto !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  height: 3px !important;
+  margin: 0 !important;
+}
+
+/* The hero must no longer reserve space for a pinned header. */
+.vs-root[data-layout='phone'] .vs-area-page[data-area='Work'] > .vs-hero {
+  top: 0 !important;
+}
+
+/* On phones the header contains only the identity. Reserve the fixed bar's footprint. */
+.vs-root[data-layout='phone'][data-runtime='browser'] .vs-shell {
+  --header-height: calc(72px + env(safe-area-inset-top, 0px)) !important;
+  --vs-nav-bottom: max(12px, env(safe-area-inset-bottom, 0px));
+  --vs-nav-clearance: calc(72px + var(--vs-nav-bottom));
+}
+.vs-root[data-layout='phone'][data-runtime='browser'] .vs-header {
+  min-height: var(--header-height) !important;
+  padding-bottom: 12px !important;
+  justify-content: center;
+}
+.vs-root[data-layout='phone'][data-runtime='browser']
+  .vs-area-page[data-area='Work']
+  > .vs-hero
+  .vs-hero-bottom {
+  bottom: var(--vs-nav-clearance);
+}
+.vs-root[data-layout='phone'][data-runtime='browser']
+  .vs-hero
+  .vs-responsive-rail-hero
+  ~ .vs-hero-bottom
+  button {
+  position: relative;
+  isolation: isolate;
+}
+.vs-root[data-layout='phone'][data-runtime='browser']
+  .vs-hero
+  .vs-responsive-rail-hero
+  ~ .vs-hero-bottom
+  button::before {
+  content: '';
+  pointer-events: none;
+  position: absolute;
+  inset: -15px -30px;
+  z-index: -1;
+  background: radial-gradient(ellipse closest-side, var(--vs-bg, #dbdbdb) 60%, transparent);
+}
+.vs-root[data-layout='phone'][data-runtime='browser'] .vs-footer {
+  padding-bottom: var(--vs-nav-clearance);
+}
+.vs-root[data-layout='phone'][data-runtime='browser'] .vs-area-page :is(a, button, [tabindex]) {
+  scroll-margin-bottom: var(--vs-nav-clearance);
+}
+
+/* Persistent navigation in the mobile preview and live site. */
+.vs-root[data-layout='phone'][data-runtime='browser'] .vs-mobile-floating-nav {
+  position: fixed;
+  left: 16px;
+  right: 16px;
+  bottom: var(--vs-nav-bottom);
+  z-index: 900;
+  display: flex;
+  align-items: stretch;
+  height: 52px;
+  box-sizing: border-box;
+  padding: 3px;
+  gap: 0;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 999px;
+  isolation: isolate;
+  background: rgba(246, 246, 246, 0.1);
+  -webkit-backdrop-filter: blur(1.2px) saturate(1.04);
+  backdrop-filter: blur(1.2px) saturate(1.04);
+
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.18),
+    0 3px 10px rgba(0, 0, 0, 0.07);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(14px) scale(0.985);
+  transition:
+    opacity 260ms ease,
+    transform 360ms cubic-bezier(0.22, 1, 0.36, 1),
+    visibility 0s linear 360ms;
+}
+
+.vs-root[data-layout='phone'][data-runtime='browser'] .vs-mobile-floating-nav[data-visible='true'] {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0) scale(1);
+  transition:
+    opacity 260ms ease,
+    transform 360ms cubic-bezier(0.22, 1, 0.36, 1),
+    visibility 0s;
+}
+
+.vs-root[data-layout='phone'][data-runtime='browser'] .vs-mobile-floating-nav button {
+  position: relative;
+  display: flex;
+  flex: 1 1 0;
+  min-width: 0;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4px !important;
+  border-radius: 999px;
+  color: #202020;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  font-size: 11px;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+.vs-root[data-layout='phone'][data-runtime='browser'] .vs-mobile-floating-nav button.is-current {
+  color: #202020;
+  font-weight: 600;
+}
+.vs-root[data-layout='phone'][data-runtime='browser']
+  .vs-mobile-floating-nav
+  button[data-glass-ink='light'] {
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+.vs-root[data-layout='phone'][data-runtime='browser'] .vs-mobile-floating-nav button:focus-visible {
+  outline: 1px solid currentColor;
+  outline-offset: -3px;
+}
+
+.vs-root[data-layout='phone'][data-runtime='browser'] .vs-mobile-floating-nav .vs-nav-label {
+  display: block !important;
+  font-size: 11px !important;
+  line-height: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vs-root[data-runtime='browser'] .vs-mobile-floating-nav {
+    transition: none !important;
+  }
+}
+
+.vs-root .vs-phone-project-filter {
+  display: none;
+}
+.vs-root[data-layout='phone']
+  .vs-area-page[data-area='Work']
+  > .vs-main
+  > .vs-section-label
+  > .vs-section-note,
+.vs-root[data-layout='phone'] .vs-area-page[data-area='Work'] .vs-section-content > .vs-filter {
+  display: none;
+}
+.vs-root[data-layout='phone'] .vs-phone-project-filter {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-left: auto;
+  font: inherit;
+  font-size: 13px;
+  line-height: 1.2;
+  color: #282828;
+  white-space: nowrap;
+}
+.vs-root .vs-phone-project-filter[data-open] {
+  z-index: 12;
+}
+.vs-root .vs-phone-project-filter .vs-category-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 2px;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.vs-root .vs-category-trigger::after {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border: solid currentColor;
+  border-width: 0 1.4px 1.4px 0;
+  transform: translateY(-1px) rotate(45deg);
+  transition: transform 150ms ease;
+}
+.vs-root .vs-category-trigger[aria-expanded='true']::after {
+  transform: translateY(2px) rotate(225deg);
+}
+.vs-root .vs-phone-project-filter button:focus {
+  outline: none;
+}
+.vs-root .vs-category-trigger:focus-visible > span:first-child,
+.vs-root
+  .vs-phone-project-filter[data-keyboard]
+  .vs-category-options
+  button:focus-visible
+  > span:first-child {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.vs-root .vs-category-menu {
+  position: absolute;
+  z-index: 2;
+  top: calc(100% + 3px);
+  right: 0;
+  isolation: isolate;
+  width: min(194px, calc(100vw - 40px));
+  box-sizing: border-box;
+  border-radius: 17px;
+  overflow: hidden;
+  padding: 4px;
+  background: transparent;
+  -webkit-backdrop-filter: blur(1.2px) saturate(1.04);
+  backdrop-filter: blur(1.2px) saturate(1.04);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.18),
+    0 3px 10px rgba(0, 0, 0, 0.07);
+}
+.vs-root .vs-category-menu[data-above] {
+  top: auto;
+  bottom: calc(100% + 3px);
+}
+.vs-root .vs-category-options {
+  position: relative;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 0;
+}
+.vs-root .vs-category-options button {
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  min-height: 44px;
+  margin: 0;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 400;
+  line-height: 1.25;
+  white-space: nowrap;
+  color: #242424;
+  background: transparent;
+  -webkit-tap-highlight-color: transparent;
+}
+.vs-root .vs-category-options button[aria-checked='true'] {
+  font-weight: 600;
+}
+.vs-root .vs-category-check {
+  display: block;
+  flex: none;
+  width: 8px;
+  height: 4px;
+  border: solid transparent;
+  border-width: 0 0 1.5px 1.5px;
+  transform: rotate(-45deg) translateY(-1px);
+}
+.vs-root .vs-category-count {
+  margin-left: auto;
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.88;
+}
+.vs-root .vs-category-options button[aria-checked='true'] .vs-category-check {
+  border-color: currentColor;
+}
+.vs-root .vs-category-options [data-glass-ink='light'] {
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.48);
+}
+@media (prefers-reduced-motion: reduce) {
+  .vs-root .vs-category-trigger::after {
+    transition: none;
+  }
+}
+@media (forced-colors: active) {
+  .vs-root .vs-phone-project-filter button:focus-visible {
+    outline: 1px dotted Highlight;
+    outline-offset: -2px;
+  }
+}
+
+:is(.vs-mobile-floating-nav, .vs-category-menu) > .vs-nav-glass-rim {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  pointer-events: none;
+  border-radius: inherit;
+}
+.vs-mobile-floating-nav > .vs-nav-selection-track {
+  position: absolute;
+  inset: 3px;
+  pointer-events: none;
+}
+.vs-nav-selection-track > i {
+  display: block;
+  height: 100%;
+  width: calc(100% / var(--nav-count));
+  border-radius: 999px;
+  box-sizing: border-box;
+  transform: translateX(calc(var(--nav-index) * 100%));
+  transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.vs-nav-selection-track > i,
+.vs-root .vs-category-options button[aria-checked='true'] {
+  background: rgba(112, 112, 112, 0.16);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.07);
+}
+@media (prefers-reduced-motion: reduce) {
+  .vs-nav-selection-track > i {
+    transition: none;
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .vs-root[data-layout='phone'][data-runtime='browser'] .vs-mobile-floating-nav {
+    background: var(--vs-bg, #eee);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  :is(.vs-mobile-floating-nav, .vs-category-menu) > .vs-nav-glass-rim {
+    display: none;
+  }
+  .vs-root .vs-category-menu {
+    background: #f2f2f2;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  .vs-root[data-layout='phone'][data-runtime='browser'] .vs-mobile-floating-nav button {
+    color: #222;
+    text-shadow: none;
+  }
+}
+
+/* Phone cards: full-width scroll surface, compact copy. */
+.vs-root[data-layout='phone'] .vs-touch-track {
+  width: calc(100% + var(--vs-area-gutter, 20px) * 2);
+  max-width: none;
+  margin-inline: calc(0px - var(--vs-area-gutter, 20px));
+  padding-inline: var(--vs-area-gutter, 20px);
+  scroll-padding-inline: var(--vs-area-gutter, 20px);
+  box-sizing: border-box;
+  mask-image: none;
+  -webkit-mask-image: none;
+}
+/* Remove the gap above the footer on Work only. */
+.vs-root[data-area='Work'] .vs-footer {
+  margin-top: 0 !important;
+}

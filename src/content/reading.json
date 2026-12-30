@@ -1,0 +1,74 @@
+{
+  "typographyRoles": {
+    "rules": {
+      "n8": "method-description",
+      "n9": "method-description",
+      "n18": "sequence-description",
+      "n20": "outcome-description"
+    },
+    "voice": {
+      "n2": "summary-description",
+      "n27": "site-description",
+      "n29": "site-description",
+      "n31": "site-description",
+      "n33": "site-description",
+      "n36": "stage-description",
+      "n38": "stage-description"
+    }
+  },
+  "voiceZones": [
+    {
+      "key": "voice-zone-1",
+      "name": "Sunday School",
+      "box": [
+        0.16341287057122197,
+        0.29055441478439425,
+        0.2646420824295011,
+        0.31211498973305957
+      ],
+      "html": "<h3><strong>Sunday School</strong></h3><p><strong>Structural pressure and overwritten voice</strong></p><p><br></p><p>The first zone introduces silence through obstruction, misreading, and erasure. It begins with bodily distance and gradually moves toward questions of identity, language, and subjecthood.</p>"
+    },
+    {
+      "key": "voice-zone-2",
+      "name": "Church",
+      "box": [
+        0.4757772957339118,
+        0.3090266940451746,
+        0.27042660882140274,
+        0.2997946611909651
+      ],
+      "html": "<h3><strong>Church of the Light</strong></h3><p><strong>Silence as atmosphere and threshold</strong></p><p><br></p><p>The final zone shifts from structural pressure to a more atmospheric and unresolved condition. Here, silence becomes spatial, sensory, and participatory, leading toward <em>At the Threshold</em>.</p>"
+    },
+    {
+      "key": "voice-zone-3",
+      "name": "Corridor",
+      "box": [
+        0.3188720173535792,
+        0.058521560574948665,
+        0.22270426608821403,
+        0.31519507186858314
+      ],
+      "html": "<h3><strong>Corridor</strong></h3><p><strong>A transitional in-between passage</strong></p><p><br></p><p>The corridor functions as a pause between two spatial states. It is not empty circulation, but a transitional zone where visitors briefly leave the works and enter a suspended, in-between condition.</p>"
+    }
+  ],
+  "authoredMediaSurfaces": {
+    "rules": {
+      "/media/x9EcviEfykaMsl6M92GvQQFi18.png": "rgb(38, 107, 78)",
+      "/media/yJbyKfPt63cSpjmf3zMxkeyHE5U.png": "rgb(38, 107, 78)",
+      "/media/gJ8bAIophyONJxE8UHj74grHmE.png": "rgb(38, 107, 78)",
+      "/media/KvncnnQ3Wh5j2Ug4grysBfVOMWY.png": "rgb(38, 107, 78)"
+    },
+    "voice": {
+      "/media/DacdvpjN788S4juSgttdFhHuc.png": "rgb(0, 0, 0)",
+      "/media/JCcbAXbAOmRElqeg0k8u8cgdTNs.jpg": "rgb(0, 0, 0)",
+      "/media/1R6ZapjZU5rqy4fc8p2qv7ktTpE.png": "rgb(0, 0, 0)",
+      "/media/tQT0DM6TNMfK8ng4FLwxKQ0TU.png": "rgb(0, 0, 0)",
+      "/media/JTaXYyqVaUShXnfK52S2IWNHN1w.png": "rgb(0, 0, 0)",
+      "/media/VkLjosDNdRPBvdMj9Zm4ZEJ3k5E.png": "rgb(0, 0, 0)",
+      "/media/Vk6MAWUd5o0jmaOEGv5GLq7wwZs.png": "rgb(0, 0, 0)",
+      "/media/yCmBfVtxcMEgTXlIt03kdI8zN1s.jpg": "rgb(0, 0, 0)",
+      "/media/3T7PPL3uW5IFNfGPtavYI5n8csc.jpg": "rgb(0, 0, 0)",
+      "/media/YFjXloti9zStWWT2csIoKDTwY.jpg": "rgb(0, 0, 0)"
+    }
+  }
+}

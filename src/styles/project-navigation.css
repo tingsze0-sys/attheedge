@@ -1,0 +1,587 @@
+.vs-root .vs-brand-logo {
+  display: block;
+  width: 48px;
+  height: auto;
+  aspect-ratio: 2515/1375;
+  object-fit: contain;
+  flex-shrink: 0;
+  mix-blend-mode: multiply;
+}
+.vs-root .vs-header .vs-name {
+  gap: 14px;
+}
+.vs-root .vs-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+.vs-root .vs-hero-bottom {
+  justify-content: flex-end;
+}
+.vs-root[data-area='Work']
+  :is(
+    .vs-location,
+    .vs-section-note,
+    .vs-group-heading > span,
+    .vs-footer,
+    .vs-footer-practice span,
+    .vs-hero-bottom
+  ) {
+  color: #222;
+}
+.vs-root[data-area='Work'] .vs-header nav button {
+  color: #222;
+}
+.vs-root[data-area='Work'] .vs-filter button {
+  color: #222;
+}
+.vs-root[data-area='Work'] .vs-filter button span {
+  opacity: 1;
+}
+.vs-root[data-area='Work'] .vs-work-rail button {
+  color: #404040;
+}
+.vs-root[data-area='Work'] .vs-work-rail button.is-current {
+  color: #161616;
+}
+.vs-root[data-area='Work'] :is(.vs-project-group, .vs-section-content, .vs-footer) {
+  border-color: #20202044;
+}
+.vs-root[data-area='Work'] .vs-header:after {
+  background: #20202044;
+}
+
+/* Compact phone typography preserves semantic heading levels. */
+.vs-root[data-layout='phone'] .vs-doc-heading h2 {
+  font-size: 32px;
+  line-height: 1.08;
+}
+.vs-root[data-layout='phone'] .vs-doc-heading > p {
+  font-size: 14px;
+  line-height: 1.4;
+}
+.vs-root[data-layout='phone'] .vs-doc-label h3 {
+  font-size: 19px;
+  line-height: 1.2;
+}
+.vs-root[data-layout='phone'] .vs-doc-section :is(.vs-body-copy, .vs-abstract) {
+  font-size: 15px;
+  line-height: 1.6;
+}
+.vs-root[data-layout='phone'] .vs-push-page .vs-original-rich {
+  font-size: 14px;
+  line-height: 1.55;
+}
+.vs-root[data-layout='phone'] .vs-push-page .vs-original-rich h2 {
+  font-size: 23px;
+  line-height: 1.2;
+}
+.vs-root[data-layout='phone'] .vs-push-page .vs-original-rich h3 {
+  font-size: 19px;
+  line-height: 1.25;
+}
+.vs-root[data-layout='phone'] .vs-push-page .vs-original-rich :is(h4, h5, h6) {
+  font-size: 15px;
+}
+.vs-root[data-layout='phone'] .vs-push-page .vs-original-rich .vs-project-title {
+  font-size: 30px;
+}
+.vs-root[data-layout='phone'] .vs-push-page .vs-original-rich :is(.vs-project-deck, .vs-local-subtitle) {
+  font-size: 16px;
+}
+.vs-root[data-layout='phone'] .vs-push-page .vs-original-rich :is(.vs-metadata-groups, .vs-project-fact) {
+  font-size: 12px;
+  line-height: 1.5;
+}
+.vs-root[data-layout='phone']
+  .vs-push-page
+  :is(.role-metadata, .role-metadata-value, .role-artwork-caption) {
+  font-size: 12px;
+}
+.vs-root[data-layout='phone']
+  .vs-push-page
+  :is(.role-eyebrow, .role-metadata-label, .role-chapter-note, .role-source) {
+  font-size: 11px;
+}
+.vs-root[data-layout='phone'] .vs-push-page .vs-original-rich.role-pullquote {
+  font-size: 21px;
+}
+.vs-root[data-layout='phone'] .vs-push-page .vs-original-details .vs-original-rich {
+  font-size: 12px;
+}
+.vs-root[data-layout='phone'] .vs-editorial-copy {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.vs-root[data-layout='phone'] :is(.vs-work-mobile, .vs-mobile-rail),
+.vs-root[data-layout='tablet'] :is(.vs-work-mobile, .vs-mobile-rail) {
+  display: none !important;
+}
+@media (hover: none), (pointer: coarse) {
+  .vs-root :is(.vs-work-mobile, .vs-mobile-rail) {
+    display: none !important;
+  }
+}
+
+/* Header rail navigation */
+.vs-root .vs-area-page:not([data-area='Work']) .vs-section-label {
+  border-top: 0;
+}
+.vs-root .vs-main,
+.vs-root .vs-project-group {
+  scroll-margin-top: calc(var(--header-height) + 16px);
+}
+.vs-root {
+  --header-height: 72px;
+}
+.vs-root .vs-header {
+  --header-gutter: 56px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  height: 72px;
+  min-height: 72px;
+  margin-inline: calc(-1 * var(--header-gutter));
+  padding: 0 var(--header-gutter);
+  display: flex;
+  align-items: stretch;
+  gap: 36px;
+  background: color-mix(in srgb, var(--vs-bg) 68%, transparent);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  isolation: auto;
+  border-bottom: 0;
+}
+.vs-root .vs-header:before {
+  content: none;
+}
+.vs-root .vs-header:after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  inset-inline: var(--header-gutter);
+  height: 1px;
+  background: #bdbdbd80;
+  pointer-events: none;
+}
+.vs-root .vs-header .vs-name {
+  max-width: none;
+  min-width: 0;
+  flex: 1;
+  align-self: center;
+}
+.vs-root .vs-header nav {
+  position: relative;
+  inset: auto;
+  z-index: 1;
+  height: 36px;
+  min-width: 0;
+  align-self: flex-end;
+  align-items: stretch;
+  display: flex;
+  flex-shrink: 0;
+  gap: 28px;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  box-shadow: none;
+}
+.vs-root .vs-header nav button {
+  flex: none;
+  padding: 0 0 10px;
+  gap: 8px;
+  font-size: 13px;
+  border: 0;
+  border-radius: 0;
+  color: #686868;
+  background: transparent;
+  font-weight: 400;
+  transition: color 0.2s ease;
+}
+.vs-root .vs-header nav button:hover,
+.vs-root .vs-header nav button.is-current,
+.vs-root .vs-header nav button.is-current:hover {
+  background: transparent;
+  color: #202020;
+}
+.vs-root .vs-header nav button.is-current {
+  font-weight: 500;
+}
+.vs-root .vs-header nav button > span {
+  font-size: 9px;
+  font-weight: 400;
+  opacity: 1;
+  color: inherit;
+}
+.vs-root .vs-header nav .vs-nav-label {
+  display: inline-block;
+  font-size: 13px;
+  line-height: 1.2;
+  font-weight: inherit;
+}
+.vs-root .vs-header nav .vs-nav-index {
+  font-size: 9px;
+  line-height: 1.2;
+}
+.vs-root .vs-header .vs-nav-indicator {
+  top: auto;
+  bottom: 0;
+  height: 3px;
+  border-radius: 0;
+  background: #222;
+  z-index: 2;
+}
+.vs-root .vs-project-rail {
+  position: relative;
+  z-index: 5;
+  flex-shrink: 0;
+  margin: 0 0 10px;
+  padding: 0 20px 10px;
+  color: #242424;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+.vs-root .vs-project-rail-heading {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  min-height: 26px;
+  font-size: 14px;
+  line-height: 1.4;
+  transform: translateY(10px);
+}
+.vs-root .vs-project-count {
+  flex-shrink: 0;
+  font-size: 10px;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+  color: #656565;
+}
+.vs-root .vs-project-current-name {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 500;
+  color: #242424;
+}
+.vs-root .vs-project-track {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  width: max-content;
+  max-width: 100%;
+  min-height: 40px;
+  overflow: visible;
+  margin-top: 20px;
+}
+.vs-root .vs-project-track button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 1 44px;
+  width: 44px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #858585;
+}
+.vs-root .vs-project-tick {
+  display: block;
+  width: 6px;
+  height: 3px;
+  background: currentColor;
+  transition:
+    width 0.34s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.24s ease;
+}
+.vs-root .vs-project-track button[aria-pressed='true'] {
+  color: #242424;
+}
+.vs-root .vs-project-track button[aria-pressed='true'] .vs-project-tick {
+  width: 28px;
+}
+.vs-root .vs-project-track button:hover,
+.vs-root .vs-project-track button:focus-visible {
+  color: #242424;
+}
+.vs-root .vs-project-track button:focus-visible {
+  outline: 1px solid #555;
+  outline-offset: -3px;
+}
+.vs-root :is(.vs-project-tip, .vs-project-category) {
+  position: absolute;
+  left: 50%;
+  width: max-content;
+  max-width: 220px;
+  font-weight: 400;
+  line-height: 1.35;
+  text-align: center;
+  white-space: normal;
+  opacity: 0;
+  transform: translate(-50%, 4px);
+  transition:
+    opacity 0.18s ease,
+    transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+.vs-root .vs-project-tip {
+  top: auto;
+  bottom: calc(50% + 8px);
+  font-size: 11px;
+  color: #555;
+}
+.vs-root .vs-project-category {
+  top: calc(50% + 8px);
+  font-size: 10px;
+  color: #666;
+}
+.vs-root .vs-project-track button:is(:hover, :focus-visible) :is(.vs-project-tip, .vs-project-category) {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+.vs-root .vs-project-track button:first-child :is(.vs-project-tip, .vs-project-category) {
+  left: 0;
+  text-align: left;
+  transform: translateY(4px);
+}
+.vs-root
+  .vs-project-track
+  button:first-child:is(:hover, :focus-visible)
+  :is(.vs-project-tip, .vs-project-category) {
+  transform: translateY(0);
+}
+.vs-root .vs-project-track:has(button:hover) button:not(:hover) :is(.vs-project-tip, .vs-project-category) {
+  opacity: 0;
+}
+@container (max-width:1100px) {
+  .vs-root .vs-header {
+    --header-gutter: 32px;
+    gap: 24px;
+  }
+  .vs-root .vs-header nav {
+    gap: 22px;
+  }
+}
+@container (max-width:650px) {
+  .vs-root .vs-shell {
+    --header-height: 108px;
+  }
+  .vs-root .vs-header {
+    --header-gutter: 20px;
+    height: 108px;
+    min-height: 108px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 12px var(--header-gutter) 0;
+  }
+  .vs-root .vs-header .vs-name {
+    flex: none;
+    align-self: flex-start;
+    width: 100%;
+    max-width: none;
+  }
+  .vs-root .vs-header nav {
+    flex: 1;
+    width: 100%;
+    height: auto;
+    min-height: 34px;
+    align-self: stretch;
+    gap: 0;
+    justify-content: space-between;
+    padding: 0;
+    margin: 0;
+  }
+  .vs-root .vs-header nav button {
+    font-size: 11px;
+    gap: 5px;
+    padding: 0 0 8px;
+  }
+  .vs-root .vs-header nav .vs-nav-label {
+    font-size: 11px;
+  }
+  .vs-root .vs-header nav .vs-nav-index {
+    font-size: 8px;
+  }
+  .vs-root .vs-project-rail {
+    padding: 0 12px 12px;
+    margin-bottom: 8px;
+  }
+  .vs-root .vs-project-rail-heading {
+    font-size: 13px;
+    gap: 10px;
+    transform: translateY(8px);
+  }
+  .vs-root .vs-project-track {
+    width: 100%;
+    gap: 0;
+  }
+  .vs-root .vs-project-track button {
+    flex: 1;
+    min-width: 0;
+    height: 44px;
+  }
+  .vs-root :is(.vs-project-tip, .vs-project-category) {
+    max-width: 190px;
+  }
+  .vs-root .vs-project-tip {
+    font-size: 10px;
+  }
+  .vs-root .vs-project-category {
+    font-size: 9px;
+  }
+  .vs-root .vs-project-track button:nth-child(2) :is(.vs-project-tip, .vs-project-category) {
+    left: 0;
+    text-align: left;
+    transform: translateY(4px);
+  }
+  .vs-root .vs-project-track button:nth-last-child(-n + 2) :is(.vs-project-tip, .vs-project-category) {
+    left: auto;
+    right: 0;
+    text-align: right;
+    transform: translateY(4px);
+  }
+  .vs-root
+    .vs-project-track
+    button:nth-child(2):is(:hover, :focus-visible)
+    :is(.vs-project-tip, .vs-project-category),
+  .vs-root
+    .vs-project-track
+    button:nth-last-child(-n + 2):is(:hover, :focus-visible)
+    :is(.vs-project-tip, .vs-project-category) {
+    transform: translateY(0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vs-root .vs-project-tick,
+  .vs-root .vs-project-tip,
+  .vs-root .vs-project-category {
+    transition: none;
+  }
+}
+.vs-root .vs-work-rail,
+.vs-root .vs-work-mobile {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity 220ms ease,
+    transform 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    visibility 0s linear 280ms;
+}
+.vs-root .vs-work-rail {
+  top: var(--work-rail-y, calc(100svh - 88px));
+  transform: translate(-6px, -50%);
+}
+.vs-root .vs-work-mobile {
+  transform: translateY(6px);
+}
+.vs-root .vs-work-rail[data-visible='true'],
+.vs-root .vs-work-mobile[data-visible='true'] {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition-delay: 0s;
+}
+.vs-root .vs-work-rail[data-visible='true'] {
+  transform: translate(0, -50%);
+}
+.vs-root .vs-work-mobile[data-visible='true'] {
+  transform: translateY(0);
+}
+@media (prefers-reduced-motion: reduce) {
+  .vs-root .vs-work-rail,
+  .vs-root .vs-work-mobile {
+    transition: none;
+  }
+}
+.vs-root .vs-footer-practice {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 3px;
+  margin-left: 0;
+}
+.vs-root .vs-footer-practice span {
+  font-size: 10px;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #777;
+}
+.vs-root .vs-footer-practice img {
+  display: block;
+  width: 88px;
+  height: auto;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+.vs-area-stage {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+  isolation: isolate;
+  width: 100vw;
+  margin-inline: calc((100% - 100vw) / 2);
+  --vs-area-gutter: max(56px, calc((100vw - 1648px) / 2));
+}
+.vs-root .vs-footer {
+  position: relative;
+  z-index: 0;
+  isolation: isolate;
+}
+.vs-area-stage[aria-busy='true'] {
+  overflow: hidden;
+  overflow: clip;
+}
+.vs-area-page {
+  width: 100%;
+  min-width: 0;
+  padding-inline: var(--vs-area-gutter);
+  background: var(--vs-bg);
+}
+@container (max-width:1050px) {
+  .vs-area-stage {
+    --vs-area-gutter: 32px;
+  }
+}
+@container (max-width:650px) {
+  .vs-area-stage {
+    --vs-area-gutter: 20px;
+  }
+}
+@container (max-width:650px) {
+  .vs-root .vs-header .vs-name {
+    gap: 12px;
+  }
+  .vs-root .vs-brand-logo {
+    width: 40px;
+  }
+  .vs-root .vs-header .vs-location {
+    line-height: 1.35;
+  }
+  .vs-root .vs-footer {
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 12px;
+  }
+  .vs-root .vs-footer-practice {
+    margin-left: 0;
+    align-items: flex-end;
+  }
+  .vs-root .vs-footer-practice img {
+    width: 76px;
+  }
+}

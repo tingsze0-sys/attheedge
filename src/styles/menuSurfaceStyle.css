@@ -1,0 +1,15 @@
+@media not (prefers-reduced-transparency: reduce) {
+  .vs-root .vs-category-menu:has(> .vs-nav-glass-rim) {
+    box-shadow:
+      inset 0 0 0 1px rgba(255, 255, 255, 0.075),
+      0 2px 8px rgba(0, 0, 0, 0.055);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  .vs-root .vs-category-menu .vs-category-options {
+    transform-origin: right top;
+  }
+  .vs-root .vs-category-menu[data-above] .vs-category-options {
+    transform-origin: right bottom;
+  }
+}

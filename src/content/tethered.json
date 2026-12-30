@@ -1,0 +1,29 @@
+{
+  "openingMedia": {
+    "mode": "Film",
+    "video": "/media/tethered/the-tethered.mp4",
+    "poster": "/media/tethered/poster.jpg",
+    "duration": "03:01",
+    "source": "https://thetethered.szewating.com/"
+  },
+  "script": {
+    "en": [
+      "I call this young man “I.”",
+      "The first time I saw “I,” he was standing beside the woman’s cabinet. It was very tall—so tall that it had no top, or rather, that its top disappeared into something that was neither darkness nor mist. His black hair hung heavily down, past his waist and his knees, like a tree growing upside down.",
+      "The woman was speaking to him. Her voice was like syrup dripping into cotton, sticky and slow.",
+      "“Take them to the pit in the north.”",
+      "She slipped a hand into her pocket. When she drew it out again, a small tuft of grass lay between her fingers: damp grass, with soil still clinging to its roots, as though it had just been pulled from a slope beside a riverbank. She looked at it, and the smile on her face trembled gently, like the grass itself.",
+      "He had to take the people she had captured with him. They were very small, shrivelled to a tenth of their original size like dried fruit, each tied by a thin string to the frame of a giant kite. The kite was impossibly large, almost covering the entire sky. Its diamond-shaped frame seemed to have been made from the ribs of some animal. The paper stretched across it was thin yet tough, and when the light shone through, veins appeared beneath its surface.",
+      "The wind carried the rank smell of rotting leaves and lifted “I”’s hair. Its ends almost touched the kite’s tail, spreading through the air like marsh fog. Holding the kite line, “I” rose slowly, like an inverted landscape in motion: clouds beneath his feet, the ground above his head. His thin, withered fingers curled around the line. Suspended between the strings and the frame, the people drifted away, pale as trees entering the night."
+    ],
+    "zh": [
+      "我叫这个年轻人“我”。",
+      "我第一次看见“我”的时候，他正站在女人的柜子旁边。那柜子很高，高到没有顶，或者说顶消失在一种不是黑暗也不是雾气的什么东西里。他的黑头发沉沉地垂下来，垂过腰，垂过膝盖，像一棵倒着生长的树。",
+      "女人在对他说话，声音像糖浆滴进棉花，黏稠又缓慢。",
+      "带他们去北边的坑洞。她说。",
+      "她把手插进自己的口袋里。再拿出来的时候，指间多了一缕青草。湿润的、根上还带着泥土的青草，像是刚从某个河岸边的斜坡上被拔下来。她看了一眼，脸上的笑容如青草般微微摇曳。",
+      "他得带上那些被她抓走的人。他们很小，像晾干的果子那样皱缩成原本的十分之一，被一根根细线系在巨大的风筝骨架上。风筝大得不像话，几乎覆盖了整个天空。菱形骨架似乎是用什么动物的肋骨做的，糊面的纸薄而韧，透着光能看到上面有血管一样的纹路。",
+      "风里带着腐叶的腥味，将“我”的头发吹了起来。发梢几乎碰到了风筝的尾巴，如沼泽雾气般弥散开来。“我”牵着风筝缓缓升起，像一个倒置的移动场景，云在脚下，地面在头顶。他枯瘦的手指勾了勾线，人们挂在线和骨架之间，犹如树木进入夜色那样，苍白地飞走了。"
+    ]
+  }
+}

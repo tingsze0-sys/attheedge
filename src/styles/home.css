@@ -1,0 +1,581 @@
+@font-face {
+  font-family: 'LF Google Sans';
+  src: url('/fonts/heading.woff') format('woff');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0020-007E, U+00A0, U+00A9, U+00B7, U+2010-2015, U+2018-201D, U+2026;
+}
+.vs-root.lf-edition {
+  --lf-type: 'LF Google Sans', 'Google Sans', 'Google Sans Flex', sans-serif;
+  --lf-side: clamp(20px, 3.45cqw, 100px);
+  font-family: var(--lf-type) !important;
+}
+.vs-root.lf-edition .vs-header .vs-name {
+  align-items: center !important;
+  text-align: left;
+  gap: clamp(14px, 1.245cqw, 19px) !important;
+  font-family: var(--lf-type) !important;
+  font-size: clamp(20px, 1.565cqw, 24px) !important;
+  font-weight: 420 !important;
+  letter-spacing: -0.035em !important;
+  line-height: 1.08 !important;
+  color: #222;
+  min-width: 0;
+  white-space: normal;
+}
+.vs-root.lf-edition .vs-header .vs-name > span {
+  min-width: 0;
+}
+.vs-root.lf-edition .vs-header .vs-brand-logo {
+  width: clamp(44px, 3.55cqw, 55px) !important;
+  flex: none;
+}
+.vs-root.lf-edition .vs-header .vs-name .vs-location {
+  display: block !important;
+  color: #222 !important;
+  font-family: inherit !important;
+  font-size: clamp(12.5px, 0.9cqw, 14px) !important;
+  letter-spacing: -0.03em !important;
+  font-weight: 400 !important;
+  line-height: 1.18 !important;
+  margin-top: clamp(4px, 0.38cqw, 6px) !important;
+  text-wrap: balance;
+}
+.vs-root.lf-edition[data-area='Work'] .vs-shell > .vs-header {
+  --lf-mast: calc(clamp(80px, 5.95cqw, 99px) + env(safe-area-inset-top, 0px));
+  z-index: 100;
+  position: relative !important;
+  inset: auto !important;
+  box-sizing: border-box;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between;
+  flex-direction: row !important;
+  padding: env(safe-area-inset-top, 0px) var(--lf-side) 0 !important;
+  min-height: 0 !important;
+  height: var(--lf-mast) !important;
+  margin: 0 calc((100% - 100cqw) / 2) calc(-1 * var(--lf-mast)) !important;
+  width: 100cqw;
+  gap: 12px;
+  background: transparent !important;
+  border: 0 !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+.vs-root.lf-edition[data-area='Work'] .vs-header:after,
+.vs-root.lf-edition[data-area='Work'] .vs-header:before {
+  display: none;
+}
+.vs-root.lf-edition[data-area='Work'] .vs-header .vs-name {
+  max-width: max-content !important;
+  flex: 0 1 auto;
+  align-self: center !important;
+}
+.vs-root.lf-edition[data-area='Work'] .vs-header nav {
+  align-self: center !important;
+  gap: clamp(24px, 4.1cqw, 74px);
+  height: 40px;
+}
+.vs-root.lf-edition[data-area='Work'] .vs-header nav .vs-nav-index {
+  display: none;
+}
+.vs-root.lf-edition[data-area='Work'] .vs-header nav .vs-nav-label {
+  font-size: clamp(15px, 1.22cqw, 20px);
+  font-family: var(--lf-type);
+  font-weight: 450;
+  letter-spacing: -0.022em;
+}
+.vs-root.lf-edition[data-area='Work'] .vs-header nav button {
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 0 !important;
+}
+.vs-root.lf-edition[data-area='Work'] .vs-header nav .vs-nav-indicator {
+  height: 1.5px;
+  bottom: 3px;
+}
+.vs-root.lf-edition .vs-area-page[data-area='Work'] > .vs-hero.lf-full {
+  display: block;
+  position: relative !important;
+  top: auto !important;
+  isolation: isolate;
+  margin: 0 calc((100% - 100cqw) / 2) !important;
+  width: 100cqw !important;
+  max-width: none !important;
+  height: 100svh !important;
+  min-height: 540px !important;
+  overflow: hidden;
+  border: none;
+  padding: 0;
+  background: var(--vs-bg) !important;
+}
+.vs-root.lf-edition[data-runtime='canvas'] .vs-area-page[data-area='Work'] > .vs-hero.lf-full {
+  height: clamp(690px, 62.5cqw, 1150px) !important;
+}
+.vs-root.lf-edition .vs-area-stage {
+  width: 100cqw;
+  margin-inline: calc((100% - 100cqw) / 2);
+}
+.vs-root.lf-edition[data-layout='phone'][data-runtime='browser'] .vs-mobile-floating-nav {
+  width: calc(100cqw - 32px);
+  max-width: calc(100vw - 32px);
+  margin-inline: auto;
+}
+.vs-root.lf-edition .vs-area-page[data-area='Work'] > .vs-main {
+  scroll-margin-top: 0 !important;
+  min-height: 0;
+  margin-top: 0;
+}
+
+/* Work shares the type and grain of the opening. The marks have no project data. */
+.vs-root.lf-edition .lf-work-field {
+  position: absolute;
+  inset: 0 calc((100% - 100cqw) / 2);
+  pointer-events: none;
+  user-select: none;
+  overflow: hidden;
+  z-index: -1;
+  container-type: size;
+  --lf-fade: linear-gradient(to bottom, transparent, #000 92px, #000 calc(100% - 145px), transparent);
+  -webkit-mask-image: var(--lf-fade);
+  mask-image: var(--lf-fade);
+}
+.vs-root.lf-edition .lf-work-field:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  opacity: 0.102;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.87' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Cpath filter='url(%23n)' opacity='.94' d='M0 0h150v150H0z'/%3E%3C/svg%3E");
+  background-size: 120px 120px;
+}
+.vs-root.lf-edition .lf-work-field > i {
+  position: absolute;
+  color: #171717;
+  font-family: var(--lf-type);
+  font-size: min(140cqw, 50cqh, 960px);
+  font-style: normal;
+  line-height: 1;
+  font-weight: 450;
+  opacity: 0.064;
+  animation: lfTypeDrift 19s ease-in-out infinite alternate both;
+}
+.vs-root.lf-edition .lf-work-field > i:before,
+.vs-root.lf-edition .lf-work-field > i:after {
+  display: block;
+  content: attr(data-form);
+  filter: blur(clamp(5px, 1.6cqw, 15px));
+}
+.vs-root.lf-edition .lf-work-field > i:after {
+  position: absolute;
+  inset: 0;
+  opacity: 0.65;
+  transform: translateX(0.055em);
+  filter: blur(clamp(2px, 0.6cqw, 6px));
+  clip-path: polygon(
+    0 39%,
+    100% 39%,
+    100% 40%,
+    0 40%,
+    0 43%,
+    100% 43%,
+    100% 43.7%,
+    0 43.7%,
+    0 49%,
+    100% 49%,
+    100% 50.3%,
+    0 50.3%
+  );
+}
+.vs-root.lf-edition .lf-work-field > i:first-child {
+  right: 6%;
+  top: -0.25em;
+  animation-delay: -7s;
+}
+.vs-root.lf-edition .lf-work-field > i:nth-child(2) {
+  left: -0.35em;
+  top: calc(27% - 0.19em);
+  animation-duration: 26s;
+  animation-delay: -17s;
+}
+.vs-root.lf-edition .lf-work-field > i:nth-child(3) {
+  right: -0.14em;
+  top: calc(56% - 0.32em);
+  animation-direction: alternate-reverse;
+  animation-delay: -11s;
+}
+.vs-root.lf-edition .lf-work-field > i:nth-child(4) {
+  left: 8%;
+  bottom: -0.19em;
+  animation-duration: 23s;
+  animation-delay: -5s;
+}
+.vs-root.lf-edition .lf-work-field[data-filtered='true'] > i:nth-child(n + 3) {
+  display: none;
+}
+.vs-root.lf-edition .lf-work-field[data-filtered='true'] > i:nth-child(2) {
+  top: 46%;
+}
+.vs-root.lf-edition[data-runtime='canvas'] .lf-work-field > i {
+  animation-play-state: paused;
+}
+@keyframes lfTypeDrift {
+  0% {
+    transform: translate(-0.044em, -0.032em);
+    opacity: 0.05;
+  }
+  52% {
+    transform: translate(0.018em, 0.021em);
+    opacity: 0.082;
+  }
+  100% {
+    transform: translate(0.065em, -0.009em);
+    opacity: 0.052;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vs-root.lf-edition .lf-work-field > i {
+    animation: none;
+  }
+}
+@container (max-width:650px) {
+  .vs-root.lf-edition .vs-area-page[data-area='Work'] .vs-project-group {
+    padding-bottom: 4px;
+  }
+  .vs-root.lf-edition .vs-area-page[data-area='Work'] .vs-project-group + .vs-project-group {
+    padding-top: 25px;
+  }
+  .vs-root.lf-edition .vs-area-page[data-area='Work'] .vs-group-heading {
+    margin-bottom: 13px;
+    gap: 4px 14px;
+  }
+  .vs-root.lf-edition .vs-area-page[data-area='Work'] .vs-group-heading h2 {
+    font-size: clamp(19px, 5.33cqw, 22px);
+    letter-spacing: -0.025em;
+  }
+  .vs-root.lf-edition .vs-area-page[data-area='Work'] .vs-group-heading > span {
+    font-size: clamp(11px, 2.96cqw, 13px);
+    color: #444;
+    letter-spacing: -0.015em;
+  }
+  .vs-root.lf-edition .vs-area-page[data-area='Work'] .vs-section-label {
+    border-top-width: 2px;
+    padding-block: 14px 17px;
+  }
+  .vs-root.lf-edition .vs-area-page[data-area='Work'] .vs-section-label h1 {
+    font-size: clamp(26px, 7.55cqw, 31px) !important;
+    line-height: 1.15;
+    letter-spacing: -0.033em;
+  }
+  .vs-root.lf-edition .lf-work-field:not([data-filtered='true']) > i:first-child {
+    top: -0.27em;
+    right: 4%;
+  }
+  .vs-root.lf-edition .lf-work-field:not([data-filtered='true']) > i:nth-child(2) {
+    top: calc(18% - 0.19em);
+    left: -0.3em;
+  }
+  .vs-root.lf-edition .lf-work-field:not([data-filtered='true']) > i:nth-child(3) {
+    top: calc(49% - 0.32em);
+    right: -0.08em;
+  }
+  .vs-root.lf-edition .lf-work-field:not([data-filtered='true']) > i:nth-child(4) {
+    bottom: -0.035em;
+    left: 1%;
+  }
+}
+
+.vs-root.lf-edition .vs-area-page[data-area='Work'] > .vs-main:before,
+.vs-root.lf-edition .vs-area-page[data-area='Work'] > .vs-main:after {
+  display: none !important;
+}
+.vs-root.lf-edition .vs-area-page[data-area='Work'] > .vs-hero.lf-full .vs-hero-bottom {
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  left: var(--lf-side) !important;
+  right: var(--lf-side) !important;
+  bottom: clamp(20px, 3.45svh, 51px);
+  font-size: clamp(16px, 1.28cqw, 20px);
+  line-height: 1.2;
+}
+.vs-root.lf-edition .lf-full .vs-hero-bottom button {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  font: inherit !important;
+  font-weight: 450 !important;
+  gap: 17px;
+  background: none;
+  border: 0;
+  color: #222 !important;
+  letter-spacing: -0.025em;
+}
+.vs-root.lf-edition .lf-full .vs-hero-bottom button > span {
+  font-size: 24px;
+}
+.vs-root.lf-edition .lf-stripes {
+  width: 41px;
+  display: grid;
+  gap: 5px;
+  flex-shrink: 0;
+}
+.vs-root.lf-edition .lf-stripes:before,
+.vs-root.lf-edition .lf-stripes:after,
+.vs-root.lf-edition .lf-stripes > i {
+  display: block;
+  content: '';
+  height: 1px;
+  background: currentColor;
+  width: 64%;
+}
+.vs-root.lf-edition .lf-stripes:before {
+  height: 3px;
+  width: 100%;
+}
+.vs-root.lf-edition .lf-stripes:after {
+  width: 43%;
+}
+.vs-root.lf-edition .lf-print,
+.vs-root.lf-edition .lf-print > canvas,
+.vs-root.lf-edition .lf-print > svg {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  pointer-events: none;
+}
+.vs-root.lf-edition .lf-print {
+  overflow: hidden;
+  pointer-events: auto;
+  background: var(--vs-bg);
+  z-index: 0;
+  isolation: isolate;
+}
+.vs-root.lf-edition .lf-print canvas {
+  opacity: 0;
+}
+.vs-root.lf-edition .lf-print .lf-narrow,
+.vs-root.lf-edition .lf-print[data-live='true'] > svg,
+.vs-root.lf-edition .lf-print[data-live='true'] .lf-impression {
+  display: none;
+}
+.vs-root.lf-edition .lf-print[data-live='true'] canvas {
+  opacity: 1;
+}
+.vs-root.lf-edition .lf-opening:after {
+  content: '';
+  position: absolute;
+  inset: 84% 0 0;
+  pointer-events: none;
+  background: linear-gradient(transparent, var(--vs-bg));
+}
+.vs-root.lf-edition .lf-impression {
+  position: absolute;
+  width: 158%;
+  height: 158%;
+  left: -30%;
+  top: -24%;
+  background-size: 100% 100%;
+  opacity: 0.26;
+  filter: blur(2.4cqw);
+  animation: lfField 15s ease-in-out infinite alternate;
+}
+.vs-root.lf-edition .lf-colophon {
+  display: block;
+  position: relative;
+  isolation: isolate;
+  width: 100cqw;
+  max-width: none;
+  margin: clamp(54px, 7cqw, 126px) calc((100% - 100cqw) / 2) 0;
+  padding: 0;
+  height: clamp(295px, 49svh, 690px);
+  overflow: hidden;
+  background: var(--vs-bg);
+  color: #f5f5f5;
+  border: none;
+}
+.vs-root.lf-edition[data-runtime='canvas'] .lf-colophon {
+  height: clamp(320px, 30.65cqw, 590px);
+}
+.vs-root.lf-edition .lf-shade {
+  background: linear-gradient(180deg, var(--vs-bg) 5%, #bdbdbd 23%, #535353 65%, #212121 85%);
+}
+.vs-root.lf-edition .lf-shade:after {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 8%;
+  background: linear-gradient(var(--vs-bg), transparent);
+  pointer-events: none;
+}
+.vs-root.lf-edition .lf-shade .lf-impression {
+  top: -20%;
+  height: 215%;
+  filter: blur(0.95cqw) invert(1);
+  opacity: 0.33;
+  mask-image: linear-gradient(transparent 9%, black 26%, transparent 48%);
+  -webkit-mask-image: linear-gradient(transparent 9%, black 26%, transparent 48%);
+}
+.vs-root.lf-edition .lf-colophon-line {
+  position: absolute;
+  left: var(--lf-side);
+  right: var(--lf-side);
+  bottom: clamp(20px, 3.45svh, 51px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(46px, 13cqw, 220px);
+  font-size: clamp(16px, 1.28cqw, 20px);
+  font-weight: 450;
+  letter-spacing: -0.022em;
+  line-height: 1.2;
+  color: #f5f5f5;
+  z-index: 1;
+}
+.vs-root.lf-edition .lf-colophon-line :is(.lf-contact, .lf-up, .lf-signature) {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  text-decoration: none;
+  white-space: nowrap;
+  min-height: 44px;
+  border: 0;
+  background: none;
+  padding: 0;
+}
+.vs-root.lf-edition .lf-colophon-line .lf-signature {
+  margin-right: auto;
+  gap: 22px;
+  font-size: 0.95em;
+}
+.vs-root.lf-edition .lf-colophon-line :is(.lf-contact, .lf-up) > span[aria-hidden] {
+  font-size: 1.3em;
+  transition: transform 250ms ease;
+}
+.vs-root.lf-edition .lf-colophon-line :is(.lf-contact, .lf-up):hover > span[aria-hidden] {
+  transform: translateY(-3px);
+}
+.vs-root.lf-edition .lf-colophon-line :is(.lf-contact, .lf-up):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+.vs-root.lf-edition .vs-work-row :is(.vs-meta-fill, .vs-strip-fill, .vs-strip-line > i) {
+  background: color-mix(in srgb, var(--row-theme) 16%, #ececec);
+}
+.vs-root.lf-edition .vs-work-row :is(.vs-strip-title, .vs-meta-label, .vs-strip-index) {
+  color: #222;
+}
+.vs-root.lf-edition .vs-work-row[data-expanded='true'] :is(.vs-strip-fill, .vs-strip-line > i) {
+  background: color-mix(in srgb, var(--row-theme) 55%, #5e5e5e);
+}
+.vs-root.lf-edition .vs-row-preview-card {
+  --row-theme: #efefee;
+  --row-ink: #222;
+  background: #efefee;
+  color: #222;
+}
+@keyframes lfField {
+  0% {
+    transform: translate3d(-3%, -1%, 0);
+    opacity: 0.15;
+  }
+  100% {
+    transform: translate3d(5%, 2%, 0);
+    opacity: 0.36;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vs-root .lf-impression {
+    animation: none;
+  }
+}
+@container (max-width:760px) {
+  .vs-root.lf-edition .vs-header .vs-brand-logo {
+    width: clamp(36px, 11cqw, 46px) !important;
+  }
+  .vs-root.lf-edition .vs-header .vs-name {
+    font-size: clamp(17.5px, 4.8cqw, 20px) !important;
+    gap: clamp(9px, 3cqw, 13px) !important;
+  }
+  .vs-root.lf-edition .vs-header .vs-name .vs-location {
+    margin-top: 4px !important;
+    font-size: clamp(11px, 3.15cqw, 13px) !important;
+    letter-spacing: -0.042em !important;
+  }
+  .vs-root.lf-edition[data-area='Work'] .vs-header nav {
+    gap: 16px;
+  }
+}
+@container (max-width:650px) {
+  .vs-root.lf-edition .vs-shell {
+    --lf-side: 5.6cqw;
+  }
+  .vs-root.lf-edition[data-area='Work'] .vs-shell > .vs-header {
+    --lf-mast: calc(78px + env(safe-area-inset-top, 0px));
+    padding: env(safe-area-inset-top, 0px) var(--lf-side) 0 !important;
+    justify-content: flex-start !important;
+  }
+  .vs-root.lf-edition[data-area='Work'] .vs-shell > .vs-header nav {
+    display: none !important;
+  }
+  .vs-root.lf-edition .vs-area-page[data-area='Work'] > .vs-hero.lf-full {
+    min-height: 620px !important;
+  }
+  .vs-root.lf-edition[data-runtime='canvas'] .vs-area-page[data-area='Work'] > .vs-hero.lf-full {
+    height: clamp(640px, 216.4cqw, 980px) !important;
+  }
+  .vs-root.lf-edition .lf-print .lf-wide {
+    display: none;
+  }
+  .vs-root.lf-edition .lf-print:not([data-live='true']) .lf-narrow {
+    display: block;
+  }
+  .vs-root.lf-edition .lf-impression {
+    width: 310%;
+    left: -105%;
+  }
+  .vs-root.lf-edition .vs-area-page[data-area='Work'] > .vs-hero.lf-full .vs-hero-bottom {
+    bottom: calc(86px + env(safe-area-inset-bottom, 0px)) !important;
+    font-size: 15px;
+  }
+  .vs-root.lf-edition .lf-stripes {
+    width: 34px;
+  }
+  .vs-root.lf-edition .lf-colophon {
+    min-height: 350px;
+    height: 49svh;
+  }
+  .vs-root.lf-edition[data-runtime='canvas'] .lf-colophon {
+    height: clamp(350px, 105cqw, 500px);
+  }
+  .vs-root.lf-edition .lf-colophon-line {
+    top: clamp(12px, 2.2svh, 22px);
+    bottom: calc(92px + env(safe-area-inset-bottom, 0px));
+    align-items: flex-start;
+    gap: 18px;
+    font-size: 16px;
+    color: #202020;
+  }
+  .vs-root.lf-edition .lf-colophon-line .lf-signature {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    min-height: 22px;
+    gap: 16px;
+    color: #fafafa;
+  }
+  .vs-root.lf-edition .lf-colophon-line .lf-up {
+    min-width: 44px;
+    justify-content: flex-end;
+  }
+  .vs-root.lf-edition .lf-colophon-line .lf-up > span:first-child {
+    display: none;
+  }
+}

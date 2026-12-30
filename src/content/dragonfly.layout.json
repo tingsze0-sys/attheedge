@@ -1,0 +1,1614 @@
+{
+  "sections": [
+    {
+      "title": "Overview",
+      "children": [
+        {
+          "kind": "column",
+          "name": "",
+          "columns": 1,
+          "gap": 16,
+          "children": [
+            {
+              "kind": "column",
+              "name": "",
+              "columns": 1,
+              "gap": 16,
+              "children": [
+                {
+                  "kind": "column",
+                  "name": "",
+                  "columns": 1,
+                  "gap": 16,
+                  "children": [
+                    {
+                      "kind": "item",
+                      "id": "n1",
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n2",
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n3",
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    },
+                    {
+                      "kind": "column",
+                      "name": "",
+                      "columns": 1,
+                      "gap": 16,
+                      "children": [
+                        {
+                          "kind": "item",
+                          "id": "n4",
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        }
+                      ],
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    }
+                  ],
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                },
+                {
+                  "kind": "column",
+                  "name": "",
+                  "columns": 1,
+                  "gap": 16,
+                  "children": [
+                    {
+                      "kind": "details",
+                      "name": "contents",
+                      "columns": 1,
+                      "gap": 16,
+                      "children": [
+                        {
+                          "kind": "row",
+                          "name": "contents-row",
+                          "columns": 1,
+                          "gap": 12,
+                          "children": [
+                            {
+                              "kind": "item",
+                              "id": "n10",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            },
+                            {
+                              "kind": "item",
+                              "id": "n11",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            }
+                          ],
+                          "weights": [
+                            10,
+                            1
+                          ],
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "row",
+                          "name": "contents-row",
+                          "columns": 1,
+                          "gap": 12,
+                          "children": [
+                            {
+                              "kind": "item",
+                              "id": "n12",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            },
+                            {
+                              "kind": "item",
+                              "id": "n13",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            }
+                          ],
+                          "weights": [
+                            10,
+                            1
+                          ],
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "row",
+                          "name": "contents-row",
+                          "columns": 1,
+                          "gap": 12,
+                          "children": [
+                            {
+                              "kind": "item",
+                              "id": "n14",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            },
+                            {
+                              "kind": "item",
+                              "id": "n15",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            }
+                          ],
+                          "weights": [
+                            10,
+                            1
+                          ],
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "row",
+                          "name": "contents-row",
+                          "columns": 1,
+                          "gap": 12,
+                          "children": [
+                            {
+                              "kind": "item",
+                              "id": "n16",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            },
+                            {
+                              "kind": "item",
+                              "id": "n17",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            }
+                          ],
+                          "weights": [
+                            10,
+                            1
+                          ],
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "row",
+                          "name": "contents-row",
+                          "columns": 1,
+                          "gap": 12,
+                          "children": [
+                            {
+                              "kind": "item",
+                              "id": "n18",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            },
+                            {
+                              "kind": "item",
+                              "id": "n19",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            }
+                          ],
+                          "weights": [
+                            10,
+                            1
+                          ],
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "row",
+                          "name": "contents-row",
+                          "columns": 1,
+                          "gap": 12,
+                          "children": [
+                            {
+                              "kind": "item",
+                              "id": "n20",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            },
+                            {
+                              "kind": "item",
+                              "id": "n21",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            }
+                          ],
+                          "weights": [
+                            10,
+                            1
+                          ],
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "row",
+                          "name": "contents-row",
+                          "columns": 1,
+                          "gap": 12,
+                          "children": [
+                            {
+                              "kind": "item",
+                              "id": "n22",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            },
+                            {
+                              "kind": "item",
+                              "id": "n23",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            }
+                          ],
+                          "weights": [
+                            10,
+                            1
+                          ],
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "row",
+                          "name": "contents-row",
+                          "columns": 1,
+                          "gap": 12,
+                          "children": [
+                            {
+                              "kind": "item",
+                              "id": "n24",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            },
+                            {
+                              "kind": "item",
+                              "id": "n25",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            }
+                          ],
+                          "weights": [
+                            10,
+                            1
+                          ],
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "row",
+                          "name": "contents-row",
+                          "columns": 1,
+                          "gap": 12,
+                          "children": [
+                            {
+                              "kind": "item",
+                              "id": "n26",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            },
+                            {
+                              "kind": "item",
+                              "id": "n27",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            }
+                          ],
+                          "weights": [
+                            10,
+                            1
+                          ],
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "row",
+                          "name": "contents-row",
+                          "columns": 1,
+                          "gap": 12,
+                          "children": [
+                            {
+                              "kind": "item",
+                              "id": "n28",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            },
+                            {
+                              "kind": "item",
+                              "id": "n29",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            }
+                          ],
+                          "weights": [
+                            10,
+                            1
+                          ],
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "row",
+                          "name": "contents-row",
+                          "columns": 1,
+                          "gap": 12,
+                          "children": [
+                            {
+                              "kind": "item",
+                              "id": "n30",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            },
+                            {
+                              "kind": "item",
+                              "id": "n31",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            }
+                          ],
+                          "weights": [
+                            10,
+                            1
+                          ],
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "row",
+                          "name": "contents-row",
+                          "columns": 1,
+                          "gap": 12,
+                          "children": [
+                            {
+                              "kind": "item",
+                              "id": "n32",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            },
+                            {
+                              "kind": "item",
+                              "id": "n33",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            }
+                          ],
+                          "weights": [
+                            10,
+                            1
+                          ],
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "row",
+                          "name": "contents-row",
+                          "columns": 1,
+                          "gap": 12,
+                          "children": [
+                            {
+                              "kind": "item",
+                              "id": "n34",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            },
+                            {
+                              "kind": "item",
+                              "id": "n35",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            }
+                          ],
+                          "weights": [
+                            10,
+                            1
+                          ],
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "row",
+                          "name": "contents-row",
+                          "columns": 1,
+                          "gap": 12,
+                          "children": [
+                            {
+                              "kind": "item",
+                              "id": "n36",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            },
+                            {
+                              "kind": "item",
+                              "id": "n37",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            }
+                          ],
+                          "weights": [
+                            10,
+                            1
+                          ],
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "row",
+                          "name": "contents-row",
+                          "columns": 1,
+                          "gap": 12,
+                          "children": [
+                            {
+                              "kind": "item",
+                              "id": "n38",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            },
+                            {
+                              "kind": "item",
+                              "id": "n39",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            }
+                          ],
+                          "weights": [
+                            10,
+                            1
+                          ],
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "row",
+                          "name": "contents-row",
+                          "columns": 1,
+                          "gap": 12,
+                          "children": [
+                            {
+                              "kind": "item",
+                              "id": "n40",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            },
+                            {
+                              "kind": "item",
+                              "id": "n41",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            }
+                          ],
+                          "weights": [
+                            10,
+                            1
+                          ],
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "row",
+                          "name": "contents-row",
+                          "columns": 1,
+                          "gap": 12,
+                          "children": [
+                            {
+                              "kind": "item",
+                              "id": "n42",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            },
+                            {
+                              "kind": "item",
+                              "id": "n43",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            }
+                          ],
+                          "weights": [
+                            10,
+                            1
+                          ],
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "row",
+                          "name": "contents-row",
+                          "columns": 1,
+                          "gap": 12,
+                          "children": [
+                            {
+                              "kind": "item",
+                              "id": "n44",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            },
+                            {
+                              "kind": "item",
+                              "id": "n45",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            }
+                          ],
+                          "weights": [
+                            10,
+                            1
+                          ],
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "row",
+                          "name": "contents-row",
+                          "columns": 1,
+                          "gap": 12,
+                          "children": [
+                            {
+                              "kind": "item",
+                              "id": "n46",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            },
+                            {
+                              "kind": "item",
+                              "id": "n47",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            }
+                          ],
+                          "weights": [
+                            10,
+                            1
+                          ],
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "row",
+                          "name": "contents-row",
+                          "columns": 1,
+                          "gap": 12,
+                          "children": [
+                            {
+                              "kind": "item",
+                              "id": "n48",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            },
+                            {
+                              "kind": "item",
+                              "id": "n49",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            }
+                          ],
+                          "weights": [
+                            10,
+                            1
+                          ],
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "row",
+                          "name": "contents-row",
+                          "columns": 1,
+                          "gap": 12,
+                          "children": [
+                            {
+                              "kind": "item",
+                              "id": "n50",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            },
+                            {
+                              "kind": "item",
+                              "id": "n51",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            }
+                          ],
+                          "weights": [
+                            10,
+                            1
+                          ],
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "row",
+                          "name": "contents-row",
+                          "columns": 1,
+                          "gap": 12,
+                          "children": [
+                            {
+                              "kind": "item",
+                              "id": "n52",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            },
+                            {
+                              "kind": "item",
+                              "id": "n53",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            }
+                          ],
+                          "weights": [
+                            10,
+                            1
+                          ],
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "row",
+                          "name": "contents-row",
+                          "columns": 1,
+                          "gap": 12,
+                          "children": [
+                            {
+                              "kind": "item",
+                              "id": "n54",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            },
+                            {
+                              "kind": "item",
+                              "id": "n55",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            }
+                          ],
+                          "weights": [
+                            10,
+                            1
+                          ],
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "row",
+                          "name": "contents-row",
+                          "columns": 1,
+                          "gap": 12,
+                          "children": [
+                            {
+                              "kind": "item",
+                              "id": "n56",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            },
+                            {
+                              "kind": "item",
+                              "id": "n57",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            }
+                          ],
+                          "weights": [
+                            10,
+                            1
+                          ],
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "row",
+                          "name": "contents-row",
+                          "columns": 1,
+                          "gap": 12,
+                          "children": [
+                            {
+                              "kind": "item",
+                              "id": "n58",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            },
+                            {
+                              "kind": "item",
+                              "id": "n59",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            }
+                          ],
+                          "weights": [
+                            10,
+                            1
+                          ],
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "row",
+                          "name": "contents-row",
+                          "columns": 1,
+                          "gap": 12,
+                          "children": [
+                            {
+                              "kind": "item",
+                              "id": "n60",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            },
+                            {
+                              "kind": "item",
+                              "id": "n61",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            }
+                          ],
+                          "weights": [
+                            10,
+                            1
+                          ],
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "row",
+                          "name": "contents-row",
+                          "columns": 1,
+                          "gap": 12,
+                          "children": [
+                            {
+                              "kind": "item",
+                              "id": "n62",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            },
+                            {
+                              "kind": "item",
+                              "id": "n63",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            }
+                          ],
+                          "weights": [
+                            10,
+                            1
+                          ],
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "row",
+                          "name": "contents-row",
+                          "columns": 1,
+                          "gap": 12,
+                          "children": [
+                            {
+                              "kind": "item",
+                              "id": "n64",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            },
+                            {
+                              "kind": "item",
+                              "id": "n65",
+                              "gridColumn": "auto",
+                              "gridRow": "auto"
+                            }
+                          ],
+                          "weights": [
+                            10,
+                            1
+                          ],
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        }
+                      ],
+                      "gridColumn": "auto",
+                      "gridRow": "auto",
+                      "summaryId": "n9"
+                    },
+                    {
+                      "kind": "column",
+                      "name": "",
+                      "columns": 1,
+                      "gap": 16,
+                      "children": [
+                        {
+                          "kind": "item",
+                          "id": "n66",
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "item",
+                          "id": "n67",
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "item",
+                          "id": "n68",
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "item",
+                          "id": "n69",
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "item",
+                          "id": "n70",
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "item",
+                          "id": "n71",
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        },
+                        {
+                          "kind": "item",
+                          "id": "n72",
+                          "gridColumn": "auto",
+                          "gridRow": "auto"
+                        }
+                      ],
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    }
+                  ],
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                }
+              ],
+              "gridColumn": "auto",
+              "gridRow": "auto"
+            },
+            {
+              "kind": "row",
+              "name": "",
+              "columns": 1,
+              "gap": 16,
+              "children": [
+                {
+                  "kind": "column",
+                  "name": "",
+                  "columns": 1,
+                  "gap": 12,
+                  "children": [
+                    {
+                      "kind": "item",
+                      "id": "n75",
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n76",
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n77",
+                      "gridColumn": "auto",
+                      "gridRow": "auto"
+                    }
+                  ],
+                  "gridColumn": "auto",
+                  "gridRow": "auto"
+                }
+              ],
+              "weights": [
+                0.3825920612147298,
+                0.3036301410808226
+              ],
+              "gridColumn": "auto",
+              "gridRow": "auto"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "key": "n1",
+      "title": "Overview · The Dragonfly's Eyes:",
+      "text": "The Dragonfly's Eyes:",
+      "html": "<h1>The Dragonfly's Eyes:</h1>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full",
+      "role": "article-title"
+    },
+    {
+      "key": "n2",
+      "title": "Overview · Multiple Gaze in The Logic of Power and the Concealment of Subjec",
+      "text": "Multiple Gaze in The Logic of Power and the Concealment of Subjectivity",
+      "html": "<h1>\n      Multiple Gaze in The Logic of Power and the Concealment of Subjectivity\n    </h1>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full",
+      "role": "article-subtitle"
+    },
+    {
+      "key": "n3",
+      "title": "Overview · Lundy CHAN (Lunyu CHEN)",
+      "text": "Lundy CHAN (Lunyu CHEN)",
+      "html": "<span>Lundy CHAN (Lunyu CHEN)</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full",
+      "role": "metadata"
+    },
+    {
+      "key": "n4",
+      "title": "Overview · Date:",
+      "text": "Date: 18th May, 2023\nWord Count:\nThesis: 28,201\nReferences: 2,293\nAppendix: 7,779",
+      "html": "\n      <div class=\"meta-row\">\n        <span><strong>Date:</strong> 18th May, 2023</span>\n      </div>\n      <div class=\"meta-spacer\"></div>\n      <div class=\"meta-row\">\n        <span><strong>Word Count:</strong></span>\n      </div>\n      <div class=\"meta-row\"><span>Thesis: 28,201</span></div>\n      <div class=\"meta-row\"><span>References: 2,293</span></div>\n      <div class=\"meta-row\"><span>Appendix: 7,779</span></div>\n    ",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full",
+      "role": "metadata"
+    },
+    {
+      "key": "n5",
+      "title": "Overview · Word Count:",
+      "text": "Word Count:",
+      "html": "<strong>Word Count:</strong>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n6",
+      "title": "Overview · Thesis: 28,201",
+      "text": "Thesis: 28,201",
+      "html": "<span>Thesis: 28,201</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n7",
+      "title": "Overview · References: 2,293",
+      "text": "References: 2,293",
+      "html": "<span>References: 2,293</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n8",
+      "title": "Overview · Appendix: 7,779",
+      "text": "Appendix: 7,779",
+      "html": "<span>Appendix: 7,779</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n9",
+      "title": "Overview · Contents",
+      "text": "Contents",
+      "html": "<h2>Contents</h2>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n10",
+      "title": "Overview · Abstract",
+      "text": "Abstract",
+      "html": "<span>Abstract</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n11",
+      "title": "Overview · I",
+      "text": "I",
+      "html": "<span>I</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n12",
+      "title": "Overview · Acknowledgements",
+      "text": "Acknowledgements",
+      "html": "<span>Acknowledgements</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n13",
+      "title": "Overview · III",
+      "text": "III",
+      "html": "<span>III</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n14",
+      "title": "Overview · Introduction",
+      "text": "Introduction",
+      "html": "<span>Introduction</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n15",
+      "title": "Overview · 1",
+      "text": "1",
+      "html": "<span>1</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n16",
+      "title": "Overview · Starting with the Word ‘Modernity’",
+      "text": "Starting with the Word ‘Modernity’",
+      "html": "<span>Starting with the Word ‘Modernity’</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n17",
+      "title": "Overview · 1",
+      "text": "1",
+      "html": "<span>1</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n18",
+      "title": "Overview · Newness and Modernity",
+      "text": "Newness and Modernity",
+      "html": "<span>Newness and Modernity</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n19",
+      "title": "Overview · 1",
+      "text": "1",
+      "html": "<span>1</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n20",
+      "title": "Overview · The Limits of a Temporal Perspective",
+      "text": "The Limits of a Temporal Perspective",
+      "html": "<span>The Limits of a Temporal Perspective</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n21",
+      "title": "Overview · 3",
+      "text": "3",
+      "html": "<span>3</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n22",
+      "title": "Overview · The Different Meanings of Modernity",
+      "text": "The Different Meanings of Modernity",
+      "html": "<span>The Different Meanings of Modernity</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n23",
+      "title": "Overview · 4",
+      "text": "4",
+      "html": "<span>4</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n24",
+      "title": "Overview · Disenchantment and Subjectivity",
+      "text": "Disenchantment and Subjectivity",
+      "html": "<span>Disenchantment and Subjectivity</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n25",
+      "title": "Overview · 6",
+      "text": "6",
+      "html": "<span>6</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n26",
+      "title": "Overview · Xu Bing’s Understanding of Modernity",
+      "text": "Xu Bing’s Understanding of Modernity",
+      "html": "<span>Xu Bing’s Understanding of Modernity</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n27",
+      "title": "Overview · 10",
+      "text": "10",
+      "html": "<span>10</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n28",
+      "title": "Overview · A Closer Look at Dragonfly Eyes",
+      "text": "A Closer Look at Dragonfly Eyes",
+      "html": "<span>A Closer Look at <em>Dragonfly Eyes</em></span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n29",
+      "title": "Overview · 10",
+      "text": "10",
+      "html": "<span>10</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n30",
+      "title": "Overview · Modernity and Subjectivity across Xu Bing’s Works",
+      "text": "Modernity and Subjectivity across Xu Bing’s Works",
+      "html": "<span>Modernity and Subjectivity across Xu Bing’s Works</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n31",
+      "title": "Overview · 11",
+      "text": "11",
+      "html": "<span>11</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n32",
+      "title": "Overview · Chapter 1. The Dragonfly’s ‘Eyes’: How Subjectivity Strips Other",
+      "text": "Chapter 1. The Dragonfly’s ‘Eyes’: How Subjectivity Strips Others of Meaning through the Gaze",
+      "html": "<span>Chapter 1. The Dragonfly’s ‘Eyes’: How Subjectivity Strips Others of Meaning through the Gaze</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n33",
+      "title": "Overview · 17",
+      "text": "17",
+      "html": "<span>17</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n34",
+      "title": "Overview · 1 Concrete Surveillance and the Abstracted Individual",
+      "text": "1 Concrete Surveillance and the Abstracted Individual",
+      "html": "<span>1 Concrete Surveillance and the Abstracted Individual</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n35",
+      "title": "Overview · 17",
+      "text": "17",
+      "html": "<span>17</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n36",
+      "title": "Overview · 2 Cosmetic Surgery: A Dead End for Self-Determination?",
+      "text": "2 Cosmetic Surgery: A Dead End for Self-Determination?",
+      "html": "<span>2 Cosmetic Surgery: A Dead End for Self-Determination?</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n37",
+      "title": "Overview · 25",
+      "text": "25",
+      "html": "<span>25</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n38",
+      "title": "Overview · 3 When Self-Assurance Runs Aground",
+      "text": "3 When Self-Assurance Runs Aground",
+      "html": "<span>3 When Self-Assurance Runs Aground</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n39",
+      "title": "Overview · 31",
+      "text": "31",
+      "html": "<span>31</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n40",
+      "title": "Overview · Chapter 2. How Is the Individual Possible?",
+      "text": "Chapter 2. How Is the Individual Possible?",
+      "html": "<span>Chapter 2. How Is the Individual Possible?</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n41",
+      "title": "Overview · 36",
+      "text": "36",
+      "html": "<span>36</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n42",
+      "title": "Overview · 4 Instinct: The Ebbing of the Individual",
+      "text": "4 Instinct: The Ebbing of the Individual",
+      "html": "<span>4 Instinct: The Ebbing of the Individual</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n43",
+      "title": "Overview · 36",
+      "text": "36",
+      "html": "<span>36</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n44",
+      "title": "Overview · 5 A Response to Possible Objections",
+      "text": "5 A Response to Possible Objections",
+      "html": "<span>5 A Response to Possible Objections</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n45",
+      "title": "Overview · 41",
+      "text": "41",
+      "html": "<span>41</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n46",
+      "title": "Overview · 6 Culture: Science and Construction",
+      "text": "6 Culture: Science and Construction",
+      "html": "<span>6 Culture: Science and Construction</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n47",
+      "title": "Overview · 44",
+      "text": "44",
+      "html": "<span>44</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n48",
+      "title": "Overview · Chapter 3. The Face of Subjectivity: Reflections on Patriarchy",
+      "text": "Chapter 3. The Face of Subjectivity: Reflections on Patriarchy",
+      "html": "<span>Chapter 3. The Face of Subjectivity: Reflections on Patriarchy</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n49",
+      "title": "Overview · 48",
+      "text": "48",
+      "html": "<span>48</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n50",
+      "title": "Overview · 7 The Relation between Subjectivity and Patriarchy",
+      "text": "7 The Relation between Subjectivity and Patriarchy",
+      "html": "<span>7 The Relation between Subjectivity and Patriarchy</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n51",
+      "title": "Overview · 48",
+      "text": "48",
+      "html": "<span>48</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n52",
+      "title": "Overview · 8 Dragonfly Eyes: The Patriarchal Form of Subjectivity",
+      "text": "8 Dragonfly Eyes: The Patriarchal Form of Subjectivity",
+      "html": "<span>8 <em>Dragonfly Eyes</em>: The Patriarchal Form of Subjectivity</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n53",
+      "title": "Overview · 55",
+      "text": "55",
+      "html": "<span>55</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n54",
+      "title": "Overview · 9 After Patriarchy: What Path Is Open to the Individual?",
+      "text": "9 After Patriarchy: What Path Is Open to the Individual?",
+      "html": "<span>9 After Patriarchy: What Path Is Open to the Individual?</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n55",
+      "title": "Overview · 60",
+      "text": "60",
+      "html": "<span>60</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n56",
+      "title": "Overview · Conclusion",
+      "text": "Conclusion",
+      "html": "<span>Conclusion</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n57",
+      "title": "Overview · 67",
+      "text": "67",
+      "html": "<span>67</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n58",
+      "title": "Overview · Bibliography",
+      "text": "Bibliography",
+      "html": "<span>Bibliography</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n59",
+      "title": "Overview · 72",
+      "text": "72",
+      "html": "<span>72</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n60",
+      "title": "Overview · List of Figures",
+      "text": "List of Figures",
+      "html": "<span>List of Figures</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n61",
+      "title": "Overview · 79",
+      "text": "79",
+      "html": "<span>79</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n62",
+      "title": "Overview · Appendix A. Xu Bing: A Chronology",
+      "text": "Appendix A. Xu Bing: A Chronology",
+      "html": "<span>Appendix A. Xu Bing: A Chronology</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n63",
+      "title": "Overview · 81",
+      "text": "81",
+      "html": "<span>81</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n64",
+      "title": "Overview · Appendix B. Index of Works by Xu Bing",
+      "text": "Appendix B. Index of Works by Xu Bing",
+      "html": "<span>Appendix B. Index of Works by Xu Bing</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n65",
+      "title": "Overview · 97",
+      "text": "97",
+      "html": "<span>97</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n66",
+      "title": "Overview · Abstract",
+      "text": "Abstract",
+      "html": "<h2>Abstract</h2>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n67",
+      "title": "Overview · Under modernity, human reason came into its own, bringing about ",
+      "text": "Under modernity, human reason came into its own, bringing about the ‘disenchantment of the world’. As people dispelled the mystery surrounding the external world, the constraints they had imposed on themselves began to fall away and it became possible to recognise ‘the human being’ as an individual in their own right, marking the beginning of an age that placed particular emphasis on subjectivity. Yet as subjectivity developed, concern for the self and for self-respect took an increasingly exclusionary form. Even as people sought to establish their own position as subjects, they demanded conformity from others and condemned those they deemed unlike themselves.",
+      "html": "<p>Under modernity, human reason came into its own, bringing about the ‘disenchantment of the world’. As people dispelled the mystery surrounding the external world, the constraints they had imposed on themselves began to fall away and it became possible to recognise ‘the human being’ as an individual in their own right, marking the beginning of an age that placed particular emphasis on subjectivity. Yet as subjectivity developed, concern for the self and for self-respect took an increasingly exclusionary form. Even as people sought to establish their own position as subjects, they demanded conformity from others and condemned those they deemed unlike themselves.</p>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n68",
+      "title": "Overview · In other words, subjectivity consists in continually stripping o",
+      "text": "In other words, subjectivity consists in continually stripping others of meaning on the basis of one’s own experience and perspective as a subject. People often exercise subjectivity through the gaze, continually scrutinising one another, rejecting or seeking to subdue those whose persons or ideas differ from their own, and keeping watch to ensure that things remain as they wish, although anyone who asserts their subjectivity over another inevitably becomes an object for that person in turn, a paradox that only intensifies competition for the position of ultimate subject until the relation between individuals becomes a contest in which one wins and the other loses.",
+      "html": "<p>In other words, subjectivity consists in continually stripping others of meaning on the basis of one’s own experience and perspective as a subject. People often exercise subjectivity through the gaze, continually scrutinising one another, rejecting or seeking to subdue those whose persons or ideas differ from their own, and keeping watch to ensure that things remain as they wish, although anyone who asserts their subjectivity over another inevitably becomes an object for that person in turn, a paradox that only intensifies competition for the position of ultimate subject until the relation between individuals becomes a contest in which one wins and the other loses.</p>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n69",
+      "title": "Overview · The metaphor of the individual being stripped of meaning runs th",
+      "text": "The metaphor of the individual being stripped of meaning runs throughout Dragonfly Eyes, a film assembled from surveillance footage in which the people on screen appear as fragments for others to interpret and the protagonist, Qing Ting, submits so completely to others’ judgements of her appearance that she undergoes cosmetic surgery to sever her ties with her former identity, becoming a shell whose meaning comes from those judgements.\n\nThis prepares the ground for her ‘death’, as the police believe that Xiao Xiao (Qing Ting after surgery) took her own life by jumping into the river after a succession of online attacks. These repeated attacks are another exercise of ‘subjectivity’ in which others strip Qing Ting once more of a meaning that no longer comes from her and reduce her to nothing.",
+      "html": "<p>The metaphor of the individual being stripped of meaning runs throughout <em>Dragonfly Eyes</em>, a film assembled from surveillance footage in which the people on screen appear as fragments for others to interpret and the protagonist, Qing Ting, submits so completely to others’ judgements of her appearance that she undergoes cosmetic surgery to sever her ties with her former identity, becoming a shell whose meaning comes from those judgements.</p><p>This prepares the ground for her ‘death’, as the police believe that Xiao Xiao (Qing Ting after surgery) took her own life by jumping into the river after a succession of online attacks. These repeated attacks are another exercise of ‘subjectivity’ in which others strip Qing Ting once more of a meaning that no longer comes from her and reduce her to nothing.</p>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n70",
+      "title": "Overview · Subjectivity stems from the human instinct both to seek power an",
+      "text": "Subjectivity stems from the human instinct both to seek power and to submit to it, and even in a highly developed civilisation, culture has failed to free people from their desire for power, making the exercise of subjectivity, itself a guise of power, seem all the more natural. Subjectivity also bears the marks of patriarchy, as both the different forms of the male gaze in the film and the way surveillance effaces what distinguishes one person from another show how those who hold power exclude and devalue others to secure and perpetuate their own position. The emphasis on gender can easily lead us to confine our discussion of patriarchy to particular practices, although patriarchy and subjectivity are two sides of the same logic of power.",
+      "html": "<p>Subjectivity stems from the human instinct both to seek power and to submit to it, and even in a highly developed civilisation, culture has failed to free people from their desire for power, making the exercise of subjectivity, itself a guise of power, seem all the more natural. Subjectivity also bears the marks of patriarchy, as both the different forms of the male gaze in the film and the way surveillance effaces what distinguishes one person from another show how those who hold power exclude and devalue others to secure and perpetuate their own position. The emphasis on gender can easily lead us to confine our discussion of patriarchy to particular practices, although patriarchy and subjectivity are two sides of the same logic of power.</p>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n71",
+      "title": "Overview · With disenchantment, the search for self-assurance continues, ev",
+      "text": "With disenchantment, the search for self-assurance continues, even as the answer to the question ‘What is the self?’ becomes more elusive. In exercising subjectivity to find a name for themselves, individuals paradoxically lose themselves through its continual erosion of the self.",
+      "html": "<p>With disenchantment, the search for self-assurance continues, even as the answer to the question ‘What is the self?’ becomes more elusive. In exercising subjectivity to find a name for themselves, individuals paradoxically lose themselves through its continual erosion of the self.</p>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n72",
+      "title": "Overview · Keywords: Xu Bing, Dragonfly Eyes, critique of subjectivity, pat",
+      "text": "Keywords: Xu Bing, Dragonfly Eyes, critique of subjectivity, patriarchy, logic of power",
+      "html": "<span>Keywords: Xu Bing, <em>Dragonfly Eyes</em>, critique of subjectivity, patriarchy, logic of power</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n73",
+      "title": "Overview · ⇤ Previous",
+      "text": "⇤ Previous",
+      "html": "<span>⇤ Previous</span>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n74",
+      "title": "Overview · Scattered Authorship, Centred Responsibility: Rethinking Generati",
+      "text": "Scattered Authorship, Centred Responsibility: Rethinking Generative AI in\n      Creative Industries",
+      "html": "<a href=\"/scattered-authouship\" target=\"_blank\" rel=\"noopener noreferrer\">\n      Scattered Authorship, Centred Responsibility: Rethinking Generative AI in\n      Creative Industries\n    </a>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n75",
+      "title": "Overview · Selected Excerpts",
+      "text": "Selected Excerpts",
+      "html": "<a href=\"https://drive.google.com/file/d/17FLVwIMIDooI3THB5c3Ye94nkLGUrzuZ/view?usp=sharing\" target=\"_blank\" rel=\"noopener noreferrer\">Selected Excerpts</a>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n76",
+      "title": "Overview · Full Thesis (English, self-translated)",
+      "text": "Full Thesis (English, self-translated)",
+      "html": "<a href=\"https://drive.google.com/file/d/1FOr4djLQA_zgxaI_BH_m3vrSCiCn4j3F/view?usp=sharing\" target=\"_blank\" rel=\"noopener noreferrer\">Full Thesis (English, self-translated)</a>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    },
+    {
+      "key": "n77",
+      "title": "Overview · Full Thesis (Chinese, original)",
+      "text": "Full Thesis (Chinese, original)",
+      "html": "<a href=\"https://drive.google.com/file/d/11ixmGT0k7I09xWfmUh3MP-IqrCFAfqK_/view?usp=sharing\" target=\"_blank\" rel=\"noopener noreferrer\">Full Thesis (Chinese, original)</a>",
+      "kind": "Text",
+      "chapter": "Overview",
+      "mediaSize": "Full"
+    }
+  ],
+  "reading": "essay"
+}

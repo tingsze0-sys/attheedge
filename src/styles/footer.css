@@ -1,0 +1,518 @@
+/* The identity lives on the cover. The mast only carries navigation. */
+.vs-root.lf3-site .lf3-mast nav {
+  margin-inline-start: auto;
+}
+.lf3-site .lf3-writing {
+  padding-bottom: 36px;
+}
+.vs-root.lf3-site .lf3-cover .lf3-jump {
+  align-items: flex-end;
+  gap: 18px;
+}
+.vs-root.lf3-site .lf3-cover .lf3-jump button {
+  margin-inline-start: 0;
+  flex: none;
+  gap: 13px;
+}
+.lf3-site .lf-opening-credit {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 5px;
+  margin-inline-start: auto;
+  text-align: right;
+  font-size: clamp(19px, 1.53cqw, 25px);
+  line-height: 1.1;
+  font-weight: 455;
+  letter-spacing: -0.035em;
+}
+.lf3-site .lf-opening-credit > span:last-child {
+  font-size: clamp(13px, 1.04cqw, 17px);
+  line-height: 1.23;
+  font-weight: 410;
+  letter-spacing: -0.019em;
+}
+.lf3-site .lf3-field .lf-mark-fallback {
+  display: block;
+  position: absolute;
+  inset: 18% 10%;
+  width: 80%;
+  height: 64%;
+  object-fit: contain;
+  transform: scale(0.9);
+  transform-origin: 50% 50%;
+  pointer-events: none;
+}
+.lf3-site .lf3-field [data-live='true'] > .lf-mark-fallback {
+  display: none;
+}
+@container (max-width:1049px) {
+  .lf3-site .lf3-field .lf-mark-fallback {
+    inset-inline: 5.2%;
+    width: 89.6%;
+  }
+}
+@container (max-width:760px) {
+  .vs-root.lf3-site .lf3-cover .lf3-jump {
+    gap: 6px;
+    align-items: center;
+    bottom: calc(91px + env(safe-area-inset-bottom, 0px));
+  }
+  .vs-root.lf3-site .lf3-cover .lf3-jump button {
+    width: 44px;
+    height: 44px;
+    justify-content: center;
+    margin-inline-start: -10px;
+  }
+  .vs-root.lf3-site .lf3-cover .lf3-jump button > span {
+    display: none;
+  }
+  .lf3-site .lf-opening-credit {
+    font-size: clamp(17px, 4.7cqw, 21px);
+    gap: 4px;
+  }
+  .lf3-site .lf-opening-credit > span:last-child {
+    font-size: clamp(10.6px, 3.18cqw, 14px);
+    letter-spacing: -0.027em;
+  }
+}
+/* A shared paper surface runs from the masthead through the last row. */
+.vs-root.lf3-site .vs-shell.lf3-shell {
+  --lf-measure: min(86.4cqw, max(924px, 74.583333cqw), 1250px);
+  --lf-columns: 26.07% 34.82% minmax(0, 1fr);
+  --lf-column-gap: 3.445%;
+  --lf-end-height: clamp(470px, min(47.08333cqw, 83svh), 780px);
+}
+.vs-root.lf3-site[data-runtime='canvas'] .vs-shell.lf3-shell {
+  --lf-end-height: clamp(470px, 47.08333cqw, 780px);
+}
+.lf3-site .lf3-shell .lf3-body {
+  --frame: var(--lf-measure);
+  --side: calc((100cqw - var(--frame)) / 2);
+  padding-bottom: clamp(36px, min(4.03cqw, 6.45svh), 72px);
+}
+.lf3-site .lf3-leaf[data-name='Work'] .lf3-body {
+  min-height: 0;
+}
+/* The cover handles its own gestures. The list and footer scroll natively. */
+.lf3-site[data-runtime='browser'] .lf3-leaf[data-name='Work'] > .lf3-body {
+  min-height: calc(100% - var(--lf-end-height));
+}
+.lf3-site .lf3-leaf[data-name='Writing'] {
+  scrollbar-gutter: stable both-edges;
+}
+.lf3-site
+  .lf3-leaf:is([data-name='Work'], [data-name='Writing'])
+  .lf3-body
+  .headcount {
+  height: clamp(92px, 7.7cqw, 128px);
+}
+.lf3-site .lf3-leaf[data-name='Work'] .lf3-body .headcount .filters {
+  margin-left: auto;
+  gap: clamp(21px, 2.25cqw, 42px);
+}
+.lf3-site .lf3-leaf[data-name='Work'] .lf3-body .headcount .filters button {
+  white-space: nowrap;
+}
+.lf3-site .lf3-leaf[data-name='Work'] .lf3-body .lf3-work {
+  align-content: start;
+}
+.lf3-site .lf3-leaf[data-name='Work'] .lf3-body .headcount .filters button:before {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0;
+}
+.lf3-site .lf3-leaf[data-name='Work'] .lf3-body .headcount .filters button[aria-pressed='true']:before {
+  opacity: 1;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .lf3-site .lf3-leaf[data-name='Work'] .lf3-body .headcount .filters button {
+    transition:
+      font-weight 0.18s ease,
+      color 0.18s ease;
+  }
+  .lf3-site .lf3-leaf[data-name='Work'] .lf3-body .headcount .filters button:before {
+    transition: opacity 0.18s ease;
+  }
+}
+.lf3-site .lf3-leaf[data-name='Work'] .lf3-body .folio {
+  display: grid;
+  grid-template-columns: var(--lf-columns);
+  gap: 0 var(--lf-column-gap);
+  align-items: start;
+  overflow: visible;
+  container-type: normal;
+  isolation: isolate;
+}
+.lf3-site .lf3-leaf[data-name='Work'] .lf3-body .byline {
+  display: contents;
+}
+.lf3-site .lf3-leaf[data-name='Work'] .lf3-body .jacket {
+  aspect-ratio: 16/9;
+  border-radius: clamp(10px, 0.91cqw, 16px);
+}
+.lf3-site .lf3-leaf[data-name='Work'] .lf3-body .folio button {
+  border-radius: 12px;
+  outline-offset: 6px !important;
+}
+.lf3-site .lf3-leaf[data-name='Work'] .lf3-body .lf-title,
+.lf3-site .lf3-leaf[data-name='Work'] .lf3-body .lf-details {
+  min-width: 0;
+  text-align: left;
+}
+.lf3-site .lf3-leaf[data-name='Work'] .lf3-body .byline h3 {
+  margin: 0;
+  font-size: clamp(28px, 2.57cqw, 43px);
+  line-height: 0.995;
+  font-weight: 495;
+  letter-spacing: -0.048em;
+  text-wrap: balance;
+  color: var(--print-ink);
+  transition: color 0.23s;
+}
+.lf3-site .lf3-leaf[data-name='Work'] .lf3-body .lf-title p {
+  margin: 0.32em 0 0;
+  font-size: clamp(17px, 1.46cqw, 24px);
+  line-height: 1.15;
+  letter-spacing: -0.027em;
+  font-weight: 407;
+  text-wrap: balance;
+  color: #2c2d2b;
+}
+.lf3-site .lf3-leaf[data-name='Work'] .lf3-body .lf-details {
+  padding: clamp(7px, 1.04cqw, 18px) 0 0;
+  margin: 0;
+}
+.lf3-site .lf3-leaf[data-name='Work'] .lf3-body .pair {
+  font-size: clamp(13px, 0.994cqw, 16.65px);
+  font-weight: 505;
+  line-height: 1.25;
+  letter-spacing: -0.018em;
+  gap: 12px;
+  margin: 0;
+}
+.lf3-site .lf3-leaf[data-name='Work'] .lf3-body .pair time {
+  font-weight: 465;
+  white-space: nowrap;
+}
+.lf3-site .lf3-leaf[data-name='Work'] .lf3-body .lf-details .blip {
+  font-size: clamp(15px, 1.167cqw, 19.5px);
+  font-weight: 400;
+  line-height: 1.28;
+  color: #373736;
+  letter-spacing: -0.017em;
+  margin: 0.7em 0 0;
+  text-wrap: pretty;
+  max-width: 36ch;
+}
+/* Scale the cover with its rounded edges, leaving the text and hit area in place. */
+@media (hover: hover) {
+  .lf3-site
+    .lf3-leaf[data-name='Work']
+    .lf3-body
+    .folio:hover
+    .lf-title
+    h3 {
+    color: #fff;
+  }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .lf3-site .lf3-leaf[data-name='Work'] .lf3-body .folio .jacket {
+    transform-origin: center;
+    transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .lf3-site .lf3-leaf[data-name='Work'] .lf3-body .folio:hover .jacket {
+    transform: scale(1.03);
+  }
+  @container (max-width:760px) {
+    .lf3-site .lf3-leaf[data-name='Work'] .lf3-body .lf3-work {
+      padding-block: 10px;
+      margin-block: -10px;
+    }
+  }
+}
+@container (min-width:761px) {
+  .lf3-site .lf3-leaf[data-name='Work'] .lf3-body .lf3-work {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: clamp(44px, 3.89cqw, 65px);
+  }
+}
+@container (min-width:1051px) {
+  .lf3-site .lf3-leaf[data-name='Work'] .lf3-body .lf-title .lf-break {
+    display: block;
+  }
+}
+@container (min-width:761px) and (max-width:1050px) {
+  .lf3-site .lf3-leaf[data-name='Work'] .lf3-body .folio {
+    grid-template-columns: 30% minmax(0, 1fr);
+  }
+  .lf3-site .lf3-leaf[data-name='Work'] .lf3-body .jacket {
+    grid-row: 1/3;
+  }
+  .lf3-site .lf3-leaf[data-name='Work'] .lf3-body .lf-title {
+    grid-column: 2;
+  }
+  .lf3-site .lf3-leaf[data-name='Work'] .lf3-body .lf-details {
+    grid-column: 2;
+    padding-top: 15px;
+  }
+  .lf3-site .lf3-leaf[data-name='Work'] .lf3-body .lf-title p {
+    margin-top: 0.26em;
+  }
+  .lf3-site .lf3-leaf[data-name='Work'] .lf3-body .lf-details .blip {
+    max-width: 54ch;
+    margin-top: 0.35em;
+  }
+  .lf3-site .lf3-leaf[data-name='Work'] .lf3-body .headcount .filters {
+    gap: 19px;
+  }
+  .lf3-site .lf3-leaf[data-name='Work'] .lf3-body .headcount .filters button {
+    font-size: 13px;
+    gap: 5px;
+  }
+  .lf3-site .lf3-leaf[data-name='Work'] .lf3-body .headcount .filters button:before {
+    left: -10px;
+  }
+  .lf3-site .lf3-leaf[data-name='Work'] .lf3-body .headcount .filters button:first-child:before {
+    left: 0;
+  }
+}
+.vs-root.lf-edition.lf3-site .lf3-leaf > .lf-colophon {
+  display: block;
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  height: var(--lf-end-height);
+  min-height: 0;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  background: none;
+  color: #1c2020;
+}
+.vs-root.lf-edition.lf3-site .lf3-leaf > .lf-colophon .lf-grove {
+  pointer-events: none;
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.lf3-site .lf-colophon .lf-end-index {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(158px, 19%) minmax(172px, max-content);
+  width: var(--frame);
+  margin: 0 auto;
+  padding-top: clamp(40px, 4.375cqw, 75px);
+  align-items: start;
+  font-size: clamp(14px, 1.042cqw, 16px);
+  line-height: 1.28;
+  letter-spacing: -0.018em;
+  color: #20211f;
+}
+.lf3-site .lf-end-index :is(button, a) {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  min-height: 30px;
+  white-space: nowrap;
+  letter-spacing: inherit;
+  line-height: inherit;
+  color: inherit;
+  text-align: left;
+  font-size: inherit;
+  font-weight: inherit;
+  text-decoration: none;
+}
+.lf3-site .lf-end-pages,
+.lf3-site .lf-end-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-weight: 450;
+}
+.lf3-site .lf-end-pages sup {
+  align-self: center;
+  position: static;
+  transform: translateY(-3px);
+  font-weight: 435;
+  font-size: 0.67em;
+  letter-spacing: -0.01em;
+  line-height: 1;
+}
+@container (min-width:761px) {
+  .lf3-site .lf-end-pages {
+    grid-column: 2;
+  }
+}
+.lf3-site .lf-end-actions {
+  justify-self: end;
+  font-weight: 435;
+  font-size: clamp(13px, 0.973cqw, 14px);
+  letter-spacing: -0.016em;
+}
+@media (hover: hover) {
+  .lf3-site .lf-end-index :is(a, button):hover {
+    text-decoration: underline;
+    text-underline-offset: 0.21em;
+    text-decoration-thickness: 1px;
+  }
+}
+@container (max-width:760px) {
+  .lf3-site .lf-colophon .lf-end-index {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: end;
+    text-align: right;
+    padding-top: 22px;
+    gap: 8px;
+    font-size: clamp(13px, 3.55cqw, 15px);
+  }
+  .lf3-site .lf-colophon .lf-end-pages {
+    display: none;
+  }
+  .lf3-site .lf3-leaf:not([data-name='Work']) > .lf3-opening {
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+  .lf3-site .lf-end-actions {
+    align-items: flex-end;
+    font-size: clamp(12.5px, 3.36cqw, 14px);
+  }
+  .lf3-site .lf-end-index .lf-end-actions > button {
+    display: none;
+  }
+}
+@container (max-width:760px) {
+  .vs-root.lf3-site .vs-shell.lf3-shell,
+  .vs-root.lf3-site[data-runtime='canvas'] .vs-shell.lf3-shell {
+    --lf-measure: 89.6cqw;
+    --lf-end-height: calc(
+      clamp(374px, 94cqw, 424px) + env(safe-area-inset-bottom, 0px) + var(--lf-bleed, 0px)
+    );
+    --lf-print-rise: calc(48px + 0.72 * var(--lf-bleed, 0px));
+  }
+  /* Crop the transparent sky, leaving space for both email links. */
+  .vs-root.lf-edition.lf3-site .lf3-leaf > .lf-colophon .lf-grove {
+    top: auto;
+    bottom: 0;
+    height: calc(100% + var(--lf-print-rise));
+  }
+  .lf3-site .lf3-shell .lf3-body {
+    padding-bottom: 22px;
+  }
+  .lf3-site
+    .lf3-leaf:is([data-name='Work'], [data-name='Writing'])
+    .lf3-body
+    .headcount {
+    height: 74px;
+  }
+  .lf3-site .lf3-leaf[data-name='Work'] .lf3-body .lf3-work {
+    --wide: min(82cqw, 420px);
+    gap: 0 var(--gap);
+  }
+  .lf3-site .lf3-leaf[data-name='Work'] .lf3-body .folio {
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+    grid-auto-rows: max-content;
+  }
+  .lf3-site .lf3-leaf[data-name='Work'] .lf3-body .jacket {
+    border-radius: 14px;
+    margin-bottom: 17px;
+  }
+  .lf3-site .lf3-leaf[data-name='Work'] .lf3-body .byline h3 {
+    font-size: clamp(24px, 6.5cqw, 32px);
+    line-height: 1.04;
+  }
+  .lf3-site .lf3-leaf[data-name='Work'] .lf3-body .lf-title p {
+    font-size: clamp(16px, 4.5cqw, 20px);
+    line-height: 1.16;
+    text-wrap: pretty;
+  }
+  .lf3-site .lf3-leaf[data-name='Work'] .lf3-body .lf-details {
+    padding-top: 19px;
+  }
+  .lf3-site .lf3-leaf[data-name='Work'] .lf3-body .pair {
+    font-size: clamp(12.4px, 3.32cqw, 15px);
+    gap: 9px;
+  }
+  .lf3-site .lf3-leaf[data-name='Work'] .lf3-body .lf-details .blip {
+    font-size: clamp(14px, 3.93cqw, 17px);
+    margin-top: 7px;
+    max-width: none;
+  }
+  .lf3-site .lf3-leaf[data-name='Work'] .lf3-body .lf3-track {
+    margin-top: 12px;
+  }
+}
+@container (max-width:355px) {
+  .lf3-site .lf3-leaf[data-name='Work'] .lf3-body .pair {
+    font-size: 12px;
+  }
+}
+/* Safari paints below the small viewport. Keep controls in its visible area;
+   let the scrolling sheets reach behind the toolbar, including its lower edge. */
+@supports (-webkit-touch-callout: none) and (height: 100lvh) {
+  @media (pointer: coarse) and (display-mode: browser) and (max-width: 760px) {
+    html:has(.vs-root.lf3-site[data-runtime='browser'][data-layout='phone']) {
+      overflow: hidden;
+    }
+    .vs-root.lf3-site[data-runtime='browser'][data-layout='phone'] {
+      --lf-bleed: calc(100lvh - 100dvh + 72px);
+      --lf-top-bleed: 80px;
+      height: calc(100dvh + var(--lf-bleed) + var(--lf-top-bleed)) !important;
+    }
+    .vs-root.lf3-site[data-runtime='browser'][data-layout='phone'] .vs-shell.lf3-shell {
+      --opening: max(620px, 100dvh);
+    }
+    .lf3-site[data-runtime='browser'][data-layout='phone'] .lf3-leaf[data-name='Work'] > .lf3-opening {
+      padding-bottom: var(--lf-bleed);
+    }
+    .lf3-site[data-runtime='browser'][data-layout='phone'] .lf3-leaf {
+      padding-top: var(--lf-top-bleed);
+      scroll-padding-top: var(--lf-top-bleed);
+      scroll-padding-bottom: calc(var(--lf-bleed) + var(--vs-nav-clearance));
+    }
+    .lf3-site[data-runtime='browser'][data-layout='phone'] .lf3-scene {
+      top: var(--lf-top-bleed);
+      -webkit-mask-image: linear-gradient(transparent, #000 32px, #000 90%, transparent);
+      mask-image: linear-gradient(transparent, #000 32px, #000 90%, transparent);
+    }
+  }
+}
+/* The rim, tint and selector all follow the same eased scroll value.
+   The labels finish changing colour even when the finger stops halfway. */
+.vs-root.lf3-site[data-layout='phone'][data-runtime='browser'] .lf3-shell .vs-mobile-floating-nav {
+  --lf-shade: 0;
+  --lf-mix: calc(100% * var(--lf-shade));
+  background-color: color-mix(in srgb, rgba(246, 246, 246, 0.055), rgba(26, 32, 33, 0.84) var(--lf-mix));
+  border-color: rgba(255, 255, 255, calc(0.075 + 0.085 * var(--lf-shade)));
+  -webkit-backdrop-filter: blur(calc(14px * var(--lf-shade)));
+  backdrop-filter: blur(calc(14px * var(--lf-shade)));
+}
+.vs-root.lf3-site[data-layout='phone'] .lf3-shell .vs-mobile-floating-nav > .vs-nav-glass-rim {
+  opacity: calc(1 - 0.88 * var(--lf-shade));
+}
+.vs-root.lf3-site[data-layout='phone'] .lf3-shell .vs-mobile-floating-nav .vs-nav-selection-track > i {
+  background-color: color-mix(in srgb, rgba(112, 112, 112, 0.16), rgba(255, 255, 255, 0.16) var(--lf-mix));
+}
+.vs-root.lf3-site[data-layout='phone'] .lf3-shell .vs-mobile-floating-nav button {
+  transition:
+    color 220ms ease-in-out,
+    text-shadow 220ms ease-in-out;
+}
+.vs-root.lf3-site[data-layout='phone'] .lf3-shell .vs-mobile-floating-nav[data-footer-ink='light'] button {
+  color: #fafafa !important;
+  text-shadow: none !important;
+}
+@media (prefers-reduced-transparency: reduce) {
+  .vs-root.lf3-site[data-layout='phone'][data-runtime='browser'] .lf3-shell .vs-mobile-floating-nav {
+    background-color: color-mix(in srgb, var(--vs-bg), #1e2425 var(--lf-mix));
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}

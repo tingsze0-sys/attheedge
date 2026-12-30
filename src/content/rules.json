@@ -1,0 +1,180 @@
+{
+  "autoplay": true,
+  "bg": "rgb(38, 107, 78)",
+  "cover": {
+    "pixelHeight": 1080,
+    "pixelWidth": 1920,
+    "src": "/media/x9EcviEfykaMsl6M92GvQQFi18.png?width=1920&height=1080",
+    "srcSet": "/media/x9EcviEfykaMsl6M92GvQQFi18.png?scale-down-to=512&width=1920&height=1080 512w,/media/x9EcviEfykaMsl6M92GvQQFi18.png?scale-down-to=1024&width=1920&height=1080 1024w,/media/x9EcviEfykaMsl6M92GvQQFi18.png?width=1920&height=1080 1920w",
+    "alt": ""
+  },
+  "fit": "contain",
+  "floorPlanMotion": "/media/GiZ8GwgVtFDnDhciEYXCekA4AM.mp4",
+  "ink": "rgb(245, 248, 225)",
+  "layoutContent": [
+    {
+      "imageUrl": "/media/x9EcviEfykaMsl6M92GvQQFi18.png?width=1920&height=1080",
+      "key": "n1",
+      "kind": "Image",
+      "mediaSize": "Full",
+      "text": "",
+      "title": "Overview · Image 01"
+    },
+    {
+      "key": "n2",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Date: Mar - Apr 2026\n\nDuration: 2 weeks\n\n\nVenue: L0 Gallery, Jockey Club Creative Arts Centre\n\n\nTeam/Role: Group (6 Members) · Lead Curator, Research Lead, and Exhibition Narrative Designer\n\n\nKey Contributions:\n\n· Curatorial concept\n\n· Research framework\n\n· Narrative structure\n\n· Method development\n\n· Floor plan logic\n\n· Presentation writing\n\n· Final Deck Review (Style + Consistency)",
+      "title": "Overview · Date: Mar - Apr 2026"
+    },
+    {
+      "key": "n3",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Rules for Sorting, Rules for Living examines how waste sorting turns from a practical act into a system of judgment. \n\n\nThrough participatory classification, documentary material, and selected artworks, the exhibition traces how local rules shape behaviour, moral pressure, and responsibility. It begins with a simple uncertainty: where should this object go? Yet this uncertainty soon reveals a larger structure that presumes an ‘ideal citizen’ who knows, complies, and takes responsibility.\n\n\nThe exhibition asks what happens when rules for sorting waste become rules for sorting people, and when environmental responsibility is made to stop at the individual.",
+      "title": "Overview · Rules for Sorting, Rules for Living examines how waste sorting tu"
+    },
+    {
+      "key": "n4",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "01/ Problem Framing\nWhen Sorting Waste Becomes Sorting People",
+      "title": "Problem Framing · 01/ Problem Framing"
+    },
+    {
+      "key": "n5",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Why does a practical task\nfeel like a moral test?",
+      "title": "Problem Framing · Why does a practical task"
+    },
+    {
+      "key": "n6",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Correct sorting is treated as civic responsibility\n\n\nMistakes become socially and emotionally charged\n\n\nThe system presumes an ‘ideal citizen’\n\n\nWaste sorting is often framed as a matter of information: if people know the rule, they can act properly. This project starts elsewhere. It asks why sorting can produce hesitation, self-consciousness, and the feeling of being judged. Not a sorting aid, but a critique of the system that shapes the sorter.",
+      "title": "Problem Framing · Correct sorting is treated as civic responsibility"
+    },
+    {
+      "key": "n7",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "02/ Research & Method",
+      "title": "Research & Method ·  Method"
+    },
+    {
+      "key": "n8",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Research Lens\nWhat the literature helped us see\n\n\nClassification creates order and error\n\nGovernance works through self-regulation\n\nWaste responsibility is unevenly distributed",
+      "title": "Research & Method · Research Lens"
+    },
+    {
+      "key": "n9",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Curatorial Method\nHow we made it visible\n\n\nBorrow the new resident’s perspective\n\nTreat unfamiliarity as a reset position\n\nReopen local rules through comparison",
+      "title": "Research & Method · Curatorial Method"
+    },
+    {
+      "key": "n10",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "From these lenses, unfamiliarity became our curatorial tool.",
+      "title": "Research & Method ·  Method"
+    },
+    {
+      "key": "n11",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "03/ Curatorial Framework",
+      "title": "Curatorial Framework ·  Method"
+    },
+    {
+      "imageUrl": "/media/yJbyKfPt63cSpjmf3zMxkeyHE5U.png?width=2642&height=697",
+      "key": "n12",
+      "kind": "Image",
+      "mediaSize": "Full",
+      "text": "",
+      "title": "Curatorial Framework · Image 01"
+    },
+    {
+      "key": "n13",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "04/ Participatory Mechanism",
+      "title": "Participatory Mechanism ·  Method"
+    },
+    {
+      "image": {
+        "pixelHeight": 952,
+        "pixelWidth": 1652,
+        "src": "/media/1T8yZqKJ8iuard7EFX8fUGKO0jI.png?width=1652&height=952",
+        "srcSet": "/media/1T8yZqKJ8iuard7EFX8fUGKO0jI.png?scale-down-to=512&width=1652&height=952 512w,/media/1T8yZqKJ8iuard7EFX8fUGKO0jI.png?scale-down-to=1024&width=1652&height=952 1024w,/media/1T8yZqKJ8iuard7EFX8fUGKO0jI.png?width=1652&height=952 1652w",
+        "alt": ""
+      },
+      "imageUrl": "/media/gJ8bAIophyONJxE8UHj74grHmE.png?width=3200&height=1800",
+      "key": "n14",
+      "kind": "Image",
+      "mediaSize": "Full",
+      "text": "",
+      "title": "Participatory Mechanism · Image 01"
+    },
+    {
+      "key": "n15",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "05/ Spatial Sequence",
+      "title": "Spatial Sequence · Spatial Sequence"
+    },
+    {
+      "key": "n16",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "The floor plan translates the exhibition argument into a visitor route:\n\nfrom exposure, to mechanism, to consequence.",
+      "title": "Spatial Sequence · The floor plan translates the exhibition argument into a visitor "
+    },
+    {
+      "imageUrl": "/media/KvncnnQ3Wh5j2Ug4grysBfVOMWY.png?width=8343&height=3434",
+      "key": "n17",
+      "kind": "Image",
+      "mediaSize": "Full",
+      "text": "",
+      "title": "Spatial Sequence · Image 01"
+    },
+    {
+      "key": "n18",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Section 1 / Exposure\n\n01 + Archive Wall + 02\nVisitors first classify, record their uncertainty, and then encounter the new resident’s perspective.\n\n\nSection 2 / Mechanism\n\n03–05\nThe route moves into works that examine scrutiny, judgment, and the moral pressure of compliance.\n\n\nSection 3 / Consequence\n\n06–09\nThe final section expands the frame beyond the bin, towards waste’s afterlife, labour, production, and packaging.",
+      "title": "Spatial Sequence · Section 1 / Exposure"
+    },
+    {
+      "key": "n19",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "06 / Outcome",
+      "title": "Outcome · Spatial Sequence"
+    },
+    {
+      "key": "n20",
+      "kind": "Text",
+      "mediaSize": "Full",
+      "text": "Research Translation\n\nSynthesised policy comparison and literature review\n\nTurned theory into a three-part curatorial framework\n\nConnected waste sorting to governance and responsibility\n\n\nCuratorial Structuring\n\nBuilt a sequence from exposure to consequence\n\nDesigned section logic and visitor movement\n\nUsed the floor plan as a form of argument\n\n\nParticipatory Thinking\n\nDesigned uncertainty before instruction\n\nTurned private hesitation into public reflection\n\nFramed participation as critique rather than education",
+      "title": "Outcome · Research Translation"
+    }
+  ],
+  "mediaMode": "Image",
+  "openingMedia": {
+    "mode": "Current"
+  },
+  "pageStyle": {
+    "background": "rgb(38, 107, 78)",
+    "ink": "rgb(245, 248, 225)"
+  },
+  "previewDescription": "A curatorial project examining how waste sorting becomes a system of judgment. Participatory classification, documentary material and artworks trace the moral pressures hidden within everyday environmental responsibility.",
+  "subtitle": "How Waste Sorting Presumes the ‘Ideal Citizen’",
+  "title": "Rules for Sorting, Rules for Living",
+  "type": "Curatorial / Systems thinking",
+  "year": "2026"
+}

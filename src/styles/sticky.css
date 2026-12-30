@@ -1,0 +1,88 @@
+/* Full-viewport introduction stays behind a separate frosted work surface. */
+.vs-root .vs-area-page[data-area='Work'] > .vs-hero {
+  position: sticky !important;
+  top: var(--header-height, 72px);
+  z-index: 0;
+  height: calc(100svh - var(--header-height, 72px)) !important;
+  min-height: 240px;
+  border-bottom: 0;
+  width: 100vw;
+  max-width: none;
+  margin-inline: calc((100% - 100vw) / 2);
+  overflow: hidden;
+}
+.vs-root .vs-area-page[data-area='Work'] > .vs-hero .vs-responsive-rail-hero {
+  mask-image: none !important;
+  -webkit-mask-image: none !important;
+}
+.vs-root .vs-area-page[data-area='Work'] > .vs-hero .vs-hero-bottom {
+  left: max(20px, calc((100vw - 1648px) / 2));
+  right: max(20px, calc((100vw - 1648px) / 2));
+  bottom: 28px;
+}
+.vs-root .vs-area-page[data-area='Work'] > .vs-main {
+  position: relative;
+  z-index: 1;
+  background: transparent;
+  scroll-margin-top: var(--header-height, 72px);
+  min-height: calc(100svh - var(--header-height, 72px));
+}
+.vs-root .vs-area-page[data-area='Work'] > .vs-main::before {
+  content: '';
+  position: absolute;
+  inset: 0 calc((100% - 100vw) / 2);
+  z-index: -1;
+  pointer-events: none;
+  background: color-mix(in srgb, var(--vs-bg) 60%, transparent);
+  -webkit-backdrop-filter: blur(3px) saturate(1.06);
+  backdrop-filter: blur(3px) saturate(1.06);
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 42px);
+  mask-image: linear-gradient(to bottom, transparent, #000 42px);
+}
+.vs-root .vs-area-page[data-area='Work'] > .vs-main::after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+  top: 0;
+  inset-inline: calc((100% - 100vw) / 2);
+  height: 42px;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.62),
+    rgba(255, 255, 255, 0.16) 2px,
+    rgba(255, 255, 255, 0.035) 9px,
+    transparent 28px
+  );
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.48);
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .vs-root .vs-area-page[data-area='Work'] > .vs-main::before {
+    background: var(--vs-bg);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+  .vs-root .vs-area-page[data-area='Work'] > .vs-main::after {
+    display: none;
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .vs-root .vs-area-page[data-area='Work'] > .vs-main::before {
+    background: var(--vs-bg);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+  .vs-root .vs-area-page[data-area='Work'] > .vs-main::after {
+    display: none;
+  }
+}
+.vs-root .vs-row-preview-media[data-cover-project='voice'] {
+  box-shadow: 0 10px 18px -8px rgba(225, 225, 225, 0.38) !important;
+}
+.vs-root .vs-row-preview-media[data-cover-project='voice']:after {
+  border-bottom-color: rgba(245, 245, 245, 0.18) !important;
+}

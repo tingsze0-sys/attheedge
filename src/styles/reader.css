@@ -1,0 +1,167 @@
+.vs-root,
+.vs-root * {
+  font-family:
+    var(--vs-reader-font, 'Google Sans Flex'), 'PingFang TC', 'Microsoft JhengHei', sans-serif !important;
+  font-optical-sizing: auto;
+}
+.vs-push-stage {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--vs-window);
+}
+.vs-push-stage .vs-push-page {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  background: var(--reader-bg);
+  color: var(--reader-ink);
+  backface-visibility: hidden;
+  will-change: transform;
+  overflow-x: hidden;
+  scrollbar-gutter: stable;
+  contain: paint;
+}
+.vs-push-page.has-project-theme .vs-original-rich {
+  color: var(--reader-ink) !important;
+}
+.vs-push-page.has-project-theme .vs-original-rich :is(p, h1, h2, h3, h4, li, strong, em) {
+  color: inherit !important;
+}
+.vs-push-page.has-project-theme :is(.vs-original-section, .vs-original-details, .vs-doc-bottom) {
+  border-color: color-mix(in srgb, var(--reader-ink) 25%, transparent) !important;
+  color: var(--reader-ink);
+}
+.vs-push-page.has-project-theme :is(a, .vs-original-caption, .vs-gallery-caption) {
+  color: inherit;
+}
+.vs-push-page.has-project-theme .vs-doc-bottom button {
+  color: var(--reader-ink) !important;
+}
+.vs-project-opening {
+  padding: 12px 0 34px;
+  color: var(--reader-ink);
+}
+.vs-opening-meta {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 24px;
+  font-size: 12px;
+  line-height: 1.5;
+  margin-bottom: 34px;
+  color: inherit;
+  opacity: 0.72;
+}
+.vs-project-opening h1 {
+  font-size: clamp(38px, 4.3vw, 66px) !important;
+  line-height: 1.04 !important;
+  letter-spacing: -0.045em;
+  font-weight: 500 !important;
+  max-width: 21ch;
+  margin: 0 !important;
+  color: inherit !important;
+  text-wrap: balance;
+}
+.vs-project-opening .vs-opening-deck {
+  font-size: clamp(17px, 1.8vw, 23px);
+  font-weight: 400;
+  line-height: 1.4;
+  max-width: 52ch;
+  margin: 20px 0 0;
+  opacity: 0.78;
+}
+.vs-opening-hero {
+  width: 100%;
+  margin: 0 0 38px;
+  overflow: hidden;
+  border-radius: 4px;
+  isolation: isolate;
+}
+.vs-opening-hero > img,
+.vs-opening-hero img,
+.vs-opening-hero video {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  max-height: none;
+}
+.vs-opening-hero > .vs-original-media {
+  width: 100%;
+  max-width: 100% !important;
+  margin: 0 !important;
+  background: transparent !important;
+}
+.vs-opening-hero.is-phone-hero {
+  background: #e3e7e2;
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+  height: 490px;
+}
+.vs-opening-hero.is-phone-hero > .vs-original-media {
+  width: auto;
+  max-width: 100%;
+  height: 100%;
+}
+.vs-opening-hero.is-phone-hero img {
+  width: auto;
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+.vs-opening-details {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+.vs-opening-details > .vs-original-group {
+  margin: 0;
+}
+.vs-original-section.is-opening > .vs-original-stack {
+  gap: 0 !important;
+}
+.vs-opening-details > .vs-original-rich {
+  max-width: 76ch;
+}
+@media (max-width: 760px) {
+  .vs-project-opening {
+    padding: 8px 0 24px;
+  }
+  .vs-opening-meta {
+    font-size: 10px;
+    margin-bottom: 26px;
+    gap: 16px;
+  }
+  .vs-project-opening h1 {
+    font-size: clamp(32px, 7.6vw, 46px) !important;
+    max-width: 100%;
+    line-height: 1.07 !important;
+  }
+  .vs-project-opening .vs-opening-deck {
+    font-size: 16px;
+    margin-top: 16px;
+  }
+  .vs-opening-hero {
+    margin-bottom: 28px;
+    border-radius: 3px;
+  }
+  .vs-opening-hero.is-phone-hero {
+    height: 380px;
+    padding: 22px;
+  }
+  .vs-opening-details {
+    gap: 26px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vs-push-page {
+    will-change: auto;
+  }
+}

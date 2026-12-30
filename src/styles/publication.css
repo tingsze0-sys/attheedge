@@ -1,0 +1,1335 @@
+.vs-root.lf3-site {
+  --vs-bg: #dbdbdb !important;
+  color-scheme: only light;
+  min-height: 0 !important;
+  max-width: none !important;
+  background: var(--vs-bg) !important;
+  position: relative;
+  overflow-anchor: none;
+}
+.vs-root.lf3-site[data-runtime='browser'] {
+  height: 100vh !important;
+  height: 100dvh !important;
+  overflow: clip;
+}
+.vs-root.lf3-site .vs-shell.lf3-shell {
+  position: relative;
+  isolation: isolate;
+  --frame: min(90.4cqw, 1378px);
+  --side: calc((100cqw - var(--frame)) / 2);
+  --lf-side: var(--side);
+  --mast: calc(clamp(78px, 5.7cqw, 94px) + env(safe-area-inset-top, 0px));
+  --gap: clamp(15px, 1.53cqw, 24px);
+  --lf-soft: #52544f;
+  --signal: #234f42;
+  --opening: max(540px, 100svh);
+  --rowhead: clamp(84px, 6.5cqw, 106px);
+  font: 400 16px/1.3 var(--lf-type);
+  letter-spacing: -0.018em;
+  color: #222321;
+  width: 100%;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  height: 100%;
+  min-height: 0 !important;
+}
+.lf3-shell :is(h1, h2, h3, p):where(:not(.lf3-writing *, .vs-info-complete *)) {
+  margin: 0;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+}
+.lf3-shell button {
+  cursor: pointer;
+}
+.lf3-shell a {
+  color: inherit;
+  text-decoration: none;
+}
+.lf3-shell :is(a, button):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+.lf3-site .lf3-paper {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  isolation: isolate;
+  pointer-events: none;
+  user-select: none;
+  background: var(--vs-bg);
+  --ink-start: 0.54;
+  --end-y: 200vh;
+  --end-h: var(--lf-end-height);
+  --end-zoom: 1;
+}
+.lf3-site[data-area='Writing'] .lf3-paper,
+.lf3-site[data-area='Info'] .lf3-paper {
+  --ink-start: 0.39;
+}
+.lf3-site .lf3-paper .lf-print {
+  pointer-events: none;
+  transform-origin: 50% 0;
+  transform: scale(var(--end-zoom));
+}
+.lf3-site .lf3-ink {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  isolation: isolate;
+  --ink-mask: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, var(--ink-start)) calc(var(--end-y) - 0.52 * var(--end-h)),
+    rgba(0, 0, 0, 0.78) var(--end-y),
+    #000 calc(var(--end-y) + 0.42 * var(--end-h)),
+    rgba(0, 0, 0, 0.7) calc(var(--end-y) + 0.91 * var(--end-h))
+  );
+  mask-image: var(--ink-mask);
+  -webkit-mask-image: var(--ink-mask);
+}
+.lf3-site .lf3-ink:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse 61% 63% at 52% 51%,
+    rgba(219, 219, 219, 0.39) 16%,
+    rgba(219, 219, 219, 0.05) 95%
+  );
+  --fade: linear-gradient(
+    #000 calc(var(--end-y) - 0.39 * var(--end-h)),
+    transparent calc(var(--end-y) + 0.21 * var(--end-h))
+  );
+  mask-image: var(--fade);
+  -webkit-mask-image: var(--fade);
+}
+.lf3-site:is([data-area='Writing'], [data-area='Info']) .lf3-ink:after {
+  background: radial-gradient(
+    ellipse 61% 67% at 52% 50%,
+    rgba(219, 219, 219, 0.61) 18%,
+    rgba(219, 219, 219, 0.1) 94%
+  );
+}
+.lf3-site .lf3-scene {
+  position: absolute;
+  inset: 0 0 auto;
+  height: var(--opening);
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+  isolation: isolate;
+  mask-image: linear-gradient(#000 90%, transparent);
+  -webkit-mask-image: linear-gradient(#000 90%, transparent);
+}
+.lf3-site:not([data-area='Work']) .lf3-shell > .lf3-scene {
+  opacity: 0;
+}
+.lf3-site[data-runtime='canvas'][data-area='Work'] .lf3-paper {
+  top: var(--opening);
+}
+.vs-root.lf-edition.lf3-site .lf3-leaf > .lf-colophon {
+  background: transparent;
+}
+@container (max-width:760px) {
+  .lf3-site .lf3-paper {
+    --ink-start: 0.45;
+  }
+  .lf3-site[data-area='Writing'] .lf3-paper,
+  .lf3-site[data-area='Info'] .lf3-paper {
+    --ink-start: 0.32;
+  }
+}
+.lf3-site .lf3-field {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 0;
+  height: var(--opening);
+  isolation: isolate;
+  pointer-events: none;
+  overflow: hidden;
+}
+.lf3-site .lf3-field > .lf-print {
+  pointer-events: none;
+}
+.lf3-field > img,
+.lf3-field > video {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.lf3-site .lf3-mast {
+  height: var(--mast);
+  display: flex;
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 3;
+  pointer-events: none;
+  padding: env(safe-area-inset-top, 0px) var(--side) 0;
+  gap: 18px;
+  align-items: center;
+  background: transparent;
+}
+.lf3-site .lf3-mast button {
+  pointer-events: auto;
+}
+.lf3-site .lf3-mast .lf3-brand {
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 1.245cqw, 19px);
+  text-align: left;
+  min-width: 0;
+  font-size: clamp(20px, 1.565cqw, 24px);
+  font-weight: 420;
+  letter-spacing: -0.035em;
+  line-height: 1.08;
+  margin-right: auto;
+}
+.lf3-site .lf3-brand > span {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(4px, 0.38cqw, 6px);
+  min-width: 0;
+}
+.lf3-site .lf3-brand small {
+  font-size: clamp(12.5px, 0.9cqw, 14px);
+  font-weight: 400;
+  letter-spacing: -0.03em;
+  line-height: 1.18;
+  text-wrap: balance;
+}
+.lf3-site .lf3-brand img {
+  flex: none;
+  width: clamp(44px, 3.55cqw, 55px);
+  height: auto;
+  aspect-ratio: 840/460;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+.lf3-site .lf3-mast nav {
+  display: flex;
+  align-items: center;
+  position: relative;
+  gap: clamp(28px, 4.1cqw, 74px);
+  font-weight: 450;
+  font-size: clamp(15px, 1.22cqw, 20px);
+}
+.lf3-site .lf3-mast nav button {
+  min-height: 44px;
+  white-space: nowrap;
+  letter-spacing: -0.018em;
+}
+.lf3-site .lf3-mast nav button:not([aria-current='page']):hover {
+  opacity: 0.64;
+}
+.lf3-site .lf3-mast .vs-nav-indicator {
+  position: absolute;
+  top: auto;
+  left: 0;
+  bottom: 4px;
+  height: 1.5px;
+  pointer-events: none;
+  background: currentColor;
+  transition:
+    transform 480ms cubic-bezier(0.22, 1, 0.36, 1),
+    width 480ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.lf3-site .lf3-shell[data-paused='true'] :is(.lf-impression, .vs-nav-indicator) {
+  animation-play-state: paused !important;
+  transition: none !important;
+}
+.lf3-opening {
+  position: relative;
+  padding-top: var(--mast);
+  isolation: isolate;
+  overflow: hidden;
+  overflow: clip;
+  touch-action: pan-y pinch-zoom;
+}
+.lf3-writing {
+  touch-action: pan-y pinch-zoom;
+  letter-spacing: normal;
+}
+.lf3-site .lf3-writing .vs-section-label {
+  justify-content: space-between;
+  padding: 0;
+  align-items: center;
+  gap: 8px;
+  height: var(--rowhead);
+  box-sizing: border-box;
+  border-top: 2px solid transparent;
+}
+.lf3-site .lf3-writing .vs-section-label h1 {
+  margin: 0;
+  font-size: clamp(31px, 2.55cqw, 42px) !important;
+  font-weight: 435;
+  line-height: 1.13;
+  letter-spacing: -0.046em;
+}
+.lf3-site .lf3-writing .vs-section-note {
+  margin: 0;
+  text-align: right;
+  font-size: 16px;
+  font-weight: 435;
+  letter-spacing: -0.018em;
+  color: inherit;
+  line-height: 1.23;
+}
+.lf3-site .lf3-writing .vs-section-content {
+  position: relative;
+  margin-inline: 0;
+  padding-inline: 0;
+  border-left: 0;
+}
+@container (min-width:761px) {
+  .lf3-site .lf3-writing .vs-section-content:before {
+    content: '';
+    position: absolute;
+    inset-block: 0;
+    left: -28px;
+    width: 1px;
+    background: #c8c8c8;
+    pointer-events: none;
+  }
+}
+@container (max-width:760px) {
+  .lf3-site .lf3-writing .vs-section-label h1 {
+    font-size: clamp(27px, 6.6cqw, 33px) !important;
+  }
+  .lf3-site .lf3-writing .vs-section-note {
+    font-size: 13px;
+    max-width: 46%;
+    white-space: normal;
+  }
+}
+@container (max-width:370px) {
+  .lf3-site .lf3-writing .vs-section-label h1 {
+    font-size: 24px !important;
+  }
+}
+.lf3-writing .vs-essay > div {
+  min-width: 0;
+}
+.lf3-writing .vs-essay .vs-tags {
+  row-gap: 8px;
+}
+.lf3-writing .vs-essay h3 {
+  margin: 13px 0 10px;
+}
+.lf3-stage {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  overflow: clip;
+  isolation: isolate;
+  z-index: 1;
+}
+.lf3-leaf {
+  position: absolute;
+  inset: 0;
+  overflow: auto;
+  overflow-x: hidden;
+  overflow-anchor: none;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  outline: none;
+  visibility: hidden;
+  background: transparent;
+  scrollbar-color: #2224 transparent;
+}
+.lf3-leaf[aria-hidden='false'],
+.lf3-leaf[data-slide='true'] {
+  visibility: visible;
+}
+.lf3-leaf[aria-hidden='true'],
+.lf3-leaf[data-slide='true'] {
+  pointer-events: none;
+}
+.lf3-leaf[data-slide='true'] {
+  will-change: opacity;
+}
+.lf3-leaf[data-slide='true'] .lf3-inset {
+  will-change: transform;
+}
+.lf3-cover {
+  height: calc(var(--opening) - var(--mast));
+  position: relative;
+  touch-action: pan-y pinch-zoom;
+}
+.lf3-jump {
+  position: absolute;
+  bottom: clamp(20px, 3.45svh, 51px);
+  left: var(--side);
+  right: var(--side);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: clamp(16px, 1.28cqw, 20px);
+  font-weight: 450;
+}
+.lf3-site .lf3-jump button {
+  margin-inline-start: auto;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-height: 44px;
+}
+.lf3-jump svg {
+  transition: transform 250ms ease;
+}
+.lf3-jump button:hover svg {
+  transform: translateY(4px);
+}
+.lf3-site .lf3-body {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  min-height: calc(100svh - var(--mast) - min(32svh, 310px));
+  padding: 0 0 clamp(36px, 4.5cqw, 78px);
+  background: transparent;
+}
+.lf3-leaf[data-name='Work'] .lf3-body:after {
+  content: '';
+  position: absolute;
+  top: 0;
+  height: 2px;
+  left: var(--side);
+  right: var(--side);
+  background: #222321;
+  pointer-events: none;
+}
+.lf3-inset {
+  width: var(--frame);
+  margin: 0 auto;
+}
+@container (min-width:1050px) {
+  .lf3-site .lf3-body {
+    --frame: min(82cqw, 1074px);
+    --side: calc((100cqw - var(--frame)) / 2);
+    --gap: clamp(20px, 1.86cqw, 30px);
+  }
+}
+@container (min-width:761px) and (max-width:1049px) {
+  .lf3-site .lf3-body {
+    --frame: min(89.6cqw, 850px);
+    --side: calc((100cqw - var(--frame)) / 2);
+    --gap: clamp(18px, 2.6cqw, 26px);
+  }
+}
+.lf3-body :is(.headcount, .filters, .filters button) {
+  display: flex;
+  align-items: center;
+}
+.lf3-body .headcount {
+  justify-content: space-between;
+  z-index: 5;
+}
+.lf3-body .filters button {
+  position: relative;
+  letter-spacing: -0.02em;
+}
+.lf3-body .filters small {
+  font-size: 0.78em;
+  font-weight: 400;
+}
+.lf3-body .filters button[aria-pressed='true']:before {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+}
+.lf3-body .lf3-railwrap {
+  position: absolute;
+  left: max(0px, calc(var(--side) - 73px));
+  top: var(--rowhead);
+  width: min(4.6cqw, 70px);
+  bottom: 0;
+  z-index: 2;
+}
+.lf3-body .lf3-rail {
+  position: sticky;
+  top: 26svh;
+  display: grid;
+  justify-content: center;
+}
+.lf3-site .lf3-rail button {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 42px;
+  height: 44px;
+  padding-left: 5px;
+  opacity: 0.4;
+}
+.lf3-site .lf3-rail button:is([aria-current='true'], :hover) {
+  opacity: 1;
+}
+.lf3-marks {
+  display: grid;
+  gap: 4px;
+  width: 32px;
+}
+.lf3-marks i {
+  height: 1px;
+  width: 55%;
+  background: currentColor;
+}
+.lf3-marks i:first-child {
+  width: 100%;
+  height: 3px;
+}
+.lf3-marks i:last-child {
+  width: 38%;
+}
+.lf3-rail .lf3-marks {
+  width: 21px;
+  gap: 3px;
+  transition: width 0.25s;
+}
+.lf3-rail [aria-current='true'] .lf3-marks {
+  width: 30px;
+}
+.lf3-body :is(.headline, .abstract, .words) {
+  display: block;
+  text-align: left;
+}
+.lf3-body .study .headline {
+  display: flex;
+}
+.lf3-body .study .vs-visual {
+  display: block;
+  position: relative;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16/9;
+  inset: auto;
+  overflow: hidden;
+  border-radius: clamp(17px, 1.78cqw, 28px);
+}
+.lf3-body .study .vs-visual :is(img, video) {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover !important;
+}
+.lf3-site .lf3-body .folio button {
+  margin: 0 !important;
+  padding: 0 !important;
+  outline-offset: -5px;
+}
+.lf3-site .lf3-shell {
+  --lf-end-height: clamp(282px, 38svh, 450px);
+}
+.lf3-site .lf3-leaf > .lf-colophon {
+  width: 100%;
+  margin: 0;
+  height: var(--lf-end-height);
+  touch-action: pan-y pinch-zoom;
+}
+.lf3-body :is(.headcount, .lf3-writing, .lf3-experiments, .lf3-profile) {
+  touch-action: pan-y pinch-zoom;
+}
+.lf3-site .lf3-body .headcount {
+  box-sizing: border-box;
+  position: relative;
+  padding: 0;
+  height: clamp(84px, 6.5cqw, 106px);
+  gap: 8px;
+  border-top: 2px solid transparent;
+  align-items: center;
+}
+.lf3-site .lf3-body .areaTitle {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex: none;
+}
+.lf3-site .lf3-body .areaName {
+  font-size: clamp(31px, 2.55cqw, 42px);
+  font-weight: 435;
+  line-height: 1.13;
+  letter-spacing: -0.046em;
+}
+.lf3-site .lf3-body .qty {
+  font-size: 14px;
+  font-weight: 455;
+  letter-spacing: -0.012em;
+  align-self: center;
+  line-height: 1;
+  transform: translateY(-6px);
+  font-variant-numeric: tabular-nums;
+}
+.lf3-site .lf3-body .note {
+  font-weight: 435;
+  letter-spacing: -0.018em;
+}
+.lf3-site .lf3-body .filters {
+  gap: clamp(22px, 2.3cqw, 40px);
+  padding-bottom: 0;
+  justify-content: flex-end;
+}
+.lf3-site .lf3-body .filters button {
+  font-size: clamp(14px, 1.13cqw, 18px);
+  gap: 7px;
+  min-height: 44px;
+}
+.lf3-site .lf3-body .filters button:before {
+  left: -13px;
+  background: var(--signal);
+  height: 7px;
+  width: 7px;
+}
+.lf3-site .lf3-body .filters [aria-pressed='true'] {
+  font-weight: 540;
+}
+.lf3-site .lf3-body .lf3-work {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(44px, 4.2cqw, 76px) var(--gap);
+  align-items: stretch;
+}
+.lf3-site .lf3-body .folio {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  min-width: 0;
+  container-type: inline-size;
+  background: none;
+  color: #20211f;
+}
+.lf3-site .lf3-body .folio button {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+}
+.lf3-site .lf3-body .folio button:focus-visible {
+  outline: 2px solid var(--print-ink);
+  outline-offset: -3px;
+}
+.lf3-site .lf3-body .jacket {
+  aspect-ratio: 3/2;
+  position: relative;
+  width: 100%;
+  flex: none;
+  overflow: hidden;
+  border-radius: clamp(13px, 5cqw, 20px);
+}
+.lf3-site .lf3-body .jacket img,
+.lf3-site .lf3-body .jacket canvas {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  object-fit: cover;
+}
+.lf3-site .lf3-body .byline {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  padding: clamp(10px, 3.5cqw, 15px) 0 0;
+}
+.lf3-site .lf3-body .pair {
+  display: flex;
+  gap: 9px;
+  align-items: baseline;
+  justify-content: space-between;
+  font-size: clamp(12px, 3.82cqw, 14px);
+  letter-spacing: -0.012em;
+  line-height: 1.24;
+  font-weight: 510;
+  color: var(--print-ink);
+  margin-bottom: clamp(10px, 3.6cqw, 16px);
+}
+.lf3-site .lf3-body .pair time {
+  font-variant-numeric: tabular-nums;
+  font-weight: 470;
+}
+.lf3-site .lf3-body .byline h3 {
+  font-size: clamp(22px, 7.55cqw, 30px);
+  font-weight: 505;
+  letter-spacing: -0.046em;
+  line-height: 1.06;
+  text-wrap: balance;
+}
+.lf3-site .lf3-body .folio[data-key='rules'] h3 {
+  font-size: clamp(21px, 6.95cqw, 29px);
+}
+.lf3-site .lf3-body .byline p {
+  margin-top: 3px;
+  letter-spacing: -0.022em;
+  font-size: clamp(16px, 5.18cqw, 20px);
+  line-height: 1.16;
+  font-weight: 415;
+  text-wrap: balance;
+}
+.lf3-site .lf3-body .byline .blip {
+  font-size: clamp(13px, 4.14cqw, 15.5px);
+  letter-spacing: -0.01em;
+  line-height: 1.34;
+  margin: clamp(9px, 3.2cqw, 14px) 0 0;
+  font-weight: 400;
+  color: #383935;
+  text-wrap: pretty;
+  max-width: 48ch;
+}
+.lf3-site .lf3-body .lf3-track {
+  display: none;
+}
+.lf3-site .lf3-body .line,
+.lf3-site .lf3-body .record {
+  display: grid;
+  grid-template-columns: calc((100% - 2 * var(--gap)) / 3) minmax(0, 1fr);
+  gap: var(--gap);
+  width: 100%;
+  text-align: left;
+  align-items: start;
+  padding: clamp(30px, 3cqw, 52px) 0;
+  border-top: 1px solid #2223;
+}
+.lf3-site .lf3-body .line:first-child,
+.lf3-site .lf3-body .record:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+.lf3-site .lf3-body .line {
+  position: relative;
+}
+.lf3-site .lf3-body .line .num,
+.lf3-site .lf3-body .record .num,
+.lf3-site .lf3-body .study .num {
+  display: flex;
+  font-weight: 450;
+  font-size: clamp(14px, 1.15cqw, 18px);
+  align-items: center;
+  gap: 0.65em;
+  line-height: 1.28;
+  padding-top: 0.28em;
+  letter-spacing: -0.022em;
+}
+.lf3-site .lf3-body .num small {
+  font: inherit;
+  color: var(--lf-soft);
+  margin-left: 1.1em;
+}
+.lf3-site .lf3-body .line .headline,
+.lf3-site .lf3-body .record h3,
+.lf3-site .lf3-body .study .headline {
+  font-size: clamp(28px, 2.65cqw, 44px);
+  font-weight: 460;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+  text-wrap: balance;
+  margin-bottom: 8px;
+}
+.lf3-site .lf3-body .line .words {
+  padding-right: 6cqw;
+  max-width: 860px;
+}
+.lf3-site .lf3-body .line .abstract,
+.lf3-site .lf3-body .study .abstract,
+.lf3-site .lf3-body .record p {
+  font-size: clamp(17px, 1.42cqw, 23px);
+  line-height: 1.32;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  max-width: 36em;
+  text-wrap: pretty;
+  color: #393b37;
+}
+.lf3-site .lf3-body .line .go {
+  position: absolute;
+  right: 0.28em;
+  top: clamp(30px, 3cqw, 52px);
+  font-size: 27px;
+  transition: transform 0.2s;
+}
+.lf3-site .lf3-body .line:first-child .go {
+  top: 0;
+}
+.lf3-site .lf3-body .line:hover .go,
+.lf3-site .lf3-body .study:hover .go {
+  transform: translate(3px, -3px);
+}
+.lf3-site .lf3-body .lf3-experiments {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--gap);
+}
+.lf3-site .lf3-body .study {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  min-width: 0;
+}
+.lf3-site .lf3-body .study img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: clamp(17px, 1.78cqw, 29px);
+}
+.lf3-site .lf3-body .study .num {
+  margin: 18px 0 10px;
+  padding: 0;
+}
+.lf3-site .lf3-body .study .headline {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+}
+.lf3-site .lf3-body .study .go {
+  transition: transform 0.2s;
+  font-size: 0.78em;
+}
+.lf3-site .lf3-body .record p + p {
+  margin-top: 0.86em;
+}
+.lf3-site .lf3-body .log {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 21px;
+}
+.lf3-site .lf3-body .log:last-child {
+  margin-bottom: 0;
+}
+.lf3-site .lf3-body .log b {
+  font-size: clamp(18px, 1.55cqw, 24px);
+  font-weight: 495;
+  letter-spacing: -0.03em;
+  line-height: 1.16;
+}
+.lf3-site .lf3-body .log p,
+.lf3-site .lf3-body .addresses {
+  font-size: clamp(15px, 1.18cqw, 19px);
+  line-height: 1.42;
+  letter-spacing: -0.015em;
+}
+.lf3-site .lf3-body .log time {
+  font-size: clamp(13px, 1cqw, 16px);
+  flex: none;
+}
+.lf3-site .lf3-body .addresses a {
+  min-height: 0;
+  display: inline-block;
+}
+.lf3-site .lf3-body .addresses a:hover {
+  text-decoration: underline;
+}
+.lf3-site .lf3-body .addresses p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 23px;
+}
+.lf3-site .lf3-body .contactMail {
+  font-size: clamp(23px, 2.12cqw, 32px);
+  line-height: 1.25;
+  margin-bottom: 15px;
+}
+.vs-root.lf3-site[data-runtime='canvas'] .lf3-shell {
+  --opening: clamp(690px, 62.5cqw, 1100px);
+  height: auto;
+}
+.lf3-site[data-runtime='canvas'] .lf3-stage,
+.lf3-site[data-runtime='canvas'] .lf3-leaf {
+  position: relative;
+  inset: auto;
+  overflow: visible;
+}
+.lf3-site[data-runtime='canvas'] .lf3-leaf[aria-hidden='true'] {
+  display: none;
+}
+.lf3-site[data-runtime='canvas'] .lf3-shell {
+  --lf-end-height: clamp(282px, 25cqw, 450px);
+}
+@container (max-width:1049px) {
+  .lf3-site .lf3-body .lf3-work {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .lf3-site .lf3-mast nav {
+    gap: 20px;
+    font-size: 15px;
+  }
+  .lf3-site .lf3-rail button {
+    width: 33px;
+  }
+  .lf3-site .lf3-rail button[aria-current='true'] .lf3-marks {
+    width: 24px;
+  }
+}
+@container (min-width:761px) and (max-width:929px) {
+  .lf3-site .lf3-brand small {
+    max-width: 22ch;
+  }
+  .lf3-site .lf3-mast .lf3-brand {
+    gap: 9px;
+    font-size: 19px;
+  }
+  .lf3-site .lf3-mast nav {
+    gap: 17px;
+    font-size: 14px;
+  }
+  .lf3-site .lf3-mast {
+    gap: 7px;
+  }
+}
+@container (max-width:760px) {
+  .vs-root.lf3-site .vs-shell.lf3-shell {
+    --frame: 89.6cqw;
+    --mast: calc(75px + env(safe-area-inset-top, 0px));
+    --gap: 3.25cqw;
+    --side: 5.2cqw;
+    --opening: max(620px, 100svh);
+    --rowhead: 74px;
+  }
+  .vs-root.lf3-site[data-runtime='canvas'] .vs-shell.lf3-shell {
+    --opening: clamp(620px, 204cqw, 850px);
+  }
+  .lf3-site .lf3-mast {
+    gap: 7px;
+  }
+  .lf3-site .lf3-mast nav,
+  .lf3-site .lf3-body .filters {
+    display: none !important;
+  }
+  .lf3-site .lf3-mast .lf3-brand {
+    gap: clamp(9px, 3cqw, 13px);
+    font-size: clamp(17.5px, 4.8cqw, 20px);
+  }
+  .lf3-site .lf3-brand img {
+    width: clamp(36px, 11cqw, 46px);
+  }
+  .lf3-site .lf3-brand small {
+    font-size: clamp(11px, 2.95cqw, 13px);
+  }
+  .lf3-jump {
+    bottom: calc(80px + env(safe-area-inset-bottom, 0px));
+  }
+  .lf3-site .lf3-body {
+    padding-bottom: 20px;
+    min-height: calc(100svh - var(--mast) - min(34svh, 300px));
+  }
+  .lf3-site .lf3-body .vs-phone-project-filter {
+    display: block;
+    position: relative;
+    flex: none;
+  }
+  .lf3-site .lf3-body .vs-category-trigger {
+    font-size: clamp(13px, 3.6cqw, 15px);
+  }
+  .lf3-site .lf3-shell {
+    --lf-end-height: clamp(315px, 42svh, 400px);
+  }
+  .lf3-site .lf3-leaf > .lf-colophon {
+    min-height: 315px;
+  }
+  .lf3-site .lf-colophon-line .lf-signature {
+    opacity: var(--lf-credit, 1);
+  }
+  .lf3-site[data-runtime='canvas'] .lf3-shell {
+    --lf-end-height: clamp(315px, 88cqw, 400px);
+  }
+  .lf3-site .lf3-body .headcount {
+    height: 74px;
+  }
+  .lf3-site .lf3-body .areaTitle {
+    gap: 5px;
+  }
+  .lf3-site .lf3-body .areaName {
+    font-size: clamp(27px, 6.6cqw, 33px);
+  }
+  .lf3-site .lf3-body .qty {
+    font-size: 12px;
+  }
+  .lf3-site .lf3-body .note {
+    font-size: 13px;
+    text-align: right;
+    max-width: 42%;
+    line-height: 1.23;
+  }
+  .lf3-site .lf3-body .lf3-railwrap {
+    display: none;
+  }
+  .lf3-site .lf3-body .lf3-work {
+    display: flex;
+    overflow-x: auto;
+    scrollbar-width: none;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: var(--side);
+    margin-inline: calc(-1 * var(--side));
+    padding-inline: var(--side);
+    --wide: min(73cqw, 310px);
+  }
+  .lf3-site .lf3-body .lf3-work::-webkit-scrollbar {
+    display: none;
+  }
+  .lf3-site .lf3-body .folio {
+    flex: 0 0 var(--wide);
+    scroll-snap-align: start;
+  }
+  .lf3-site .lf3-body .lf-details .pair {
+    display: block;
+    text-wrap: balance;
+  }
+  .lf3-site .lf3-body .lf-details .pair > span:not(:empty) + time:not(:empty)::before {
+    content: '\00a0·\00a0';
+  }
+  .lf3-site .lf3-body .lf3-work:after {
+    content: '';
+    flex: 0 0 max(0px, calc(var(--frame) - var(--wide) - var(--gap)));
+  }
+  .lf3-site .lf3-body .lf3-track {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    font-size: 13px;
+  }
+  .lf3-site .lf3-body .lf3-dots {
+    display: flex;
+    flex: 1;
+    gap: 0;
+  }
+  .lf3-site .lf3-body .lf3-dots button {
+    flex: 1;
+    display: grid;
+    align-items: center;
+    min-height: 46px;
+  }
+  .lf3-site .lf3-body .lf3-dots button:before {
+    content: '';
+    display: block;
+    width: 80%;
+    height: 2px;
+    background: #999;
+  }
+  .lf3-site .lf3-body .lf3-dots button[aria-current='true']:before {
+    background: #242424;
+    height: 3px;
+  }
+  .lf3-site .lf3-body .line,
+  .lf3-site .lf3-body .record {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 12px;
+    padding: 24px 0;
+  }
+  .lf3-site .lf3-body .line .go {
+    font-size: 21px;
+    top: 21px;
+  }
+  .lf3-site .lf3-body .line .words {
+    padding: 0;
+  }
+  .lf3-site .lf3-body .line .headline,
+  .lf3-site .lf3-body .study .headline,
+  .lf3-site .lf3-body .record h3 {
+    font-size: 25px;
+    line-height: 1.09;
+  }
+  .lf3-site .lf3-body .line .abstract,
+  .lf3-site .lf3-body .record p,
+  .lf3-site .lf3-body .study .abstract {
+    font-size: 16px;
+    line-height: 1.32;
+  }
+  .lf3-site .lf3-body .num small {
+    margin-left: 7px;
+  }
+  .lf3-site .lf3-body .line .num,
+  .lf3-site .lf3-body .record .num,
+  .lf3-site .lf3-body .study .num {
+    padding: 0;
+    font-size: 14px;
+  }
+  .lf3-site .lf3-body .lf3-experiments {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding-bottom: 23px;
+  }
+  .lf3-site .lf3-body .study .num {
+    margin-top: 15px;
+  }
+  .lf3-site .lf3-body .log b {
+    font-size: 17px;
+  }
+  .lf3-site .lf3-body .log time {
+    font-size: 12px;
+  }
+  .lf3-site .lf3-body .log p,
+  .lf3-site .lf3-body .addresses p {
+    font-size: 14px;
+  }
+  .lf3-site .lf3-body .log {
+    gap: 8px;
+  }
+  .lf3-site .lf3-body .addresses .contactMail {
+    font-size: 21px;
+  }
+  .lf3-site .lf3-body .lf3-foot {
+    min-height: 350px;
+    height: 49svh;
+  }
+  .lf3-site .lf3-body .brand img {
+    width: 32px;
+  }
+  .lf3-site .lf3-body .brand {
+    gap: 8px;
+  }
+  .lf3-site .lf3-body .headcount {
+    gap: 4px;
+  }
+  .lf3-site .lf3-body .areaName {
+    font-size: 24px;
+  }
+  .lf3-site .lf3-body .areaTitle {
+    gap: 4px;
+  }
+  .lf3-site .lf3-body .headline,
+  .lf3-site .lf3-body .abstract,
+  .lf3-site .lf3-body .words {
+    display: block;
+  }
+  .lf3-site .lf3-body .words {
+    text-align: left;
+  }
+  .lf3-site .lf3-body .study .headline {
+    display: flex;
+  }
+  .lf3-site .lf3-body .lf3-mobileNav {
+    isolation: isolate;
+  }
+  .lf3-site .lf3-body .lf3-work[hidden] {
+    display: none !important;
+  }
+  .lf3-site .lf3-body .folio button {
+    appearance: none;
+    border: 0;
+    padding: 0;
+    margin: 0;
+    min-width: 0;
+    cursor: pointer;
+  }
+  .lf3-site .lf3-body .bar.onpage {
+    box-shadow: 0 7px 14px -15px #0005;
+  }
+  .lf3-site .lf3-body .lf3-stage {
+    min-width: 0;
+  }
+  .lf3-site .lf3-body .lf3-rowRail button {
+    transition: opacity 0.2s;
+  }
+  .lf3-site .lf3-body body {
+    overflow-x: clip;
+  }
+  .lf3-site .lf3-body .lf3-stage {
+    width: 100%;
+    isolation: isolate;
+  }
+  .lf3-site .lf3-body .leaf {
+    position: relative;
+    width: 100%;
+    box-sizing: border-box;
+    min-width: 0;
+  }
+  .lf3-site .lf3-body .leaf .inset {
+    width: var(--frame);
+    margin: 0 auto;
+  }
+  .lf3-site .lf3-body .leaf[aria-hidden='true'] {
+    pointer-events: none;
+    position: absolute;
+    inset: 0 0 auto;
+  }
+  .lf3-site .lf3-body .lf3-stage[aria-busy='true'] {
+    overflow: hidden;
+    overflow: clip;
+  }
+  .lf3-site .lf3-body .lf3-stage[aria-busy='true'] .leaf {
+    will-change: transform;
+    pointer-events: none;
+  }
+  .lf3-site .lf3-body .lf3-railwrap {
+    left: max(0px, calc(var(--side) - 73px));
+    top: var(--rowtop);
+    z-index: 4;
+    transition: opacity 0.16s;
+  }
+  .lf3-site .lf3-body .tabs {
+    position: relative;
+  }
+  .lf3-site .lf3-body .tabs button:after {
+    content: none;
+  }
+  .lf3-site .lf3-body .tabs button:not([aria-current='page']):hover {
+    opacity: 0.63;
+  }
+  .lf3-site .lf3-body .mobileNav button[aria-current='page'],
+  .lf3-site .lf3-body .mobileNav.over button[aria-current='page'] {
+    background: none;
+  }
+  .lf3-site .lf3-body .mobileNav button {
+    position: relative;
+    z-index: 1;
+  }
+  .lf3-site .lf3-body .travel {
+    pointer-events: none;
+    position: absolute;
+    left: 0;
+    width: 0;
+    visibility: hidden;
+    will-change: transform, width;
+  }
+  .lf3-site .lf3-body .tabs .travel {
+    bottom: 4px;
+    height: 1.5px;
+    background: currentColor;
+  }
+  .lf3-site .lf3-body .mobileNav .travel {
+    inset-block: 4px;
+    border-radius: 50px;
+    background: rgba(30, 30, 30, 0.113);
+  }
+  .lf3-site .lf3-body .mobileNav.over .travel {
+    background: rgba(255, 255, 255, 0.16);
+  }
+  .lf3-site .lf3-body .travel.ready {
+    visibility: visible;
+    transition:
+      transform 480ms cubic-bezier(0.22, 1, 0.36, 1),
+      width 480ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .lf3-site .lf3-body body.paused .travel,
+  .lf3-site .lf3-body body.dragging .travel,
+  .lf3-site .lf3-body body.paused .lf3-railwrap {
+    transition: none;
+  }
+  .lf3-site .lf3-body .mobileNav,
+  .lf3-site .lf3-body .leaf .headcount,
+  .lf3-site .lf3-body .lf3-writing,
+  .lf3-site .lf3-body .lf3-experiments,
+  .lf3-site .lf3-body .lf3-profile {
+    touch-action: pan-y pinch-zoom;
+  }
+  .lf3-site .lf3-body .leaf .inset {
+    width: var(--frame);
+  }
+  .lf3-site .lf3-body .lf3-stage .leaf .note {
+    display: block;
+  }
+}
+@container (max-width:370px) {
+  .lf3-site .lf3-brand small {
+    font-size: 10.6px;
+  }
+  .lf3-site .lf3-brand img {
+    width: 32px;
+  }
+  .lf3-site .lf3-mast .lf3-brand {
+    gap: 8px;
+  }
+  .lf3-site .lf3-body .headcount,
+  .lf3-site .lf3-body .areaTitle {
+    gap: 4px;
+  }
+  .lf3-site .lf3-body .areaName {
+    font-size: 24px;
+  }
+  .lf3-site .lf3-body .vs-category-trigger {
+    font-size: 12px;
+  }
+}
+
+.lf3-site .lf3-body .filters button:before {
+  transform: none;
+}
+.lf3-site .lf3-body .lf3-work {
+  position: relative;
+}
+.lf3-site .lf3-body .areaTitle .areaName {
+  margin: 0;
+}
+.lf3-site .lf3-shell .vs-mobile-floating-nav {
+  touch-action: pan-y pinch-zoom;
+}
+.lf3-site .lf3-shell .lf3-body .lf3-track .lf3-dots button {
+  padding: 0;
+}
+.lf3-site .lf3-shell .lf3-mast nav button {
+  font-weight: 450;
+}
+.lf3-site .lf3-shell .lf3-body .folio button {
+  background: none !important;
+}
+.lf3-site .lf3-shell .lf3-body .addresses a {
+  color: inherit;
+}
+.lf3-site .lf3-shell .lf3-body .lf3-profile .record .log p {
+  font-size: clamp(15px, 1.18cqw, 19px);
+  line-height: 1.42;
+  letter-spacing: -0.015em;
+}
+.lf3-site .lf3-shell .lf3-body .lf3-profile .addresses p {
+  font-size: clamp(15px, 1.18cqw, 19px);
+  line-height: 1.42;
+}
+.lf3-site .lf3-shell .lf3-body .lf3-profile .addresses p.contactMail {
+  font-size: clamp(21px, 2.12cqw, 32px);
+  line-height: 1.25;
+}
+@media (prefers-reduced-motion: reduce) {
+  .lf3-shell * {
+    transition: none !important;
+  }
+}
+
+/* The same animated paper continues behind a small, transparent imprint. */
+.lf3-site .lf3-paper .lf3-closing {
+  position: absolute;
+  z-index: 2;
+  inset-inline: var(--lf-side);
+  top: var(--end-y);
+  height: var(--end-h);
+  pointer-events: none;
+}
+.lf3-site .lf3-paper .lf3-closing .lf-shade {
+  position: absolute;
+  inset: auto auto calc(clamp(20px, 3.45svh, 51px) + 57px) -0.7cqw;
+  width: min(22.5cqw, 0.842 * var(--lf-end-height), 300px);
+  height: auto;
+  aspect-ratio: 840/460;
+  transform: none;
+  background: transparent;
+  pointer-events: none;
+}
+.lf3-site .lf3-paper .lf3-closing .lf-shade:after {
+  content: none;
+}
+.lf3-site .lf3-closing .lf-shade .lf-impression {
+  inset: 3%;
+  width: 94%;
+  height: 94%;
+  opacity: 1;
+  filter: none;
+  mask-image: none;
+  -webkit-mask-image: none;
+  animation: none;
+}
+.vs-root.lf-edition.lf3-site .lf-colophon-line,
+.vs-root.lf-edition.lf3-site .lf-colophon-line .lf-signature {
+  color: #20211f;
+}
+@container (max-width:760px) {
+  .lf3-site .lf3-paper .lf3-closing .lf-shade {
+    left: -1.4cqw;
+    bottom: calc(138px + env(safe-area-inset-bottom, 0px));
+    width: min(46cqw, 0.488 * var(--lf-end-height), 205px);
+  }
+}

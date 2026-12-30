@@ -1,0 +1,31 @@
+@media not (prefers-reduced-transparency: reduce) {
+  /* Suppress the legacy 2D sampler’s artefacts at the horizontal tips. */
+  .vs-mobile-floating-nav > canvas.vs-nav-glass-rim[data-optics='2d'] {
+    -webkit-mask-image: linear-gradient(
+      to right,
+      transparent 6px,
+      black 11px,
+      black calc(100% - 11px),
+      transparent calc(100% - 6px)
+    );
+    mask-image: linear-gradient(
+      to right,
+      transparent 6px,
+      black 11px,
+      black calc(100% - 11px),
+      transparent calc(100% - 6px)
+    );
+  }
+  .vs-root[data-layout='phone'][data-runtime='browser']
+    .vs-mobile-floating-nav:has(> .vs-nav-glass-rim)
+    button:not([data-glass-ink='light']) {
+    color: #121212;
+  }
+  .vs-root[data-layout='phone'][data-runtime='browser'] .vs-mobile-floating-nav:has(> .vs-nav-glass-rim) {
+    border-color: rgba(255, 255, 255, 0.075);
+    background: rgba(246, 246, 246, 0.055);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.055);
+  }
+}

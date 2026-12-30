@@ -1,0 +1,409 @@
+{
+  "sections": [
+    {
+      "title": "Film",
+      "children": [
+        {
+          "kind": "row",
+          "children": [
+            {
+              "kind": "item",
+              "id": "facts"
+            },
+            {
+              "kind": "item",
+              "id": "intro"
+            }
+          ],
+          "weights": [
+            1,
+            1.7
+          ],
+          "gap": 24
+        }
+      ]
+    },
+    {
+      "title": "Script",
+      "children": [
+        {
+          "kind": "row",
+          "children": [
+            {
+              "kind": "scriptExcerpt"
+            },
+            {
+              "kind": "column",
+              "children": [
+                {
+                  "kind": "item",
+                  "id": "frame-35"
+                },
+                {
+                  "kind": "item",
+                  "id": "frame-15"
+                },
+                {
+                  "kind": "item",
+                  "id": "frame-45"
+                }
+              ],
+              "gap": 16
+            }
+          ],
+          "weights": [
+            1.12,
+            1
+          ],
+          "gap": 38
+        }
+      ]
+    },
+    {
+      "title": "Visual direction",
+      "children": [
+        {
+          "kind": "item",
+          "id": "palette"
+        },
+        {
+          "kind": "row",
+          "children": [
+            {
+              "kind": "column",
+              "children": [
+                {
+                  "kind": "item",
+                  "id": "image-tests"
+                },
+                {
+                  "kind": "item",
+                  "id": "image-tests-caption"
+                }
+              ],
+              "gap": 10
+            },
+            {
+              "kind": "column",
+              "children": [
+                {
+                  "kind": "item",
+                  "id": "colour-board"
+                },
+                {
+                  "kind": "item",
+                  "id": "colour-board-caption"
+                }
+              ],
+              "gap": 10
+            }
+          ],
+          "weights": [
+            1,
+            1
+          ],
+          "gap": 24
+        }
+      ]
+    },
+    {
+      "title": "Character studies",
+      "children": [
+        {
+          "kind": "item",
+          "id": "studies"
+        },
+        {
+          "kind": "row",
+          "children": [
+            {
+              "kind": "column",
+              "children": [
+                {
+                  "kind": "item",
+                  "id": "i"
+                },
+                {
+                  "kind": "item",
+                  "id": "i-caption"
+                }
+              ],
+              "gap": 10
+            },
+            {
+              "kind": "column",
+              "children": [
+                {
+                  "kind": "item",
+                  "id": "kite-structure-sheet"
+                },
+                {
+                  "kind": "item",
+                  "id": "kite-structure-sheet-caption"
+                }
+              ],
+              "gap": 10
+            }
+          ],
+          "weights": [
+            1,
+            1
+          ],
+          "gap": 24
+        },
+        {
+          "kind": "row",
+          "children": [
+            {
+              "kind": "column",
+              "children": [
+                {
+                  "kind": "item",
+                  "id": "tooth-study"
+                },
+                {
+                  "kind": "item",
+                  "id": "tooth-study-caption"
+                }
+              ],
+              "gap": 10
+            },
+            {
+              "kind": "column",
+              "children": [
+                {
+                  "kind": "item",
+                  "id": "giraffe-study"
+                },
+                {
+                  "kind": "item",
+                  "id": "giraffe-study-caption"
+                }
+              ],
+              "gap": 10
+            }
+          ],
+          "weights": [
+            1,
+            1
+          ],
+          "gap": 24
+        }
+      ]
+    },
+    {
+      "title": "Production",
+      "children": [
+        {
+          "kind": "item",
+          "id": "production"
+        },
+        {
+          "kind": "row",
+          "children": [
+            {
+              "kind": "item",
+              "id": "frame-85"
+            },
+            {
+              "kind": "item",
+              "id": "frame-105"
+            },
+            {
+              "kind": "item",
+              "id": "frame-165"
+            }
+          ],
+          "weights": [
+            1,
+            1,
+            1
+          ],
+          "gap": 12
+        },
+        {
+          "kind": "row",
+          "children": [
+            {
+              "kind": "item",
+              "id": "credits"
+            },
+            {
+              "kind": "item",
+              "id": "tools"
+            }
+          ],
+          "weights": [
+            1,
+            1
+          ],
+          "gap": 24
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "key": "facts",
+      "kind": "Text",
+      "html": "<p><strong>Original title</strong>: <span lang=\"zh-Hans\">风筝骨</span></p><p><strong>Format</strong>: Animated short film</p><p><strong>Duration</strong>: 3 min 01 sec</p>",
+      "role": "metadata"
+    },
+    {
+      "key": "intro",
+      "kind": "Text",
+      "html": "<p>In a dream, a woman hands a young man a task. He must take the people she has captured to a pit in the north. Each one is small enough to hang from a kite by a single thread.</p><p>The young man is called “I.” As he lifts the kite, the ground rises above his head and the clouds drift beneath his feet.</p>",
+      "role": ""
+    },
+    {
+      "key": "frame-35",
+      "kind": "Image",
+      "imageUrl": "/media/tethered/frame-35.jpg",
+      "ratio": "1.7777777777777777",
+      "alt": "A hand holds a tuft of grass, soil still clinging to its roots."
+    },
+    {
+      "key": "frame-15",
+      "kind": "Image",
+      "imageUrl": "/media/tethered/frame-15.jpg",
+      "ratio": "1.7777777777777777",
+      "alt": "Small figures hang by individual threads from the ribs of a kite."
+    },
+    {
+      "key": "frame-45",
+      "kind": "Image",
+      "imageUrl": "/media/tethered/frame-45.jpg",
+      "ratio": "1.7777777777777777",
+      "alt": "A kite suspended between the clouds and the inverted ground."
+    },
+    {
+      "key": "palette",
+      "kind": "Text",
+      "html": "<h2>Visual direction</h2><p>In the dream, it is hard to tell how far away the ground is. Layers of mist soften the horizon. The fine lines of the kite stay sharp, even where the sky and the earth seem to trade places.</p>",
+      "role": ""
+    },
+    {
+      "key": "image-tests",
+      "kind": "Image",
+      "imageUrl": "/media/tethered/image-tests.jpg",
+      "ratio": "1.5009380863039399",
+      "alt": "Tests of the inverted landscape, dream spaces and line textures."
+    },
+    {
+      "key": "image-tests-caption",
+      "kind": "Text",
+      "html": "<span>01 / Image tests</span>",
+      "role": "caption"
+    },
+    {
+      "key": "colour-board",
+      "kind": "Image",
+      "imageUrl": "/media/tethered/colour-board.jpg",
+      "ratio": "1.5717092337917484",
+      "alt": "A palette of blue-grey, old paper, bone white and charcoal."
+    },
+    {
+      "key": "colour-board-caption",
+      "kind": "Text",
+      "html": "<span>02 / Colour board</span>",
+      "role": "caption"
+    },
+    {
+      "key": "studies",
+      "kind": "Text",
+      "html": "<h2>Character studies</h2><p>“I” is easiest to recognise from behind. His hair falls past his knees and trails in the wind, almost touching the tail of the kite. In the drawings, the same thin lines run through his hair, the kite strings and the veins in its paper skin.</p>",
+      "role": ""
+    },
+    {
+      "key": "i",
+      "kind": "Image",
+      "imageUrl": "/media/tethered/i.jpg",
+      "ratio": "1.7777777777777777",
+      "alt": "Character drawings of the long-haired figure and his hands."
+    },
+    {
+      "key": "i-caption",
+      "kind": "Text",
+      "html": "<span>01 / The figure called “I”</span>",
+      "role": "caption"
+    },
+    {
+      "key": "kite-structure-sheet",
+      "kind": "Image",
+      "imageUrl": "/media/tethered/kite-structure-sheet.webp",
+      "ratio": "1.7768331562167907",
+      "alt": "Construction studies for the giant ribbed kite and its suspended figures."
+    },
+    {
+      "key": "kite-structure-sheet-caption",
+      "kind": "Text",
+      "html": "<span>02 / The skeletal kite</span>",
+      "role": "caption"
+    },
+    {
+      "key": "tooth-study",
+      "kind": "Image",
+      "imageUrl": "/media/tethered/tooth-study.webp",
+      "ratio": "1.7768331562167907",
+      "alt": "A speaking tooth seen from different angles, held between two fingers."
+    },
+    {
+      "key": "tooth-study-caption",
+      "kind": "Text",
+      "html": "<span>03 / The speaking tooth</span>",
+      "role": "caption"
+    },
+    {
+      "key": "giraffe-study",
+      "kind": "Image",
+      "imageUrl": "/media/tethered/giraffe-study.webp",
+      "ratio": "1.7768331562167907",
+      "alt": "The giraffe witness and studies of its eye, hooves and neck."
+    },
+    {
+      "key": "giraffe-study-caption",
+      "kind": "Text",
+      "html": "<span>04 / The giraffe witness</span>",
+      "role": "caption"
+    },
+    {
+      "key": "production",
+      "kind": "Text",
+      "html": "<h2>Production</h2>",
+      "role": ""
+    },
+    {
+      "key": "frame-85",
+      "kind": "Image",
+      "imageUrl": "/media/tethered/frame-85.jpg",
+      "ratio": "1.7777777777777777",
+      "alt": "The figure holding the kite line in the wind."
+    },
+    {
+      "key": "frame-105",
+      "kind": "Image",
+      "imageUrl": "/media/tethered/frame-105.jpg",
+      "ratio": "1.7777777777777777",
+      "alt": "A tethered figure pressing an ear to a tree."
+    },
+    {
+      "key": "frame-165",
+      "kind": "Image",
+      "imageUrl": "/media/tethered/frame-165.jpg",
+      "ratio": "1.7777777777777777",
+      "alt": "The giraffe bending to meet the figure."
+    },
+    {
+      "key": "credits",
+      "kind": "Text",
+      "html": "<p><strong>Script and storyboard assistance</strong><br>LibTV</p><p><strong>Image generation</strong><br>Image2</p>",
+      "role": "metadata"
+    },
+    {
+      "key": "tools",
+      "kind": "Text",
+      "html": "<p><strong>Video generation</strong><br>Seedance 2.0</p><p><strong>Editing</strong><br>CapCut</p>",
+      "role": "metadata"
+    }
+  ]
+}

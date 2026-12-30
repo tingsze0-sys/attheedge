@@ -1,0 +1,55 @@
+/* Enabled only by useMobileCaseSurface while a phone case is open. */
+.vs-root[data-case-edge-mode='document'] > .vs-overlay {
+  position: absolute !important;
+  top: var(--vs-case-top) !important;
+  left: var(--vs-case-left) !important;
+  right: auto !important;
+  bottom: auto !important;
+  width: var(--vs-case-width) !important;
+  height: var(--vs-case-height) !important;
+  max-height: none !important;
+  box-sizing: border-box;
+  padding: max(12px, env(safe-area-inset-top, 0px)) max(10px, env(safe-area-inset-right, 0px))
+    max(12px, env(safe-area-inset-bottom, 0px)) max(10px, env(safe-area-inset-left, 0px)) !important;
+  overflow: visible !important;
+  background: transparent !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+
+/* Only the decorative scrim bleeds outwards; the reader keeps its safe bounds.
+   64px is overdraw, not an assumed status-bar or toolbar height. */
+.vs-root[data-case-edge-mode='document'] > .vs-overlay > .vs-scrim {
+  position: absolute;
+  top: calc(0px - max(64px, env(safe-area-inset-top, 0px), 3 * var(--vs-blur)));
+  bottom: calc(
+    0px - max(0px, 100vh - var(--vs-case-height)) -
+      max(64px, env(safe-area-inset-bottom, 0px), 3 * var(--vs-blur))
+  );
+  left: 0;
+  right: 0;
+  z-index: 0;
+  opacity: 1;
+  background: color-mix(in srgb, var(--vs-backdrop) calc(var(--vs-opacity) * 100%), transparent);
+  -webkit-backdrop-filter: blur(var(--vs-blur));
+  backdrop-filter: blur(var(--vs-blur));
+}
+@supports (height: 100lvh) {
+  .vs-root[data-case-edge-mode='document'] > .vs-overlay > .vs-scrim {
+    top: calc(0px - max(64px, env(safe-area-inset-top, 0px), 100lvh - 100dvh, 3 * var(--vs-blur)));
+    bottom: calc(
+      0px - max(0px, 100lvh - var(--vs-case-height)) -
+        max(64px, env(safe-area-inset-bottom, 0px), 3 * var(--vs-blur))
+    );
+  }
+}
+.vs-root[data-case-edge-mode='document'] > .vs-overlay > .vs-focus {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+}
+/* Do not leave another viewport-constrained navigation behind the open case. */
+.vs-root[data-case-edge-mode='document'] > .vs-shell > .vs-mobile-floating-nav {
+  visibility: hidden !important;
+  pointer-events: none !important;
+}

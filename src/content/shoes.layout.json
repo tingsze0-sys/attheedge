@@ -1,0 +1,997 @@
+{
+  "reading": "essay",
+  "sections": [
+    {
+      "title": "Overview",
+      "children": [
+        {
+          "kind": "column",
+          "gap": 16,
+          "children": [
+            {
+              "kind": "item",
+              "id": "n1"
+            },
+            {
+              "kind": "item",
+              "id": "n2"
+            },
+            {
+              "kind": "row",
+              "gap": 20,
+              "weights": [
+                1,
+                1
+              ],
+              "children": [
+                {
+                  "kind": "column",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "kind": "item",
+                      "id": "n3"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n4"
+                    }
+                  ]
+                },
+                {
+                  "kind": "column",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "kind": "item",
+                      "id": "n5"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n6"
+                    }
+                  ]
+                }
+              ],
+              "sectionTitle": "Sweet Feast"
+            },
+            {
+              "kind": "item",
+              "id": "n7"
+            },
+            {
+              "kind": "item",
+              "id": "n8"
+            },
+            {
+              "kind": "item",
+              "id": "n9"
+            },
+            {
+              "kind": "item",
+              "id": "n10"
+            },
+            {
+              "kind": "item",
+              "id": "n11"
+            },
+            {
+              "kind": "row",
+              "gap": 20,
+              "weights": [
+                1,
+                1
+              ],
+              "children": [
+                {
+                  "kind": "column",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "kind": "item",
+                      "id": "n12"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n13"
+                    }
+                  ]
+                },
+                {
+                  "kind": "column",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "kind": "item",
+                      "id": "n14"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n15"
+                    }
+                  ]
+                }
+              ],
+              "sectionTitle": "Anne Imhof · Sex"
+            },
+            {
+              "kind": "item",
+              "id": "n16"
+            },
+            {
+              "kind": "item",
+              "id": "n17"
+            },
+            {
+              "kind": "item",
+              "id": "n18"
+            },
+            {
+              "kind": "item",
+              "id": "n19"
+            },
+            {
+              "kind": "item",
+              "id": "n20"
+            },
+            {
+              "kind": "item",
+              "id": "n21"
+            },
+            {
+              "kind": "item",
+              "id": "n22"
+            },
+            {
+              "kind": "item",
+              "id": "n23"
+            },
+            {
+              "kind": "item",
+              "id": "n24"
+            },
+            {
+              "kind": "item",
+              "id": "n25"
+            },
+            {
+              "kind": "item",
+              "id": "n26"
+            },
+            {
+              "kind": "item",
+              "id": "n27"
+            },
+            {
+              "kind": "item",
+              "id": "n28"
+            },
+            {
+              "kind": "item",
+              "id": "n29"
+            },
+            {
+              "kind": "item",
+              "id": "n30"
+            },
+            {
+              "kind": "item",
+              "id": "n31"
+            },
+            {
+              "kind": "column",
+              "gap": 16,
+              "children": [
+                {
+                  "kind": "item",
+                  "id": "n32"
+                },
+                {
+                  "kind": "item",
+                  "id": "n33"
+                }
+              ]
+            },
+            {
+              "kind": "column",
+              "gap": 16,
+              "children": [
+                {
+                  "kind": "item",
+                  "id": "n34"
+                },
+                {
+                  "kind": "item",
+                  "id": "n35"
+                }
+              ],
+              "sectionTitle": "Blurry Venice"
+            },
+            {
+              "kind": "item",
+              "id": "n36"
+            },
+            {
+              "kind": "item",
+              "id": "n37"
+            },
+            {
+              "kind": "item",
+              "id": "n38"
+            },
+            {
+              "kind": "item",
+              "id": "n39"
+            },
+            {
+              "kind": "column",
+              "gap": 16,
+              "children": [
+                {
+                  "kind": "item",
+                  "id": "n40"
+                },
+                {
+                  "kind": "item",
+                  "id": "n41"
+                }
+              ],
+              "sectionTitle": "To Breathe"
+            },
+            {
+              "kind": "item",
+              "id": "n42"
+            },
+            {
+              "kind": "item",
+              "id": "n43"
+            },
+            {
+              "kind": "item",
+              "id": "n44"
+            },
+            {
+              "kind": "column",
+              "gap": 16,
+              "children": [
+                {
+                  "kind": "item",
+                  "id": "n45"
+                },
+                {
+                  "kind": "item",
+                  "id": "n46"
+                }
+              ]
+            },
+            {
+              "kind": "row",
+              "gap": 20,
+              "weights": [
+                1,
+                1
+              ],
+              "children": [
+                {
+                  "kind": "column",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "kind": "item",
+                      "id": "n47"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n48"
+                    }
+                  ]
+                },
+                {
+                  "kind": "column",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "kind": "item",
+                      "id": "n49"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n50"
+                    }
+                  ]
+                }
+              ],
+              "sectionTitle": "British Pavilion"
+            },
+            {
+              "kind": "item",
+              "id": "n51"
+            },
+            {
+              "kind": "item",
+              "id": "n52"
+            },
+            {
+              "kind": "item",
+              "id": "n53"
+            },
+            {
+              "kind": "row",
+              "gap": 20,
+              "weights": [
+                1,
+                1
+              ],
+              "children": [
+                {
+                  "kind": "column",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "kind": "item",
+                      "id": "n54"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n55"
+                    }
+                  ]
+                },
+                {
+                  "kind": "column",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "kind": "item",
+                      "id": "n56"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n57"
+                    }
+                  ]
+                }
+              ],
+              "sectionTitle": "Chen Qi · Chinese Pavilion"
+            },
+            {
+              "kind": "item",
+              "id": "n58"
+            },
+            {
+              "kind": "item",
+              "id": "n59"
+            },
+            {
+              "kind": "item",
+              "id": "n60"
+            },
+            {
+              "kind": "row",
+              "gap": 20,
+              "weights": [
+                1,
+                1
+              ],
+              "children": [
+                {
+                  "kind": "column",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "kind": "item",
+                      "id": "n61"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n62"
+                    }
+                  ]
+                },
+                {
+                  "kind": "column",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "kind": "item",
+                      "id": "n63"
+                    },
+                    {
+                      "kind": "item",
+                      "id": "n64"
+                    }
+                  ]
+                }
+              ],
+              "sectionTitle": "Flaming Doors"
+            },
+            {
+              "kind": "column",
+              "gap": 16,
+              "children": [
+                {
+                  "kind": "item",
+                  "id": "n65"
+                },
+                {
+                  "kind": "item",
+                  "id": "n66"
+                }
+              ]
+            },
+            {
+              "kind": "item",
+              "id": "n67"
+            },
+            {
+              "kind": "item",
+              "id": "n68"
+            },
+            {
+              "kind": "item",
+              "id": "n69"
+            },
+            {
+              "kind": "column",
+              "gap": 16,
+              "children": [
+                {
+                  "kind": "item",
+                  "id": "n70"
+                },
+                {
+                  "kind": "item",
+                  "id": "n71"
+                }
+              ],
+              "sectionTitle": "Heart Digger"
+            },
+            {
+              "kind": "item",
+              "id": "n72"
+            },
+            {
+              "kind": "item",
+              "id": "n73"
+            },
+            {
+              "kind": "item",
+              "id": "n74"
+            },
+            {
+              "kind": "item",
+              "id": "n75"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "blocks": [
+    {
+      "key": "n1",
+      "kind": "Text",
+      "text": "Please take off your shoes",
+      "role": "article-title",
+      "html": "<h1>Please take off your shoes</h1>"
+    },
+    {
+      "key": "n2",
+      "kind": "Text",
+      "role": "metadata",
+      "text": "Essay / BA / 2025",
+      "html": "<span>Essay / BA / 2025</span> &nbsp; · &nbsp; <a href=\"/media/shoes/please-take-off-your-shoes.pdf\" target=\"_blank\" rel=\"noopener noreferrer\"><u>View original PDF</u></a>"
+    },
+    {
+      "key": "n3",
+      "kind": "Image",
+      "imageUrl": "/media/shoes/2.webp",
+      "alt": "A brown sign pointing to The Gallery beneath a hanging basket",
+      "ratio": "0.7494226327944573"
+    },
+    {
+      "key": "n4",
+      "kind": "Text",
+      "text": "(Author’s image, 2019)",
+      "role": "caption",
+      "html": "<span>(Author’s image, 2019)</span>"
+    },
+    {
+      "key": "n5",
+      "kind": "Image",
+      "imageUrl": "/media/shoes/3.webp",
+      "alt": "Blue and orange seating in front of a projected film",
+      "ratio": "1.7756497948016416"
+    },
+    {
+      "key": "n6",
+      "kind": "Text",
+      "text": "(Whitechapel Gallery, 2019, 1:41) Ulla von Brandenburg: Sweet Feast",
+      "role": "caption",
+      "html": "<span>(Whitechapel Gallery, 2019, 1:41) Ulla von Brandenburg: Sweet Feast</span>"
+    },
+    {
+      "key": "n7",
+      "kind": "Text",
+      "text": "Follow the brown ‘tourist attraction’ road signs to “The Gallery”. “Which gallery?”, you ask. The sign does not know. A soft colourful structure is sat neatly on the gallery floor in front of a projected video starring children. You’re greeted by a sign standing in front of it. “Please take off your shoes” says the sign, as if to say, “come on up and find a nice spot to sit and watch the video provided”. Take your shoes halfway off before a member of staff appears. “sorry, just to let you know, you’re only allowed to climb on the front three rows”. Ask ‘why?’; the member of staff does not know. At least they were apologetic, the sign was withholding information from you. Please put your shoes back on and walk around the side of the colourful structure so that you can access the front three rows. Take off your shoes, place them to the side, and climb on up to the structure to find a spot to watch the video. Do not worry about what might happen to your shoes while you are gone. The video informs you of, and recreates, a previous exhibition at the gallery in 1973. A display of different sweets from around the globe. Visitors were invited to try some of the sweets. Sweet feast. “The exhibition came to an unexpected end when the children overwhelmed the guard and devoured all the displays” (Whitechapel Gallery, 2019).",
+      "role": "",
+      "html": "<p>Follow the brown ‘tourist attraction’ road signs to “The Gallery”. “Which gallery?”, you ask. The sign does not know. A soft colourful structure is sat neatly on the gallery floor in front of a projected video starring children. You’re greeted by a sign standing in front of it. “Please take off your shoes” says the sign, as if to say, “come on up and find a nice spot to sit and watch the video provided”. Take your shoes halfway off before a member of staff appears. “sorry, just to let you know, you’re only allowed to climb on the front three rows”. Ask ‘why?’; the member of staff does not know. At least they were apologetic, the sign was withholding information from you. Please put your shoes back on and walk around the side of the colourful structure so that you can access the front three rows. Take off your shoes, place them to the side, and climb on up to the structure to find a spot to watch the video. Do not worry about what might happen to your shoes while you are gone. The video informs you of, and recreates, a previous exhibition at the gallery in 1973. A display of different sweets from around the globe. Visitors were invited to try some of the sweets. Sweet feast. “The exhibition came to an unexpected end when the children overwhelmed the guard and devoured all the displays” (Whitechapel Gallery, 2019).</p>"
+    },
+    {
+      "key": "n8",
+      "kind": "Text",
+      "text": "Back in 1973 when you ate the sweets as a child, you hadn’t yet been conditioned to abide by gallery etiquette. To you, the sweets were for eating, not for viewing. It was difficult to understand the nuances between sweets that you were permitted to eat and those that you weren’t. the gallery is putting in place restrictions that inhibit the function of the object. Do not eat (some of) the things made for eating. Do not climb on (some of) the things made for climbing on. The only permission you needed at the time to break these restrictions was for your peers to be following the same behaviour.",
+      "role": "",
+      "html": "<p>Back in 1973 when you ate the sweets as a child, you hadn’t yet been conditioned to abide by gallery etiquette. To you, the sweets were for eating, not for viewing. It was difficult to understand the nuances between sweets that you were permitted to eat and those that you weren’t. the gallery is putting in place restrictions that inhibit the function of the object. Do not eat (some of) the things made for eating. Do not climb on (some of) the things made for climbing on. The only permission you needed at the time to break these restrictions was for your peers to be following the same behaviour.</p>"
+    },
+    {
+      "key": "n9",
+      "kind": "Text",
+      "text": "Art historian/ critic, Claire Bishop starts taking off her shoes next to the sign before she is redirected, she places her shoes next to yours, climbs on the structure and states, “‘delegated performance’: the act of hiring non-professionals or specialists in other fields to undertake the job of being present and performing at a particular time and a particular place on behalf of the artist, and following his/her instructions.” (2012, p. 219). The artist hires children (specialists in the field of being children) to undertake the job of being children and eating sweets, instructions that they needn’t be given as evidenced from 1973. Perhaps these are whom Claire is referring to. To the artist, You, the other visitors, Claire, and the staff member are undelegated performers. You are being present and performing, but on behalf of the staff member and sign, and you’re doing it for free. No one hired you to do this. The sign and staff member are following instructions on behalf of the gallery, not the artist. To the gallery, they are delegated performers, undertaking the job of delegating performance to you, the other visitors, and Claire. Perhaps the gallery delegates performance despite the intention of the artist. How are we to know if the artist is aware of the employment of the sign.",
+      "role": "",
+      "html": "<p>Art historian/ critic, Claire Bishop starts taking off her shoes next to the sign before she is redirected, she places her shoes next to yours, climbs on the structure and states, “‘delegated performance’: the act of hiring non-professionals or specialists in other fields to undertake the job of being present and performing at a particular time and a particular place on behalf of the artist, and following his/her instructions.” (2012, p. 219). The artist hires children (specialists in the field of being children) to undertake the job of being children and eating sweets, instructions that they needn’t be given as evidenced from 1973. Perhaps these are whom Claire is referring to. To the artist, You, the other visitors, Claire, and the staff member are undelegated performers. You are being present and performing, but on behalf of the staff member and sign, and you’re doing it for free. No one hired you to do this. The sign and staff member are following instructions on behalf of the gallery, not the artist. To the gallery, they are delegated performers, undertaking the job of delegating performance to you, the other visitors, and Claire. Perhaps the gallery delegates performance despite the intention of the artist. How are we to know if the artist is aware of the employment of the sign.</p>"
+    },
+    {
+      "key": "n10",
+      "kind": "Text",
+      "text": "A new visitor approaches the sign and starts taking off their shoes. They take their shoes halfway off before you appear. You say “sorry, just to let you know, you’re only allowed to climb on the front three rows”. They ask ‘why?’; you do not know. You are acting as the staff member. Maybe the staff member wasn’t staff at all. They put their shoes back on and walk around the side of the structure to access the front three rows. The staff member approaches. “thank you but it is not your job to affirm the rules”. There is risk that you, a person that the gallery has no control over, might be confused for a member of staff. Your actions are not wanted to be associated with the gallery.¹",
+      "role": "",
+      "html": "<p>A new visitor approaches the sign and starts taking off their shoes. They take their shoes halfway off before you appear. You say “sorry, just to let you know, you’re only allowed to climb on the front three rows”. They ask ‘why?’; you do not know. You are acting as the staff member. Maybe the staff member wasn’t staff at all. They put their shoes back on and walk around the side of the structure to access the front three rows. The staff member approaches. “thank you but it is not your job to affirm the rules”. There is risk that you, a person that the gallery has no control over, might be confused for a member of staff. Your actions are not wanted to be associated with the gallery.¹</p>"
+    },
+    {
+      "key": "n11",
+      "kind": "Text",
+      "text": "‘Why?’ still puzzles you. Look up the show online to see if you can find answers. You are on the gallery’s official website. Click on their YouTube video with the same title as the show. Watch the video about the show. 1:40 in and the artist is already on the forbidden rows. There is no sign to tell her to take off her shoes, but she knows to anyway. Wonder whether the staff member had seen the video. If they had, they would know that you are in fact permitted on the front three rows. If they hadn’t, they wouldn’t have known to place the sign to tell you to take off your shoes. Watch as children take off their shoes and climb onto the first three rows. They were too quick for the staff member to have a chance to tell them and by the time they had made their way to the sign, the children had already climbed beyond the forbidden rows anyway. Perhaps the same thing happened with the artist in the video. She demonstrates how “the visitor is invited to find their own way” (von Brandenburg, 2019) but this is not the same ‘own way’ that you are permitted to find (without first breaking the rules). Your own way is under the conditions that you first remove your shoes and to not touch the first three rows. How many ways are there to really find? It seems that you can either, choose to take your shoes off and climb on the rows beyond the thirst three, or choose not to.",
+      "role": "",
+      "html": "<p>‘Why?’ still puzzles you. Look up the show online to see if you can find answers. You are on the gallery’s official website. Click on their YouTube video with the same title as the show. Watch the video about the show. 1:40 in and the artist is already on the forbidden rows. There is no sign to tell her to take off her shoes, but she knows to anyway. Wonder whether the staff member had seen the video. If they had, they would know that you are in fact permitted on the front three rows. If they hadn’t, they wouldn’t have known to place the sign to tell you to take off your shoes. Watch as children take off their shoes and climb onto the first three rows. They were too quick for the staff member to have a chance to tell them and by the time they had made their way to the sign, the children had already climbed beyond the forbidden rows anyway. Perhaps the same thing happened with the artist in the video. She demonstrates how “the visitor is invited to find their own way” (von Brandenburg, 2019) but this is not the same ‘own way’ that you are permitted to find (without first breaking the rules). Your own way is under the conditions that you first remove your shoes and to not touch the first three rows. How many ways are there to really find? It seems that you can either, choose to take your shoes off and climb on the rows beyond the thirst three, or choose not to.</p>"
+    },
+    {
+      "key": "n12",
+      "kind": "Image",
+      "imageUrl": "/media/shoes/6.webp",
+      "alt": "A crowd gathers beside a staircase during the performance",
+      "ratio": "0.735827664399093"
+    },
+    {
+      "key": "n13",
+      "kind": "Text",
+      "text": "(Simpson, 2019) Anne Imhof: Sex",
+      "role": "caption",
+      "html": "<span>(Simpson, 2019) Anne Imhof: Sex</span>"
+    },
+    {
+      "key": "n14",
+      "kind": "Image",
+      "imageUrl": "/media/shoes/7.webp",
+      "alt": "Visitors surround a performer perched on a tall platform",
+      "ratio": "1.3312820512820513"
+    },
+    {
+      "key": "n15",
+      "kind": "Text",
+      "text": "(200%, 2019) Anne Imhof: Sex²",
+      "role": "caption",
+      "html": "<span>(200%, 2019) Anne Imhof: Sex²</span>"
+    },
+    {
+      "key": "n16",
+      "kind": "Text",
+      "text": "Follow the brown road signs to a live event at The Gallery. Arrive early. The space is available to look around before the four hour long ‘durational’ ‘live work’ begins. The floor is lined with a white carpet. It is already dirty. Do not take off your shoes; no one has told you otherwise. Look at the bunk bed structures. There are 6 packs of beer, loose mattresses, and broken mobile phones scattered around the edges of the room. Remember, these broken mobile phones are worth more than your functioning one. Walk through a doorway connecting the two large rooms. Look at the pier structures overhead. This room’s floor does not have a white carpet to remove your shoes for. Leave the space to wait three and a half hours for the show to begin.",
+      "role": "",
+      "html": "<p>Follow the brown road signs to a live event at The Gallery. Arrive early. The space is available to look around before the four hour long ‘durational’ ‘live work’ begins. The floor is lined with a white carpet. It is already dirty. Do not take off your shoes; no one has told you otherwise. Look at the bunk bed structures. There are 6 packs of beer, loose mattresses, and broken mobile phones scattered around the edges of the room. Remember, these broken mobile phones are worth more than your functioning one. Walk through a doorway connecting the two large rooms. Look at the pier structures overhead. This room’s floor does not have a white carpet to remove your shoes for. Leave the space to wait three and a half hours for the show to begin.</p>"
+    },
+    {
+      "key": "n17",
+      "kind": "Text",
+      "text": "Please purchase a ticket to see the work. Have a member of staff check your ticket before re-entering. Get a drink. This is an evening event; a bar is expected. The bar is surrounded by a fence in the hallway. Please approach the bar. A sign tells you “you may not take drinks outside the bar area”. The gallery does not want drinks being spilt on the white carpet. Don’t get a drink yet, you may miss something. This seems like a counter-productive system for a bar. Perhaps it is only there because it is what is expected from them for an event taking place in the evening. Enter the space. Nothing is happening yet. View the show again while you wait but this time with a room full of people. Please wait and look at your phone. “No signal” says your phone. Look at the bunk bed structures. Watch others look at their phones. Some trendy young people are vaping and looking at their phones. You’re a trendy young person, are you allowed to vape? You weren’t provided with an e-cigarette, so you do not. These same trendy young people move confidently through the space, moving straight from a to b with little regard for anyone in their path, giving no acknowledgement to any other members of the crowd. Rude. Please walk confidently in a straight line. You are asked to stop. You are not a delegated performer and are not permitted to use the space in the same way.³",
+      "role": "",
+      "html": "<p>Please purchase a ticket to see the work. Have a member of staff check your ticket before re-entering. Get a drink. This is an evening event; a bar is expected. The bar is surrounded by a fence in the hallway. Please approach the bar. A sign tells you “you may not take drinks outside the bar area”. The gallery does not want drinks being spilt on the white carpet. Don’t get a drink yet, you may miss something. This seems like a counter-productive system for a bar. Perhaps it is only there because it is what is expected from them for an event taking place in the evening. Enter the space. Nothing is happening yet. View the show again while you wait but this time with a room full of people. Please wait and look at your phone. “No signal” says your phone. Look at the bunk bed structures. Watch others look at their phones. Some trendy young people are vaping and looking at their phones. You’re a trendy young person, are you allowed to vape? You weren’t provided with an e-cigarette, so you do not. These same trendy young people move confidently through the space, moving straight from a to b with little regard for anyone in their path, giving no acknowledgement to any other members of the crowd. Rude. Please walk confidently in a straight line. You are asked to stop. You are not a delegated performer and are not permitted to use the space in the same way.³</p>"
+    },
+    {
+      "key": "n18",
+      "kind": "Text",
+      "text": "Watch a delegated performer walk through the doorway between rooms. Something is about to happen. Please follow. A member of staff stops you from using the same doorway, you are to go around via the hallway where the bar is located. Exit the room, walk straight past the bar and into the other room where two people start to perform dance-esque choreographed wrestling, mirroring each other’s movements. Please form a crowd to surround this activity. You arrived too late and are at the back of the crowd. You can only see what’s happening through the phones of people filming. In reference to this mirroring of the use of phones with the delegated performers and the audience, the artist states in an interview “I really didn’t want this to happen”, “But I set myself up for it.” (Imhof, 2019). The wrestling already demonstrates that the artist sees significance in mirroring so it seems that to elicit a response in your audience that mirrors the delegated performers actions should be considered a success. The artist is fighting your presence’s impact despite it seemingly working towards their intentions for the work. The artist likely considers your actions and those of the rest of the audience to be undelegated, not a part of their performance. Yet the audience’s actions are what creates the screen for you to watch the artist’s work. The dance is finished. Disperse and go back to waiting for something else to happen.",
+      "role": "",
+      "html": "<p>Watch a delegated performer walk through the doorway between rooms. Something is about to happen. Please follow. A member of staff stops you from using the same doorway, you are to go around via the hallway where the bar is located. Exit the room, walk straight past the bar and into the other room where two people start to perform dance-esque choreographed wrestling, mirroring each other’s movements. Please form a crowd to surround this activity. You arrived too late and are at the back of the crowd. You can only see what’s happening through the phones of people filming. In reference to this mirroring of the use of phones with the delegated performers and the audience, the artist states in an interview “I really didn’t want this to happen”, “But I set myself up for it.” (Imhof, 2019). The wrestling already demonstrates that the artist sees significance in mirroring so it seems that to elicit a response in your audience that mirrors the delegated performers actions should be considered a success. The artist is fighting your presence’s impact despite it seemingly working towards their intentions for the work. The artist likely considers your actions and those of the rest of the audience to be undelegated, not a part of their performance. Yet the audience’s actions are what creates the screen for you to watch the artist’s work. The dance is finished. Disperse and go back to waiting for something else to happen.</p>"
+    },
+    {
+      "key": "n19",
+      "kind": "Text",
+      "text": "Wish you had a drink in your hand while you wait for the next thing to happen. The 6 packs of beer scattered at the edges of the room taunt you. Watch as a delegated performer picks up and pours an entire can onto the already dirty carpet. Please question the existence of the fenced-off bar area. It creates a divide between the delegated performers actions being intentional and wanted and your actions as an undelegated performer being incidental and unwanted. If you were to spill beer it would be an accident to be cleared up, so this situation is avoided. Since the carpet is already dirty and they are actively making it dirtier, they do not care about preserving the state of the carpet. The fenced-off bar area must exist to create this divide since it seems to serve no other purpose. It facilitates the hierarchy of the relationship between delegated and undelegated performers. The wall text mentions nothing of this but of course, that would ruin the whole point. The fenced-off bar area provides you with two options. To not be in the fenced-off bar area, left without a drink, waiting for long periods for something to happen with nothing to do and no phone signal. Or, to be in the fenced-off bar area, removed from the very thing you are waiting for. You decide that the former is the better option here. With nothing else to do, you are left with no option but to engage with the work.",
+      "role": "",
+      "html": "<p>Wish you had a drink in your hand while you wait for the next thing to happen. The 6 packs of beer scattered at the edges of the room taunt you. Watch as a delegated performer picks up and pours an entire can onto the already dirty carpet. Please question the existence of the fenced-off bar area. It creates a divide between the delegated performers actions being intentional and wanted and your actions as an undelegated performer being incidental and unwanted. If you were to spill beer it would be an accident to be cleared up, so this situation is avoided. Since the carpet is already dirty and they are actively making it dirtier, they do not care about preserving the state of the carpet. The fenced-off bar area must exist to create this divide since it seems to serve no other purpose. It facilitates the hierarchy of the relationship between delegated and undelegated performers. The wall text mentions nothing of this but of course, that would ruin the whole point. The fenced-off bar area provides you with two options. To not be in the fenced-off bar area, left without a drink, waiting for long periods for something to happen with nothing to do and no phone signal. Or, to be in the fenced-off bar area, removed from the very thing you are waiting for. You decide that the former is the better option here. With nothing else to do, you are left with no option but to engage with the work.</p>"
+    },
+    {
+      "key": "n20",
+      "kind": "Text",
+      "text": "Two delegated performers start to climb the ladders to the pier structures. Please get yourself in a suitable position to see what is happening on this higher platform. Two more delegated performers come and place the other two on their shoulders. They walk side by side in a straight line across the room. Become a part of the forming crowd and follow. The delegated performers turn around and walk back across their same path. Follow. They turn around and walk back across their same path again. Stop following; they will only return. Watch and wait for them to return past you. As a constantly moving mass, you greatly outnumber the delegated performers. The subject of the piece shifts from the delegated performers to the dominating flow of the crowd (undelegated performers). Slowly, the crowd stops following up and down and forms an isle for the delegated performers to move through. Now they cannot stray from the expected path even if they wanted to. Your position is safe as being a good spot to watch. This time instead of returning down their path, they continue straight to the doorway that undelegated performers are not permitted to use. The crowd disperses and loses its power.",
+      "role": "",
+      "html": "<p>Two delegated performers start to climb the ladders to the pier structures. Please get yourself in a suitable position to see what is happening on this higher platform. Two more delegated performers come and place the other two on their shoulders. They walk side by side in a straight line across the room. Become a part of the forming crowd and follow. The delegated performers turn around and walk back across their same path. Follow. They turn around and walk back across their same path again. Stop following; they will only return. Watch and wait for them to return past you. As a constantly moving mass, you greatly outnumber the delegated performers. The subject of the piece shifts from the delegated performers to the dominating flow of the crowd (undelegated performers). Slowly, the crowd stops following up and down and forms an isle for the delegated performers to move through. Now they cannot stray from the expected path even if they wanted to. Your position is safe as being a good spot to watch. This time instead of returning down their path, they continue straight to the doorway that undelegated performers are not permitted to use. The crowd disperses and loses its power.</p>"
+    },
+    {
+      "key": "n21",
+      "kind": "Text",
+      "text": "Your legs hurt from standing. The delegated performers lay on mattresses. The mattresses aren’t for you. The delegated performers are better treated than you are. They are getting paid to lay on the mattresses while you are paying to watch. The performance allows the delegated performers to do the very things you’re not permitted to. Just as the artist was permitted to climb on the structure where you weren’t. Alongside your desire to sit, you remain unacknowledged by the delegated performers.",
+      "role": "",
+      "html": "<p>Your legs hurt from standing. The delegated performers lay on mattresses. The mattresses aren’t for you. The delegated performers are better treated than you are. They are getting paid to lay on the mattresses while you are paying to watch. The performance allows the delegated performers to do the very things you’re not permitted to. Just as the artist was permitted to climb on the structure where you weren’t. Alongside your desire to sit, you remain unacknowledged by the delegated performers.</p>"
+    },
+    {
+      "key": "n22",
+      "kind": "Text",
+      "text": "A woman in the crowd is surrounded by an entourage of people wearing all black and earpieces. Despite the bad signal, she is also looking at her phone. A big phone. A tablet. This identifies her as probably the artist. She is also performing. Please form a crowd to watch. Look over her shoulder at her screen. She is directing the other performers via messages on their phones. The artist is performing the role of director, acting on the same stage as her delegated performers, on the same stage as you.",
+      "role": "",
+      "html": "<p>A woman in the crowd is surrounded by an entourage of people wearing all black and earpieces. Despite the bad signal, she is also looking at her phone. A big phone. A tablet. This identifies her as probably the artist. She is also performing. Please form a crowd to watch. Look over her shoulder at her screen. She is directing the other performers via messages on their phones. The artist is performing the role of director, acting on the same stage as her delegated performers, on the same stage as you.</p>"
+    },
+    {
+      "key": "n23",
+      "kind": "Text",
+      "text": "Please watch a man confront the artist. Remain too far away to hear what is being said. You do not wish to be implicated. Perhaps he was upset about being forced to watch the audience interact with the space in ways he cannot. Security, from within the artist’s entourage, attempt to move him on. He takes a photo of their faces on his phone. They take a photo of his face on their phones. One day they will look back on these photos and remember this moment. He already knew their security protocol to take a photo. Conclude that he must also be performing. As with the other performers you are unacknowledged by her and the man. Not only are you being unacknowledged by the delegated performers and the artist, but also the other audience members. Remain the only member of the crowd while others watch the trendy young people. The artist and her entourage are not officially performing but are very clearly visible as the director of the work and her staff. Their black clothes are there to make them distinct, but not as people to be viewed. Their clothing acts as a sign that says “please ignore us while we run the show that you are watching”.",
+      "role": "",
+      "html": "<p>Please watch a man confront the artist. Remain too far away to hear what is being said. You do not wish to be implicated. Perhaps he was upset about being forced to watch the audience interact with the space in ways he cannot. Security, from within the artist’s entourage, attempt to move him on. He takes a photo of their faces on his phone. They take a photo of his face on their phones. One day they will look back on these photos and remember this moment. He already knew their security protocol to take a photo. Conclude that he must also be performing. As with the other performers you are unacknowledged by her and the man. Not only are you being unacknowledged by the delegated performers and the artist, but also the other audience members. Remain the only member of the crowd while others watch the trendy young people. The artist and her entourage are not officially performing but are very clearly visible as the director of the work and her staff. Their black clothes are there to make them distinct, but not as people to be viewed. Their clothing acts as a sign that says “please ignore us while we run the show that you are watching”.</p>"
+    },
+    {
+      "key": "n24",
+      "kind": "Text",
+      "text": "Nothing has happened in this room for a while now. Move from this room to the other via the hallway with the fenced-off drinking area. See the caged drinkers, anxiously downing their drinks to minimize the time spent potentially missing performances. Decide to join them, with confidence that by doing so, you’re actively engaging in the work the way it’s supposed to be. Approach the bar, get a drink, and take a seat on a crowded bench. Realize just how much you needed to sit down. Get out your glasses and book to read while you finish your drink. Open ‘Inside the White Cube’ by Brian O’Doherty to page 15.",
+      "role": "",
+      "html": "<p>Nothing has happened in this room for a while now. Move from this room to the other via the hallway with the fenced-off drinking area. See the caged drinkers, anxiously downing their drinks to minimize the time spent potentially missing performances. Decide to join them, with confidence that by doing so, you’re actively engaging in the work the way it’s supposed to be. Approach the bar, get a drink, and take a seat on a crowded bench. Realize just how much you needed to sit down. Get out your glasses and book to read while you finish your drink. Open ‘Inside the White Cube’ by Brian O’Doherty to page 15.</p>"
+    },
+    {
+      "key": "n25",
+      "kind": "Text",
+      "text": "“Indeed the presence of that odd piece of furniture, your own body, seems superfluous, an intrusion. The space offers the thought that while eyes and minds are welcome, the space-occupying bodies are not — or are tolerated only as kinesthetic mannequins for further study. This cartesian paradox is reinforced by one of the icons of our visual culture: the instillation shot, sans figures. Here at last the spectator, oneself, is eliminated. You are there without being there” (1999).",
+      "role": "",
+      "html": "<p>“Indeed the presence of that odd piece of furniture, your own body, seems superfluous, an intrusion. The space offers the thought that while eyes and minds are welcome, the space-occupying bodies are not — or are tolerated only as kinesthetic mannequins for further study. This cartesian paradox is reinforced by one of the icons of our visual culture: the instillation shot, sans figures. Here at last the spectator, oneself, is eliminated. You are there without being there” (1999).</p>"
+    },
+    {
+      "key": "n26",
+      "kind": "Text",
+      "text": "Identify with the text. You have been made to feel like an odd piece of furniture. He goes on to make a distinction between ’The Eye’ and ‘The Spectator’. ‘The Spectator’ being described as a body who blindly and obediently views art and ‘The Eye’ as someone who views art critically, sans figures, from the perspective of the installation shot. You are a spectator and you have an eye, and your eye is able to see your own and other’s bodies in the space. You view the odd pieces of furniture critically, with figures. But the expectation on you is to view the work from ‘The Eye’s’ perspective. Despite overwhelming outweighing them, You’re expected to ignore all the performing bodies in the room (including your own), besides the artist’s delegated performers. The gallery’s documentation doesn’t need to eliminate the spectator, Brian already makes it clear that these bodies are foreign to the work and are to be ignored.⁴",
+      "role": "",
+      "html": "<p>Identify with the text. You have been made to feel like an odd piece of furniture. He goes on to make a distinction between ’The Eye’ and ‘The Spectator’. ‘The Spectator’ being described as a body who blindly and obediently views art and ‘The Eye’ as someone who views art critically, sans figures, from the perspective of the installation shot. You are a spectator and you have an eye, and your eye is able to see your own and other’s bodies in the space. You view the odd pieces of furniture critically, with figures. But the expectation on you is to view the work from ‘The Eye’s’ perspective. Despite overwhelming outweighing them, You’re expected to ignore all the performing bodies in the room (including your own), besides the artist’s delegated performers. The gallery’s documentation doesn’t need to eliminate the spectator, Brian already makes it clear that these bodies are foreign to the work and are to be ignored.⁴</p>"
+    },
+    {
+      "key": "n27",
+      "kind": "Text",
+      "text": "Notice a third room that is accessible through a long queue in the hallway. Don’t join the queue. Ignore that the third room exists, you feel as if your existence is being ignored too.",
+      "role": "",
+      "html": "<p>Notice a third room that is accessible through a long queue in the hallway. Don’t join the queue. Ignore that the third room exists, you feel as if your existence is being ignored too.</p>"
+    },
+    {
+      "key": "n28",
+      "kind": "Text",
+      "text": "Someone is laying on a bunk bed with a bag of sugar. You are certain that this person is a delegated performer since you do not feel permitted to do the same. The raised structure puts them on a stage to be viewed more clearly. A large crowd hasn’t formed yet, stand in a prime spot to view. Watch as the bag of sugar is poured over someone’s head below. Feel empathetic, this would’ve ruined your day had that happened to you. The person below continues on their phone. Don’t feel empathetic. This person is clearly also a delegated performer.",
+      "role": "",
+      "html": "<p>Someone is laying on a bunk bed with a bag of sugar. You are certain that this person is a delegated performer since you do not feel permitted to do the same. The raised structure puts them on a stage to be viewed more clearly. A large crowd hasn’t formed yet, stand in a prime spot to view. Watch as the bag of sugar is poured over someone’s head below. Feel empathetic, this would’ve ruined your day had that happened to you. The person below continues on their phone. Don’t feel empathetic. This person is clearly also a delegated performer.</p>"
+    },
+    {
+      "key": "n29",
+      "kind": "Text",
+      "text": "A young trendy person moves confidently, walking right in front of you, with little regard for you being in their path. Rude. You had a good spot. They lean into you. Do not back down. This is your spot. Frankly, it is ridiculous that they wish to stand exactly where you are, there are plenty of spaces to stand available. Push back into them. Get pushed back more. Push again harder. The person turns around, gets out their phone, takes a photo of your face and sends it on a group chat. Smile for the camera. People are looking disapprovingly; they are not on your side. Do not notice that this person is also clearly a delegated performer, instead realize that you left your glasses at the fenced-off bar area. Leave this rude person to go look for them. Step over people sat cross-legged on the floor to exit the room. Nobody told you that this was permitted, you would’ve joined them had you known. Ask the bar staff if they have seen a pair of glasses. They get you two cups, not much good if you’re trying to read something.",
+      "role": "",
+      "html": "<p>A young trendy person moves confidently, walking right in front of you, with little regard for you being in their path. Rude. You had a good spot. They lean into you. Do not back down. This is your spot. Frankly, it is ridiculous that they wish to stand exactly where you are, there are plenty of spaces to stand available. Push back into them. Get pushed back more. Push again harder. The person turns around, gets out their phone, takes a photo of your face and sends it on a group chat. Smile for the camera. People are looking disapprovingly; they are not on your side. Do not notice that this person is also clearly a delegated performer, instead realize that you left your glasses at the fenced-off bar area. Leave this rude person to go look for them. Step over people sat cross-legged on the floor to exit the room. Nobody told you that this was permitted, you would’ve joined them had you known. Ask the bar staff if they have seen a pair of glasses. They get you two cups, not much good if you’re trying to read something.</p>"
+    },
+    {
+      "key": "n30",
+      "kind": "Text",
+      "text": "While you continue to look for your glasses, you make the connection that the rude person also seemed to know the security protocol. They must also be a delegated performer. In addition to playing the role of their own identities as trendy young adults, they have also been delegated a less familiar role of their own security. Only by treating the delegated performer as not performing are you granted acknowledgement from them. You become on a level status, with others viewing the both of you.",
+      "role": "",
+      "html": "<p>While you continue to look for your glasses, you make the connection that the rude person also seemed to know the security protocol. They must also be a delegated performer. In addition to playing the role of their own identities as trendy young adults, they have also been delegated a less familiar role of their own security. Only by treating the delegated performer as not performing are you granted acknowledgement from them. You become on a level status, with others viewing the both of you.</p>"
+    },
+    {
+      "key": "n31",
+      "kind": "Text",
+      "text": "After finding your glasses, choose not to re-enter the two rooms. Re-evaluate the queue to the third room. It is long and moving slowly. Peer over shoulders to try to see in. Conclude that it is not worth the wait. Leave the show early. Perhaps the competitiveness to see work will subside as the show goes on, but you will never know. The delegated performers might even start doing something more drastic like setting things on fire or taking off their clothes.",
+      "role": "",
+      "html": "<p>After finding your glasses, choose not to re-enter the two rooms. Re-evaluate the queue to the third room. It is long and moving slowly. Peer over shoulders to try to see in. Conclude that it is not worth the wait. Leave the show early. Perhaps the competitiveness to see work will subside as the show goes on, but you will never know. The delegated performers might even start doing something more drastic like setting things on fire or taking off their clothes.</p>"
+    },
+    {
+      "key": "n32",
+      "kind": "Image",
+      "imageUrl": "/media/shoes/13.webp",
+      "alt": "A performer with a burning object in a darkened gallery",
+      "ratio": "0.7511574074074074"
+    },
+    {
+      "key": "n33",
+      "kind": "Text",
+      "text": "(Turner, 2019) Anne Imhof: Sex",
+      "role": "caption",
+      "html": "<span>(Turner, 2019) Anne Imhof: Sex</span>"
+    },
+    {
+      "key": "n34",
+      "kind": "Image",
+      "imageUrl": "/media/shoes/14.webp",
+      "alt": "A visitor inside a translucent tunnel",
+      "ratio": "1.497116493656286"
+    },
+    {
+      "key": "n35",
+      "kind": "Text",
+      "text": "(Plastique Fantastique, 2019) Plastique Fantastique: Blurry Venice",
+      "role": "caption",
+      "html": "<span>(Plastique Fantastique, 2019) Plastique Fantastique: Blurry Venice</span>"
+    },
+    {
+      "key": "n36",
+      "kind": "Text",
+      "text": "Follow the brown road signs to The Gallery. Join a long queue that is outside in the middle of the summer in Italy. The queue is provided with no shade. You do not know what you are queueing for but the presence of one suggests it’s worth waiting for. Perhaps every member of the queue thought the same thing. No one knows what they’re waiting for. Please decide if the wait is worth is. The queue moves forward by a large chunk. Walk forwards to fill the gap. Look over the shoulders of the people in front. A sign hiding inside the door window says “8 people admitted at a time”. This doesn’t appear to be a one in one out situation, however. You’re waiting for eight people to leave from an exit you cannot see. Count the people in front of you. thirteen. Run out of water. You need to sit down. Consider leaving. You’ve waited this long; you may as well continue. Look at the other seven people you will enter with. Are these the people you want to go in with? Up front, a couple people have seemingly returned from the toilet. You are now fifteenth in the queue. Do not say anything. This was an arrangement made before you were even aware of the queue. Your position remains the same. You will be in the second group of eight admitted. Hope that nobody else will ‘return from the toilet’, two more and you will be demoted to the third group.",
+      "role": "",
+      "html": "<p>Follow the brown road signs to The Gallery. Join a long queue that is outside in the middle of the summer in Italy. The queue is provided with no shade. You do not know what you are queueing for but the presence of one suggests it’s worth waiting for. Perhaps every member of the queue thought the same thing. No one knows what they’re waiting for. Please decide if the wait is worth is. The queue moves forward by a large chunk. Walk forwards to fill the gap. Look over the shoulders of the people in front. A sign hiding inside the door window says “8 people admitted at a time”. This doesn’t appear to be a one in one out situation, however. You’re waiting for eight people to leave from an exit you cannot see. Count the people in front of you. thirteen. Run out of water. You need to sit down. Consider leaving. You’ve waited this long; you may as well continue. Look at the other seven people you will enter with. Are these the people you want to go in with? Up front, a couple people have seemingly returned from the toilet. You are now fifteenth in the queue. Do not say anything. This was an arrangement made before you were even aware of the queue. Your position remains the same. You will be in the second group of eight admitted. Hope that nobody else will ‘return from the toilet’, two more and you will be demoted to the third group.</p>"
+    },
+    {
+      "key": "n37",
+      "kind": "Text",
+      "text": "To pass the time reopen ‘Inside the White Cube’ but to page 55. You read about impressionisms first spectators’ difficulties being a spectator. “the spectator began to utter his first complaints: not only “what is it supposed to be?” and “what does it mean?” but...” (The page ends mid-sentence. Turn the page and skip past 5 more pages of pictures.) “...where am I supposed to stand?” (O’Doherty, 1999, p. 55 - 61). You are not yet able to ask ‘what is it supposed to be?’ or ‘what does it mean?’, your complaint is that you know exactly where you’re supposed to stand and you wish it wasn’t outside in the middle of the summer in Italy with no shade, seat, or water. The queue moves forward, you’re now second in queue. Or if you look at it another way, first in the queue alongside the other seven people. perhaps what it is supposed to be is already happening. Perhaps it is an artwork about queueing for nothing, about taking advantage of people’s willingness to join a queue and then making them want to leave with no reward for staying.⁵ No. The door opens, and you are inside a gently lit, cool room with the gentle breeze of an air conditioner. ‘The Eye’ couldn’t see the queue and doesn’t feel the temperature difference. A staff member briefs you on the work and what you are and aren’t allowed to do. Do not listen; enjoy the cool air. Everyone starts taking off their shoes, the staff member probably said, “please take off your shoes”. Take off your sandals and carry them with you, following the staff member into a plastic sheet tunnel. Water floods the room outside of the tunnel so that you’re stepping on the water without getting wet.",
+      "role": "",
+      "html": "<p>To pass the time reopen ‘Inside the White Cube’ but to page 55. You read about impressionisms first spectators’ difficulties being a spectator. “the spectator began to utter his first complaints: not only “what is it supposed to be?” and “what does it mean?” but...” (The page ends mid-sentence. Turn the page and skip past 5 more pages of pictures.) “...where am I supposed to stand?” (O’Doherty, 1999, p. 55 - 61). You are not yet able to ask ‘what is it supposed to be?’ or ‘what does it mean?’, your complaint is that you know exactly where you’re supposed to stand and you wish it wasn’t outside in the middle of the summer in Italy with no shade, seat, or water. The queue moves forward, you’re now second in queue. Or if you look at it another way, first in the queue alongside the other seven people. perhaps what it is supposed to be is already happening. Perhaps it is an artwork about queueing for nothing, about taking advantage of people’s willingness to join a queue and then making them want to leave with no reward for staying.⁵ No. The door opens, and you are inside a gently lit, cool room with the gentle breeze of an air conditioner. ‘The Eye’ couldn’t see the queue and doesn’t feel the temperature difference. A staff member briefs you on the work and what you are and aren’t allowed to do. Do not listen; enjoy the cool air. Everyone starts taking off their shoes, the staff member probably said, “please take off your shoes”. Take off your sandals and carry them with you, following the staff member into a plastic sheet tunnel. Water floods the room outside of the tunnel so that you’re stepping on the water without getting wet.</p>"
+    },
+    {
+      "key": "n38",
+      "kind": "Text",
+      "text": "The cool water surrounding your feet makes the wait rewarding. The wait exists in order to make the cool water surrounding your feet a rewarding experience. The artist makes the weather hot in order to make you want to feel cool and keeps you in that heat for as long as possible before granting you admission. You like the artwork. You are bribed by the conditions of the artwork.",
+      "role": "",
+      "html": "<p>The cool water surrounding your feet makes the wait rewarding. The wait exists in order to make the cool water surrounding your feet a rewarding experience. The artist makes the weather hot in order to make you want to feel cool and keeps you in that heat for as long as possible before granting you admission. You like the artwork. You are bribed by the conditions of the artwork.</p>"
+    },
+    {
+      "key": "n39",
+      "kind": "Text",
+      "text": "Despite the no-shoes rule, there is evidence of puncture repair in the plastic. Someone hadn’t cut their toenails in a while. Look at your feet. You haven’t cut your toenails in a while. Tread carefully, you do not wish to be the subject of such an incident. Or perhaps you do. The cold water around your feet sounds very appealing. Contemplate if it is worth the risk and press your toenails down into the plastic. Your toenails have no effect. They’re not sharp enough. Approach the exit of the tunnel and notice figures behind the plastic, this is where you will be led next. Exit the tunnel. The staff member says thank you and gestures for you to leave. Say thank you reluctantly in return; not because you’re not appreciative, but because you are not ready to leave. You want to be behind the plastic, with your feet in the cold water. Put on your sandals and step outside into the hot air. You are concerned you missed out on a portion of the show. Look back at the queue waiting to go in and consider waiting a second time. Think back to any pathways you may not have taken; it was one linear tunnel. You took all the pathways. One. Don’t queue again.",
+      "role": "",
+      "html": "<p>Despite the no-shoes rule, there is evidence of puncture repair in the plastic. Someone hadn’t cut their toenails in a while. Look at your feet. You haven’t cut your toenails in a while. Tread carefully, you do not wish to be the subject of such an incident. Or perhaps you do. The cold water around your feet sounds very appealing. Contemplate if it is worth the risk and press your toenails down into the plastic. Your toenails have no effect. They’re not sharp enough. Approach the exit of the tunnel and notice figures behind the plastic, this is where you will be led next. Exit the tunnel. The staff member says thank you and gestures for you to leave. Say thank you reluctantly in return; not because you’re not appreciative, but because you are not ready to leave. You want to be behind the plastic, with your feet in the cold water. Put on your sandals and step outside into the hot air. You are concerned you missed out on a portion of the show. Look back at the queue waiting to go in and consider waiting a second time. Think back to any pathways you may not have taken; it was one linear tunnel. You took all the pathways. One. Don’t queue again.</p>"
+    },
+    {
+      "key": "n40",
+      "kind": "Image",
+      "imageUrl": "/media/shoes/16.webp",
+      "alt": "A visitor reflected in the mirrored floor of a chapel",
+      "ratio": "1.810320781032078"
+    },
+    {
+      "key": "n41",
+      "kind": "Text",
+      "text": "(Yorkshire Sculpture Park, 2019) Kimsooja: To Breathe",
+      "role": "caption",
+      "html": "<span>(Yorkshire Sculpture Park, 2019) Kimsooja: To Breathe</span>"
+    },
+    {
+      "key": "n42",
+      "kind": "Text",
+      "text": "Follow the brown road signs to The Gallery. This time the gallery is an old chapel in Yorkshire. Join a queue crammed in the doorway to avoid the rain. You see a mirrored floor to the chapel interior with rainbows diffracted across the space from the windows. Someone is breathing over the speakers. A sign tells you about the work while you wait. It is described as ‘a site of communal contemplation for all who encounter it’, ‘exploring meditative qualities of space’. The people in front of you are chatting loudly; clearly, they hadn’t listened to the sign. Or perhaps they have read something that you haven’t and understand the work in a way that you don’t. Read about the work online while you wait. “Please note that the queue will be outside the building, so please be prepared for all weather conditions.” (Yorkshire Sculpture Park, 2019). This would’ve been useful to have read before already being in the queue. At least you’re not stood in the heat anymore and are lucky enough to be sheltered from the rain. Be aware you are a captive audience, stay in the exhibition or accept that you will be cold and wet. Hidden at the bottom of the page you read “Photography is allowed, but please respect and be mindful of other people’s privacy at all times.” (Yorkshire Sculpture Park, 2019). You had no intention of taking photos, especially ones that don’t respect others privacy. The fact that this weirdly vague request is there at all makes it read as a warning. It suggests people have been taking disrespectful photographs.",
+      "role": "",
+      "html": "<p>Follow the brown road signs to The Gallery. This time the gallery is an old chapel in Yorkshire. Join a queue crammed in the doorway to avoid the rain. You see a mirrored floor to the chapel interior with rainbows diffracted across the space from the windows. Someone is breathing over the speakers. A sign tells you about the work while you wait. It is described as ‘a site of communal contemplation for all who encounter it’, ‘exploring meditative qualities of space’. The people in front of you are chatting loudly; clearly, they hadn’t listened to the sign. Or perhaps they have read something that you haven’t and understand the work in a way that you don’t. Read about the work online while you wait. “Please note that the queue will be outside the building, so please be prepared for all weather conditions.” (Yorkshire Sculpture Park, 2019). This would’ve been useful to have read before already being in the queue. At least you’re not stood in the heat anymore and are lucky enough to be sheltered from the rain. Be aware you are a captive audience, stay in the exhibition or accept that you will be cold and wet. Hidden at the bottom of the page you read “Photography is allowed, but please respect and be mindful of other people’s privacy at all times.” (Yorkshire Sculpture Park, 2019). You had no intention of taking photos, especially ones that don’t respect others privacy. The fact that this weirdly vague request is there at all makes it read as a warning. It suggests people have been taking disrespectful photographs.</p>"
+    },
+    {
+      "key": "n43",
+      "kind": "Text",
+      "text": "You are not able to enter until the last member of the previous group exits. People leave sporadically one by one. Please wait for the last person to exit. They seemingly do not feel the pressure to leave from those waiting. The last person exits, and a staff member gestures for you to enter. You are asked to take off your shoes. Sit on the bench in the designated taking off shoes area. While you untie your laces, a staff member tells you about the work and informs you that if you are to take off your shoes to find yourself barefoot, you are to put on elasticated shoe covers. This is to avoid marking the glass with sweaty feet. Another staff member is wearing mop shoes. They scoot their feet around the mirrored floor, removing the marks made by wet feet before you. The rain renders the shoe covers ineffective. Nobody claps when they finish cleaning; perhaps the performance is not finished yet. ‘The Eye’s’ attention was elsewhere. They were being forced to look at the room containing the artwork. Through the lens of the mirrored flooring, the ceiling suddenly becomes visible to ‘The Eye’.",
+      "role": "",
+      "html": "<p>You are not able to enter until the last member of the previous group exits. People leave sporadically one by one. Please wait for the last person to exit. They seemingly do not feel the pressure to leave from those waiting. The last person exits, and a staff member gestures for you to enter. You are asked to take off your shoes. Sit on the bench in the designated taking off shoes area. While you untie your laces, a staff member tells you about the work and informs you that if you are to take off your shoes to find yourself barefoot, you are to put on elasticated shoe covers. This is to avoid marking the glass with sweaty feet. Another staff member is wearing mop shoes. They scoot their feet around the mirrored floor, removing the marks made by wet feet before you. The rain renders the shoe covers ineffective. Nobody claps when they finish cleaning; perhaps the performance is not finished yet. ‘The Eye’s’ attention was elsewhere. They were being forced to look at the room containing the artwork. Through the lens of the mirrored flooring, the ceiling suddenly becomes visible to ‘The Eye’.</p>"
+    },
+    {
+      "key": "n44",
+      "kind": "Text",
+      "text": "After finally being able to sit down, stand up reluctantly and leave your shoes in the carpeted shoe area under the bench. Walk onto the mirrored floor, being sure not to step on the freshly made wet footmarks. People are (or at least behave) quiet and contemplative because they are told that is what is expected from them. You would be viewing the work incorrectly if you were to behave in any other way. Look at other’s bodies from underneath and realize that your body is being viewed the same way. Feel too conscious of people being able to see up your skirt to behave quiet and contemplative. You are viewing the work incorrectly. The staff’s briefing mentioned no warning of the new angle your body can be viewed from. Realize that the online request to respect others privacy was referring to exactly this. That vague warning wouldn’t have been enough to stop you wearing a skirt even if you had read it before leaving your house. Walk back to the designated shoe taking on and off area, leaving wet footprints for the staff member to clean for the next group as you go. Take your time putting on your shoes, as soon as you have you will have to step back out into the weather you have not prepared for.",
+      "role": "",
+      "html": "<p>After finally being able to sit down, stand up reluctantly and leave your shoes in the carpeted shoe area under the bench. Walk onto the mirrored floor, being sure not to step on the freshly made wet footmarks. People are (or at least behave) quiet and contemplative because they are told that is what is expected from them. You would be viewing the work incorrectly if you were to behave in any other way. Look at other’s bodies from underneath and realize that your body is being viewed the same way. Feel too conscious of people being able to see up your skirt to behave quiet and contemplative. You are viewing the work incorrectly. The staff’s briefing mentioned no warning of the new angle your body can be viewed from. Realize that the online request to respect others privacy was referring to exactly this. That vague warning wouldn’t have been enough to stop you wearing a skirt even if you had read it before leaving your house. Walk back to the designated shoe taking on and off area, leaving wet footprints for the staff member to clean for the next group as you go. Take your time putting on your shoes, as soon as you have you will have to step back out into the weather you have not prepared for.</p>"
+    },
+    {
+      "key": "n45",
+      "kind": "Image",
+      "imageUrl": "/media/shoes/18.webp",
+      "alt": "Blue mop covers worn over yellow shoes",
+      "ratio": "1.812849162011173"
+    },
+    {
+      "key": "n46",
+      "kind": "Text",
+      "text": "(StaiBC, 2014) Mop shoes",
+      "role": "caption",
+      "html": "<span>(StaiBC, 2014) Mop shoes</span>"
+    },
+    {
+      "key": "n47",
+      "kind": "Image",
+      "imageUrl": "/media/shoes/19.webp",
+      "alt": "People queue on the steps of the British Pavilion",
+      "ratio": "0.8194444444444444"
+    },
+    {
+      "key": "n48",
+      "kind": "Text",
+      "text": "(tottenhamartclasses, 2019) British Pavilion",
+      "role": "caption",
+      "html": "<span>(tottenhamartclasses, 2019) British Pavilion</span>"
+    },
+    {
+      "key": "n49",
+      "kind": "Image",
+      "imageUrl": "/media/shoes/20.webp",
+      "alt": "A sculptural figure wearing a green dress in the British Pavilion",
+      "ratio": "0.828334396936822"
+    },
+    {
+      "key": "n50",
+      "kind": "Text",
+      "text": "(sgadvisory, 2019) Cathy Wilkes: British Pavilion",
+      "role": "caption",
+      "html": "<span>(sgadvisory, 2019) Cathy Wilkes: British Pavilion</span>"
+    },
+    {
+      "key": "n51",
+      "kind": "Text",
+      "text": "Follow the brown road signs to the bottom of the steps to The Gallery representing Britain in the Venice Biennale. Climb the steps to the top and enter. You are stopped. A staff member informs you that there is a limit to the people admitted at once. A queue starts to form down the stairs behind you. Be glad that you do not have to queue so long this time after the previous 3 events of waiting. As soon as one person leaves you are permitted to enter. For a place that is at full capacity, the room is very empty. There are only a couple other people in the room besides you and a couple of staff members. Because of the few people for the staff to watch over, you feel you’re being heavily observed. Become very aware of your own viewership. Your viewership is being viewed. This being representative of Britain, you’re expected to behave politely, else be judged silently. Move consciously through the room, being careful to look at each piece for an appropriate amount of time. Try to find a part of the work to look closely at, that you feel no one else has. “Wow, this person really knows their art’ the staff must think. You have made your way around the whole room. Go back to give a superficial second look at a particular thing before moving on to the next room. You find that each subsequent room has at least one staff member watching over you. Whether or not you’re really interested in the work, you must keep up the act that you are. You’re caught between moving slowly to show an apparent interest and rushing, knowing that there are people waiting outside for you to leave. You are expected to behave politely in two contradictory ways. Fiona Bradley (on the selection team for Britain’s representative) said: “Venice is a very noisy place, a very visually noisy place, and I think with Cathy Wilkes in the British Pavilion we might get a moment of stillness and of quietness which will speak very loudly.” (2019). The limit of people allowed in at one time is a conscious decision as an attempt to preserve the stillness and quietness of the space. This is at the cost of those behind you having to wait outside in the heat for you to leave, and at the cost of you feeling pressured to leave quickly because of this.",
+      "role": "",
+      "html": "<p>Follow the brown road signs to the bottom of the steps to The Gallery representing Britain in the Venice Biennale. Climb the steps to the top and enter. You are stopped. A staff member informs you that there is a limit to the people admitted at once. A queue starts to form down the stairs behind you. Be glad that you do not have to queue so long this time after the previous 3 events of waiting. As soon as one person leaves you are permitted to enter. For a place that is at full capacity, the room is very empty. There are only a couple other people in the room besides you and a couple of staff members. Because of the few people for the staff to watch over, you feel you’re being heavily observed. Become very aware of your own viewership. Your viewership is being viewed. This being representative of Britain, you’re expected to behave politely, else be judged silently. Move consciously through the room, being careful to look at each piece for an appropriate amount of time. Try to find a part of the work to look closely at, that you feel no one else has. “Wow, this person really knows their art’ the staff must think. You have made your way around the whole room. Go back to give a superficial second look at a particular thing before moving on to the next room. You find that each subsequent room has at least one staff member watching over you. Whether or not you’re really interested in the work, you must keep up the act that you are. You’re caught between moving slowly to show an apparent interest and rushing, knowing that there are people waiting outside for you to leave. You are expected to behave politely in two contradictory ways. Fiona Bradley (on the selection team for Britain’s representative) said: “Venice is a very noisy place, a very visually noisy place, and I think with Cathy Wilkes in the British Pavilion we might get a moment of stillness and of quietness which will speak very loudly.” (2019). The limit of people allowed in at one time is a conscious decision as an attempt to preserve the stillness and quietness of the space. This is at the cost of those behind you having to wait outside in the heat for you to leave, and at the cost of you feeling pressured to leave quickly because of this.</p>"
+    },
+    {
+      "key": "n52",
+      "kind": "Text",
+      "text": "The staff members do not view the work from the perspective of ‘The Eye’. They are hired to watch over the artwork, viewing you is essential to their job. They have spent so much time around the work that their attention would much rather be on the new exciting thing in the room, you. The staff members perspective forces you to view the opposite of what ‘The Eye’ sees. You are putting all your attention onto the staff members viewing you while ‘The Eye’ doesn’t see they exist. If you are to become a subject to the staff members, performing for them, then should they be obligated to pay you for your time and work?",
+      "role": "",
+      "html": "<p>The staff members do not view the work from the perspective of ‘The Eye’. They are hired to watch over the artwork, viewing you is essential to their job. They have spent so much time around the work that their attention would much rather be on the new exciting thing in the room, you. The staff members perspective forces you to view the opposite of what ‘The Eye’ sees. You are putting all your attention onto the staff members viewing you while ‘The Eye’ doesn’t see they exist. If you are to become a subject to the staff members, performing for them, then should they be obligated to pay you for your time and work?</p>"
+    },
+    {
+      "key": "n53",
+      "kind": "Text",
+      "text": "Maybe the staff aren’t here to ensure you’re viewing the work correctly, but they are here to protect the work. The staff do a good job of representing Britain’s excess of CCTV, controlling people’s behaviour through having the eyes of authority on you. It requires more security; they are valuing their own work higher than others. There are significantly more staff monitoring viewers than the other countries in the Biennale represent themselves with. Giving themselves an (unwarranted) superiority. Keep your distance from the work and hurry through the rest of the show, as if to say, “do not worry I am no threat to the artwork”. Where you were once appearing interested, you are now appearing disinterested in the work. For the sake of pleasing the staff. It is hard to tell which ones are pleased. If viewers are seen appearing interested in the first rooms and disinterested in the latter, it might affect the artists own evaluation of which pieces are considered a success. Approach the final room and take a cursory look around before turning to exit the way you came.",
+      "role": "",
+      "html": "<p>Maybe the staff aren’t here to ensure you’re viewing the work correctly, but they are here to protect the work. The staff do a good job of representing Britain’s excess of CCTV, controlling people’s behaviour through having the eyes of authority on you. It requires more security; they are valuing their own work higher than others. There are significantly more staff monitoring viewers than the other countries in the Biennale represent themselves with. Giving themselves an (unwarranted) superiority. Keep your distance from the work and hurry through the rest of the show, as if to say, “do not worry I am no threat to the artwork”. Where you were once appearing interested, you are now appearing disinterested in the work. For the sake of pleasing the staff. It is hard to tell which ones are pleased. If viewers are seen appearing interested in the first rooms and disinterested in the latter, it might affect the artists own evaluation of which pieces are considered a success. Approach the final room and take a cursory look around before turning to exit the way you came.</p>"
+    },
+    {
+      "key": "n54",
+      "kind": "Image",
+      "imageUrl": "/media/shoes/23.webp",
+      "alt": "A no-touch sign in front of a black and white installation",
+      "ratio": "0.7494226327944573"
+    },
+    {
+      "key": "n55",
+      "kind": "Text",
+      "text": "(Author’s image, 2019) Chen Qi: A Place Without Whence or Whiter",
+      "role": "caption",
+      "html": "<span>(Author’s image, 2019) Chen Qi: A Place Without Whence or Whiter</span>"
+    },
+    {
+      "key": "n56",
+      "kind": "Image",
+      "imageUrl": "/media/shoes/24.webp",
+      "alt": "Installation view of the folding panels with a wave print",
+      "ratio": "1.710144927536232"
+    },
+    {
+      "key": "n57",
+      "kind": "Text",
+      "text": "(La Biennale De Venezia, 2019) Chen Qi: A Place Without Whence or Whiter",
+      "role": "caption",
+      "html": "<span>(La Biennale De Venezia, 2019) Chen Qi: A Place Without Whence or Whiter</span>"
+    },
+    {
+      "key": "n58",
+      "kind": "Text",
+      "text": "Follow the brown road signs on a long walk right to the very end of the Venice Biennale. They lead to the gallery representing the People’s Republic of China. You are drawn to a large black and white photorealistic print that hangs at an angle from the wall. A sign reads “no touching” in three different languages and provides an illustration of a hand touching in case the languages didn’t suffice. You think its bold of them to assume that you might have any desire to touch the print. Connecting across the edge of the print at the opposite angle is another large black and white photorealistic print. A sign reads “no touching” in three different languages. You have encountered this sign before and encounter it again with every couple of meters you travel. The excess of being told not to touch starts to make you want to do so. But not enough to do it.",
+      "role": "",
+      "html": "<p>Follow the brown road signs on a long walk right to the very end of the Venice Biennale. They lead to the gallery representing the People’s Republic of China. You are drawn to a large black and white photorealistic print that hangs at an angle from the wall. A sign reads “no touching” in three different languages and provides an illustration of a hand touching in case the languages didn’t suffice. You think its bold of them to assume that you might have any desire to touch the print. Connecting across the edge of the print at the opposite angle is another large black and white photorealistic print. A sign reads “no touching” in three different languages. You have encountered this sign before and encounter it again with every couple of meters you travel. The excess of being told not to touch starts to make you want to do so. But not enough to do it.</p>"
+    },
+    {
+      "key": "n59",
+      "kind": "Text",
+      "text": "None of the other exhibits in this gallery have the same treatment of ‘no touching’ signs. This gives the work status as being more valuable and worth protecting. Or perhaps is indicative of the work’s fragility. A good way to find out would be to do the thing you are not permitted to do. Touch the artwork. There are no repercussions. The work does not break, and no staff enforce the behaviour the sign is asking of. The work is not more valuable or more fragile than the other works so it must be an intentional choice by the artist. The signs create an engagement with the artwork, they encourage you to look into the work further to discover why they’re there. Any documentation you find of the work cuts out the signs, despite their prominence. The removal of the signs implies you’re expected to ignore them. Does this also give you permission to ignore their message? The signs are deliberately hidden from those who do not get to see it in person. These people are allowed to touch. They are not touching the original work, but an image of it. So, no sign is needed.",
+      "role": "",
+      "html": "<p>None of the other exhibits in this gallery have the same treatment of ‘no touching’ signs. This gives the work status as being more valuable and worth protecting. Or perhaps is indicative of the work’s fragility. A good way to find out would be to do the thing you are not permitted to do. Touch the artwork. There are no repercussions. The work does not break, and no staff enforce the behaviour the sign is asking of. The work is not more valuable or more fragile than the other works so it must be an intentional choice by the artist. The signs create an engagement with the artwork, they encourage you to look into the work further to discover why they’re there. Any documentation you find of the work cuts out the signs, despite their prominence. The removal of the signs implies you’re expected to ignore them. Does this also give you permission to ignore their message? The signs are deliberately hidden from those who do not get to see it in person. These people are allowed to touch. They are not touching the original work, but an image of it. So, no sign is needed.</p>"
+    },
+    {
+      "key": "n60",
+      "kind": "Text",
+      "text": "Assume that the first of the three languages on the sign is Mandarin. A language that you can not read. The sign is addressing people that can read this language first and foremost. Representing China, the work comments on the reputation of Chinese tourists for touching things that aren’t to be touched. The artist is being humorous, of course someone doesn’t need to be reminded so often with so many signs not to touch. Perhaps referencing the 2013 Chinese government issued ‘Guide to Civilized Tourism’, a pamphlet full of seemingly obvious tips for its citizens when abroad. Leave the show, touching each piece on your way out.",
+      "role": "",
+      "html": "<p>Assume that the first of the three languages on the sign is Mandarin. A language that you can not read. The sign is addressing people that can read this language first and foremost. Representing China, the work comments on the reputation of Chinese tourists for touching things that aren’t to be touched. The artist is being humorous, of course someone doesn’t need to be reminded so often with so many signs not to touch. Perhaps referencing the 2013 Chinese government issued ‘Guide to Civilized Tourism’, a pamphlet full of seemingly obvious tips for its citizens when abroad. Leave the show, touching each piece on your way out.</p>"
+    },
+    {
+      "key": "n61",
+      "kind": "Image",
+      "imageUrl": "/media/shoes/26.webp",
+      "alt": "A chair, ceramic dog and a sign asking visitors not to sit",
+      "ratio": "0.7494226327944573"
+    },
+    {
+      "key": "n62",
+      "kind": "Text",
+      "text": "(Author’s image, 2019) Kemang Wa Lehulere: Flaming Doors",
+      "role": "caption",
+      "html": "<span>(Author’s image, 2019) Kemang Wa Lehulere: Flaming Doors</span>"
+    },
+    {
+      "key": "n63",
+      "kind": "Image",
+      "imageUrl": "/media/shoes/27.webp",
+      "alt": "An indentation in the speaker cone embedded in the chair",
+      "ratio": "0.7494226327944573"
+    },
+    {
+      "key": "n64",
+      "kind": "Text",
+      "text": "(Author’s image, 2019) Kemang Wa Lehulere: Flaming Doors",
+      "role": "caption",
+      "html": "<span>(Author’s image, 2019) Kemang Wa Lehulere: Flaming Doors</span>"
+    },
+    {
+      "key": "n65",
+      "kind": "Image",
+      "imageUrl": "/media/shoes/28.webp",
+      "alt": "The chair faces an arrangement of speakers and ceramic dogs",
+      "ratio": "1.4988452655889146"
+    },
+    {
+      "key": "n66",
+      "kind": "Text",
+      "text": "(Haupt & Binder, 2019) Kemang Wa Lehulere: Flaming Doors",
+      "role": "caption",
+      "html": "<span>(Haupt &amp; Binder, 2019) Kemang Wa Lehulere: Flaming Doors</span>"
+    },
+    {
+      "key": "n67",
+      "kind": "Text",
+      "text": "Follow the brown road signs to The Gallery and enter a crowded room. A sign lays on the floor, out of square to the grouting. Perhaps positioned in a rush. Next to it is a chair with a speaker embedded in the seat and a small sitting porcelain German shepherd. The chair and dog face an audience of more speakers and more sitting dogs. The sign says “Non sedersi Do not sit”. There’s no ‘please’; this is not a request. Clearly, the dogs don’t understand Italian or English. There is an indentation in the centre of the speaker. An index of where someone has sat, granting you permission to do the same. Convenient, as you cannot wait to have a seat after so much waiting and standing. The very presence of the seat indicates that this is a piece of work that takes more time to view. Get yourself settled in. Now that you have committed to sitting down, you have committed to viewing the work for a longer period of time. Anyone seeing you sit down just to stand up straight away would think you’re not giving the work a chance. As with the rain, the seat creates a captive audience. Anticipate feeling the sound from the speaker. Nothing happens, it must be broken.",
+      "role": "",
+      "html": "<p>Follow the brown road signs to The Gallery and enter a crowded room. A sign lays on the floor, out of square to the grouting. Perhaps positioned in a rush. Next to it is a chair with a speaker embedded in the seat and a small sitting porcelain German shepherd. The chair and dog face an audience of more speakers and more sitting dogs. The sign says “Non sedersi<br>Do not sit”. There’s no ‘please’; this is not a request. Clearly, the dogs don’t understand Italian or English. There is an indentation in the centre of the speaker. An index of where someone has sat, granting you permission to do the same. Convenient, as you cannot wait to have a seat after so much waiting and standing. The very presence of the seat indicates that this is a piece of work that takes more time to view. Get yourself settled in. Now that you have committed to sitting down, you have committed to viewing the work for a longer period of time. Anyone seeing you sit down just to stand up straight away would think you’re not giving the work a chance. As with the rain, the seat creates a captive audience. Anticipate feeling the sound from the speaker. Nothing happens, it must be broken.</p>"
+    },
+    {
+      "key": "n68",
+      "kind": "Text",
+      "text": "Under ordinary circumstances, a dog sitting is a sign of obedience. These dogs are disobeying the sign, so when you’re in the chair, you are their master. Not the sign. Stay sat on your throne looking over your subjects, while the other viewers stand as an audience to you. To them, you are a subject of the work. Their experience of the piece is with you in it. Start to feel self-conscious, you feel all their eyes on you. You hadn’t wished to be made a spectacle, just to properly engage in the work as its meant to be. The artwork is asking a lot from you as a viewer, to expect you to willingly become the centre of attention. Stand up and expect someone else to take their turn in the chair. No one does; instead, you remain their focus. Perhaps the sign is not for the dogs; the indentation is not evidence of your permission to sit, but evidence of the sign’s need to exist. The dogs are an audience to your disobedience, and so are the people around you. The indentation accuses you of being its creator. The sign acts as your witness, it wouldn’t already be there if it weren’t for someone else preceding you.",
+      "role": "",
+      "html": "<p>Under ordinary circumstances, a dog sitting is a sign of obedience. These dogs are disobeying the sign, so when you’re in the chair, you are their master. Not the sign. Stay sat on your throne looking over your subjects, while the other viewers stand as an audience to you. To them, you are a subject of the work. Their experience of the piece is with you in it. Start to feel self-conscious, you feel all their eyes on you. You hadn’t wished to be made a spectacle, just to properly engage in the work as its meant to be. The artwork is asking a lot from you as a viewer, to expect you to willingly become the centre of attention. Stand up and expect someone else to take their turn in the chair. No one does; instead, you remain their focus. Perhaps the sign is not for the dogs; the indentation is not evidence of your permission to sit, but evidence of the sign’s need to exist. The dogs are an audience to your disobedience, and so are the people around you. The indentation accuses you of being its creator. The sign acts as your witness, it wouldn’t already be there if it weren’t for someone else preceding you.</p>"
+    },
+    {
+      "key": "n69",
+      "kind": "Text",
+      "text": "As before, documentation of the work has removed the sign, but they could not remove the indentation. Instead of the sign saying “Do not sit”, the indentation says “someone has sat”. The sign is now made to feel like an odd piece of furniture, unlike the chair. Back on page 15 of your book, Brian O’Doherty wrote about how in a pristine gallery space a standing ashtray becomes ‘almost a sacred object’, and a firehose looks ‘not like a firehose but an esthetic conundrum’ (1999). When you look at the sign as a sacred object, it makes its message unclear. Are you obligated to obey an artwork the same way as you would when considering it an esthetic conundrum, seeing and obeying its message but turning a blind eye to it in relation to how you view the work.",
+      "role": "",
+      "html": "<p>As before, documentation of the work has removed the sign, but they could not remove the indentation. Instead of the sign saying “Do not sit”, the indentation says “someone has sat”. The sign is now made to feel like an odd piece of furniture, unlike the chair. Back on page 15 of your book, Brian O’Doherty wrote about how in a pristine gallery space a standing ashtray becomes ‘almost a sacred object’, and a firehose looks ‘not like a firehose but an esthetic conundrum’ (1999). When you look at the sign as a sacred object, it makes its message unclear. Are you obligated to obey an artwork the same way as you would when considering it an esthetic conundrum, seeing and obeying its message but turning a blind eye to it in relation to how you view the work.</p>"
+    },
+    {
+      "key": "n70",
+      "kind": "Image",
+      "imageUrl": "/media/shoes/30.webp",
+      "alt": "Green light from the video illuminates inflatable objects in the gallery",
+      "ratio": "1.497116493656286"
+    },
+    {
+      "key": "n71",
+      "kind": "Text",
+      "text": "(Camden Arts Centre, 2019) Wong Ping: Heart Digger",
+      "role": "caption",
+      "html": "<span>(Camden Arts Centre, 2019) Wong Ping: Heart Digger</span>"
+    },
+    {
+      "key": "n72",
+      "kind": "Text",
+      "text": "Follow the brown road signs to The Gallery. Enter a large room. There is a small desk to your left with two members of staff sat behind it. Say hello to the people behind the desk as you head over to the massive inflatable three-headed rabbit. Two video works are projected on either side of the room with more inflatables in between. These are about knee high and in the shape of letters from a language that you do not speak. Only one other person is in the room, they’re sat on the floor watching one of two projected video works. This person is a sign that says “do not sit on the inflatables” Choose to not sit on the floor, instead, stand to the side of the room to watch the video. The other viewer gets up and leaves. They say thank you to the staff on their way out. Your legs start to ache, lean against the rail. The inflatables seem suspiciously chair shaped. Who was this person’s sign that said, “do not sit on the inflatables”? Continue standing for the duration of this video work. It is longer than you had anticipated. Recognize the part of the video that you started watching from. This is your cue to turn around and take the advice of the viewer before you, to sit to watch the second video. The floor is hard. Anticipate a sore bottom by the end of this video.",
+      "role": "",
+      "html": "<p>Follow the brown road signs to The Gallery. Enter a large room. There is a small desk to your left with two members of staff sat behind it. Say hello to the people behind the desk as you head over to the massive inflatable three-headed rabbit. Two video works are projected on either side of the room with more inflatables in between. These are about knee high and in the shape of letters from a language that you do not speak. Only one other person is in the room, they’re sat on the floor watching one of two projected video works. This person is a sign that says “do not sit on the inflatables” Choose to not sit on the floor, instead, stand to the side of the room to watch the video. The other viewer gets up and leaves. They say thank you to the staff on their way out. Your legs start to ache, lean against the rail. The inflatables seem suspiciously chair shaped. Who was this person’s sign that said, “do not sit on the inflatables”? Continue standing for the duration of this video work. It is longer than you had anticipated. Recognize the part of the video that you started watching from. This is your cue to turn around and take the advice of the viewer before you, to sit to watch the second video. The floor is hard. Anticipate a sore bottom by the end of this video.</p>"
+    },
+    {
+      "key": "n73",
+      "kind": "Text",
+      "text": "The two members of staff sit behind their desk and watch. Ready to politely ask you to not touch the artwork if you were to choose to take a seat on it. Perhaps you were misinformed by the other viewer. Maybe these are seats. Surely the staff would’ve informed you if this were the case. Consider asking the staff members for permission to sit on the inflatables. Don’t, instead, continue sitting on the hard floor for the duration of the second video. It is clear to you that the massive inflatable three-headed rabbit is an artwork, not to be touched, so it would make sense that the same applies to the other inflatables in the room. Recognize the part of the video that you started watching from. This is your cue to get up and exit the gallery. You have seen everything that there is to see. Say goodbye to the staff on your way out.",
+      "role": "",
+      "html": "<p>The two members of staff sit behind their desk and watch. Ready to politely ask you to not touch the artwork if you were to choose to take a seat on it. Perhaps you were misinformed by the other viewer. Maybe these are seats. Surely the staff would’ve informed you if this were the case. Consider asking the staff members for permission to sit on the inflatables. Don’t, instead, continue sitting on the hard floor for the duration of the second video. It is clear to you that the massive inflatable three-headed rabbit is an artwork, not to be touched, so it would make sense that the same applies to the other inflatables in the room. Recognize the part of the video that you started watching from. This is your cue to get up and exit the gallery. You have seen everything that there is to see. Say goodbye to the staff on your way out.</p>"
+    },
+    {
+      "key": "n74",
+      "kind": "Text",
+      "text": "Return on a busier day to discover people sat on the inflatables to watch the videos. This gives you permission to do the same. Where there is no sign to tell you otherwise, you rely on the actions of other viewers to know what you are and aren’t permitted to do. and in the absence of a sign or other viewers the status of objects in a gallery is defaulted at do not touch. You require a “do sit” sign to say otherwise.",
+      "role": "",
+      "html": "<p>Return on a busier day to discover people sat on the inflatables to watch the videos. This gives you permission to do the same. Where there is no sign to tell you otherwise, you rely on the actions of other viewers to know what you are and aren’t permitted to do. and in the absence of a sign or other viewers the status of objects in a gallery is defaulted at do not touch. You require a “do sit” sign to say otherwise.</p>"
+    },
+    {
+      "key": "n75",
+      "kind": "Text",
+      "text": "Return home the way you came, passing the backs of the brown road signs. Open your door. Please take off your shoes. Sit.",
+      "role": "",
+      "html": "<p>Return home the way you came, passing the backs of the brown road signs. Open your door. Please take off your shoes. Sit.</p>"
+    }
+  ]
+}

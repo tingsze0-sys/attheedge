@@ -1,0 +1,8 @@
+/* Match the narrow optical blur when WebGL2 is unavailable. */
+:is(.vs-mobile-floating-nav, .vs-category-menu) > .vs-nav-glass-rim[data-optics='2d'] {
+  filter: blur(0.54px) contrast(0.8) brightness(1.13);
+}
+.vs-root .vs-mobile-floating-nav .vs-nav-selection-track > i,
+.vs-root .vs-category-menu .vs-category-options > button[aria-checked='true'] {
+  background-color: rgba(112, 112, 112, 0.16);
+}

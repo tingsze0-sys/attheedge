@@ -4,7 +4,9 @@
 
 ## 构建和部署
 
-此分支是独立的个人主页源码。原作品使用 `main`，请勿把本分支合并到作品站。Cloudflare Pages 请使用独立项目 `arianting07`，生产分支 `new-website`，根目录为仓库根目录，构建命令 `npm run build`，输出目录 `dist`。只绑定 `szewating.com`。保留三个作品子域名的原有项目和 DNS 记录。
+Cloudflare Pages 项目名为 `arianting07`，只绑定 `arianting07.szewating.com`。保留根域名 `szewating.com` 及 `edge`、`rulesforliving`、`thetethered` 三个作品站的现有配置。
+
+本分支 `new-website` 保存独立站点源码。原作品使用 `main`，请勿合并到作品站。执行 `npm run build` 后，在 Pages 的直接上传页面上传 `dist` 目录，或上传将该目录内容打包的 `arianting07.zip`。压缩包根目录应包含 `index.html`。在这个新项目的 Custom domains 中添加上述子域名。
 
 安装 Node.js 22.16 或更新版本，在项目目录中运行以下命令。
 

@@ -56,32 +56,6 @@ const baseEssays = [
       'A visitor follows the signs through eight exhibitions, learning where to stand, when to sit and whose example to follow when the instructions run out.',
     topics: ['Gallery etiquette', 'Participation', 'Performance'],
   },
-  {
-    id: 'authorship',
-    title: 'Scattered Authorship, Centred Responsibility',
-    subtitle: 'Rethinking Generative AI in Creative Industries',
-    type: 'Video essay / MA coursework',
-    year: '2025',
-    date: 'November 2025',
-    length: '741 words',
-    link: '/scattered-authouship',
-    abstract:
-      'This essay argues that generative AI does not kill the author but scatters authorship across XR pipelines, online platforms and academic publishing, demanding a renewed, responsibility-centred view of human agency in creative work.',
-    topics: ['Generative AI', 'Authorship', 'XR production', 'Human agency'],
-  },
-  {
-    id: 'dragonfly',
-    title: 'The Dragonfly\u2019s Eyes',
-    subtitle: 'Multiple Gaze in the Logic of Power and the Concealment of Subjectivity',
-    type: 'Master\u2019s thesis / MFA',
-    year: '2023',
-    date: 'May 2023',
-    length: '104 pages of main text',
-    link: '/the-dragonfly-s-eyes',
-    abstract:
-      'This thesis argues, through a close reading of Dragonfly Eyes, that subjectivity is not secured through self-affirmation but is continuously disciplined and depleted by a gaze/surveillance regime structured by modernity and patriarchy, ultimately making self-assurance impossible.',
-    topics: ['Xu Bing', 'Dragonfly Eyes', 'Subjectivity', 'Patriarchy', 'Logic of power'],
-  },
 ]
 const portfolioRoutes = [
   {

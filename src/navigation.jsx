@@ -51,6 +51,7 @@ function standaloneProjectTitle(title) {
   return String(title || '').replace(/\s*[:：]\s*$/u, '')
 }
 function ProjectRail({ items, activeId, onSelect, label }) {
+  if (items.length < 2) return null
   let activeIndex = items.findIndex((e) => e.id === activeId)
   let currentItem = items[activeIndex] || items[0]
   return (

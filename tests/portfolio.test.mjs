@@ -67,7 +67,11 @@ test('Vertical posters use the image width for each long-edge variant', () => {
   assert.equal(srcSet, '/media/512/poster.png 256w, /media/1024/poster.png 512w, /media/poster.png 850w')
 })
 
-test('Writing opens with the BA essay and its original spreads', () => {
+test('Writing contains only the BA essay and its original spreads', () => {
+  assert.deepEqual(baseEssays.map(({ id }) => id), ['shoes'])
+  assert.deepEqual(portfolioRoutes.filter(r => r.area === 'Writing').map(r => r.path), [
+    '/writing-samples', '/please-take-off-your-shoes',
+  ])
   const first = baseEssays[0]
   assert.equal(first.title, 'Please take off your shoes')
   assert.equal(first.type, 'Essay / BA')

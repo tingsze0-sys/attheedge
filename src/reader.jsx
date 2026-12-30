@@ -964,33 +964,6 @@ function FloorPlanMedia({ node, items, p: project }) {
     </div>
   )
 }
-function ThesisContents({ rows, items, project }) {
-  let r = []
-  let i = new Map()
-  for (let t of rows) {
-    let e = t.children[0].id
-    let n = {
-      row: t,
-      children: [],
-    }
-    let a = i.get(thesisContentsParents[e])
-    ;(a ? a.children : r).push(n)
-    i.set(e, n)
-  }
-  function a(e) {
-    return (
-      <ol role="list">
-        {e.map(({ row: e, children: r }) => (
-          <li key={e.children[0].id}>
-            <OriginalNode node={e} items={items} p={project} />
-            {r.length > 0 && a(r)}
-          </li>
-        ))}
-      </ol>
-    )
-  }
-  return <div className="vs-thesis-contents">{a(r)}</div>
-}
 function OriginalNode({ node, items, p: project }) {
   if (
     node.kind === 'item' &&
@@ -1105,11 +1078,7 @@ function OriginalNode({ node, items, p: project }) {
         className={'vs-original-details' + (node.name ? ' is-' + node.name : '')}
       >
         <summary>{r}</summary>
-        {project.id === 'dragonfly' && node.name === 'contents' ? (
-          <ThesisContents rows={node.children} items={items} project={project} />
-        ) : (
-          node.children.map((e, r) => <OriginalNode key={r} node={e} items={items} p={project} />)
-        )}
+        {node.children.map((e, r) => <OriginalNode key={r} node={e} items={items} p={project} />)}
       </details>
     )
   }
@@ -1575,25 +1544,6 @@ function PushDocument({ loading, project, order, documentRef, onScroll, onClose 
   )
 }
 const readingMarkupCache = new Map()
-const thesisContentsParents = {
-  n16: 'n14',
-  n18: 'n16',
-  n20: 'n16',
-  n22: 'n16',
-  n24: 'n16',
-  n26: 'n14',
-  n28: 'n26',
-  n30: 'n26',
-  n34: 'n32',
-  n36: 'n32',
-  n38: 'n32',
-  n42: 'n40',
-  n44: 'n40',
-  n46: 'n40',
-  n50: 'n48',
-  n52: 'n48',
-  n54: 'n48',
-}
 const readerThemes = {
   tethered: {
     background: '#dedcd1',

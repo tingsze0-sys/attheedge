@@ -1,10 +1,10 @@
 # blank space · Szewa Ting
 
-参考站点为 [lundychan.com](https://lundychan.com/)。项目基于原站公开加载的 Framer 组件和静态资源整理，使用 React、Vite、WebGL 和 Canvas。封面署名为 by Szewa Ting，身份为 Independent researcher。封面与三个板块的漂浮背景共用一份矢量字标。三个板块的页脚只保留导航和森林动画。Info 展示 Szewa Ting 的英文简介与教育背景，Writing 第一篇为《Please take off your shoes》（BA，2025）。Work 第三项《The Tethered / 风筝骨》来自[原作品网站](https://thetethered.szewating.com/)。前两件策展作品及其余两篇文章沿用参考站点的内容。
+参考站点为 [lundychan.com](https://lundychan.com/)。项目基于原站公开加载的 Framer 组件和静态资源整理，使用 React、Vite、WebGL 和 Canvas。封面署名为 by Szewa Ting，身份为 Independent researcher。封面与三个板块的漂浮背景共用一份矢量字标。三个板块的页脚只保留导航和森林动画。Info 展示 Szewa Ting 的英文简介与教育背景，Writing 仅保留《Please take off your shoes》（BA，2025）。Work 第三项《The Tethered / 风筝骨》来自[原作品网站](https://thetethered.szewating.com/)。前两件策展作品沿用参考站点的内容。
 
 ## 构建和部署
 
-Cloudflare Pages 项目名为 `arianting07`，只绑定 `arianting07.szewating.com`。保留根域名 `szewating.com` 及 `edge`、`rulesforliving`、`thetethered` 三个作品站的现有配置。
+Cloudflare Pages 项目使用 `blankspace-36g.pages.dev`，只绑定 `blankspace.szewating.com`。保留根域名 `szewating.com` 及 `edge`、`rulesforliving`、`thetethered` 三个作品站的现有配置。
 
 本分支 `new-website` 保存独立站点源码。原作品使用 `main`，请勿合并到作品站。执行 `npm run build` 后，在 Pages 的直接上传页面上传 `dist` 目录，或上传将该目录内容打包的 `arianting07.zip`。压缩包根目录应包含 `index.html`。在这个新项目的 Custom domains 中添加上述子域名。
 
@@ -22,7 +22,7 @@ npm start
 | 板块 | 入口 | 内容 |
 | --- | --- | --- |
 | Work | `/` | 动态首页，向下滚动或点击 Selected work 查看两件策展作品及动画短片《The Tethered》。短片直达路径为 `/the-tethered` |
-| Writing | `/writing-samples` | 3 篇文章。第一篇可通过 `/please-take-off-your-shoes` 直达，支持查看原版跨页 PDF |
+| Writing | `/writing-samples` | 1 篇文章。可通过 `/please-take-off-your-shoes` 直达，支持查看原版跨页 PDF |
 | Info | `/Info` | 个人简介与教育背景 |
 
 详情页支持直接访问、刷新和浏览器前进后退。阅读作品时可通过目录跳转章节，用 Esc 键关闭大图或详情页。手机端从底部浮动导航切换板块。
@@ -55,7 +55,7 @@ npm start
 | `src/glass.jsx`、`src/navigation.jsx` | 玻璃效果和导航 |
 | `src/reader.jsx`、`src/media.jsx` | 详情阅读器与媒体 |
 | `src/styles/` | 排版、响应式布局与过渡 |
-| `public/` | 本地字体、图片、动图、视频与第一篇文章的跨页 PDF |
+| `public/` | 本地字体、图片、动图、视频与文章的跨页 PDF |
 
 ## 动效与素材
 
